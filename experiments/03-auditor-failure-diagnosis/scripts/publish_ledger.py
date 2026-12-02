@@ -28,6 +28,9 @@ def receipts(runtime):
     for f in sorted((runtime / "open").glob("*/rep-*/*.json")):
         phase, repeat, name = f.relative_to(runtime / "open").parts
         yield f, ("open_review", int(repeat[4:]), name.split(".")[0], phase, "review")
+    for f in sorted((runtime / "open").glob("*/rep-*/keyed/*.json")):
+        phase, repeat, _, name = f.relative_to(runtime / "open").parts
+        yield f, ("open_review", int(repeat[4:]), name.split(".")[0], phase, "keyed_recovery")
     probe = runtime / "connection-check.json"
     if probe.is_file():
         yield probe, ("connection_test", 0, None, None, "probe")

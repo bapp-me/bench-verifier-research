@@ -27,6 +27,14 @@ def cost(attempts, planned):
             "attempts_beyond_planned": len(attempts) - planned}
 
 
+def open_review_costs(original, keyed, planned, used_keyed):
+    return {**cost(original + keyed, planned),
+            "original_scope_rows": cost(original, planned),
+            "keyed_structure_recovery": cost(keyed, 0),
+            "accepted_original_tasks": planned - len(used_keyed),
+            "accepted_keyed_task_ids": sorted(used_keyed)}
+
+
 def returned_material(full, compact, requested, audit):
     unique = sorted(set(requested))
     _, _, available = efficiency.request_packet(compact, full)
@@ -150,7 +158,8 @@ def summarize(args):
     if indexes["efficiency-blind"]["plan_phase"] != f"evidence_efficiency_{tier}":
         raise ValueError("Efficiency receipts are for another evidence tier")
     ledger = {method: {role: [] for role in ROLES} for method in METHODS}
-    shared_open = []
+    original_open, structure_recovery = [], []
+    used_keyed = []
     shared_open_planned = 0
     details = {}
     for i, full, compact in efficiency.inputs(args, tier):
@@ -160,7 +169,7 @@ def summarize(args):
         assisted_packet = {**full, trial.SUPPLEMENT: compact[trial.SUPPLEMENT]}
         materials = {FULL: full, ASSISTED: assisted_packet, COMPACT: compact, ON_DEMAND: requested_packet}
         details[i] = {"methods": {}}
-        open_hashes = set()
+        open_hashes, open_modes, original_hashes = set(), set(), set()
         for method, group in groups.items():
             reused = method in (FULL, ASSISTED)
             source = primary if reused else new
@@ -172,6 +181,8 @@ def summarize(args):
                     or review["blind_packet_sha256"] != idx["sha256"]):
                 raise ValueError(f"Method and open review differ from the sealed answer: {i}/{method}")
             open_hashes.add(review["open_review_receipt_sha256"])
+            open_modes.add(review.get("open_review_mode", "original"))
+            original_hashes.add(review.get("original_open_review_receipt_sha256", review["open_review_receipt_sha256"]))
             row["independent_open_findings"] = [{k: item[k] for k in ("key","status")} for item in review["findings"]]
             cases[i]["arms"][method] = row
             record = verified_receipt(directory / group / "final.json", materials[method],
@@ -190,13 +201,20 @@ def summarize(args):
                 "origin_arm": group, "reused_from_primary": reused,
                 "audit_receipt_sha256": runner.digest((directory / group / "final.json").read_bytes()),
                 "model_cost": method_costs(attempts, method, 1)}
-        if len(open_hashes) != 1:
+        if len(open_hashes) != 1 or len(open_modes) != 1 or len(original_hashes) != 1:
             raise ValueError(f"Expected all four anonymous reports to share the independent open review: {i}")
         if open_hashes != {None}:
             shared_dir = args.runtime / "open" / "efficiency" / "rep-1"
-            if open_hashes != {runner.digest((shared_dir / f"{i}.json").read_bytes())}:
+            canonical = shared_dir / f"{i}.json"
+            used = shared_dir / "keyed" / canonical.name if open_modes == {"keyed_recovery"} else canonical
+            if (original_hashes != {runner.digest(canonical.read_bytes())}
+                    or open_hashes != {runner.digest(used.read_bytes())}):
                 raise ValueError(f"Shared open-review receipt mismatch: {i}")
-            shared_open.extend(stats.attempts_at(shared_dir, i))
+            original_open.extend(stats.attempts_at(shared_dir, i))
+            extra_attempts = stats.attempts_at(shared_dir / "keyed", i)
+            structure_recovery.extend(extra_attempts)
+            if open_modes == {"keyed_recovery"}:
+                used_keyed.append(i)
             shared_open_planned += 1
         elif any(reviews[(1, i, group)]["finding_indices_checked"] for group in groups.values()):
             raise ValueError(f"Findings have no completed independent review: {i}")
@@ -216,8 +234,9 @@ def summarize(args):
     return {**header, "status": "completed", "plan_sha256": plan_hash, "references_sha256": card_hash,
             "grading_appendix_sha256": new["grading_appendix_sha256"], "methods": summaries, "paired": paired,
             "cases": cases, "task_access_and_costs": details, "on_demand_access": request_summary(cases, details),
-            "shared_open_review_cost": cost(shared_open, shared_open_planned),
-            "incremental_model_cost_for_efficiency_phase": cost(incremental + shared_open, len(cases)*5 + shared_open_planned),
+            "shared_open_review_cost": open_review_costs(original_open, structure_recovery, shared_open_planned, used_keyed),
+            "incremental_model_cost_for_efficiency_phase": cost(incremental + original_open + structure_recovery,
+                                                               len(cases)*5 + shared_open_planned),
             "source_execution": {"auditor_local_test_or_solver_executions": 0, "access": "frozen static files",
                                  "oracle_evidence_preparation_cost": None,
                                  "scope": "Oracle preparation, extraction, metadata export and validation runtime "

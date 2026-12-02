@@ -91,7 +91,7 @@ def expectations(reports):
     return {(token, i) for token, findings in reports.items() for i in range(len(findings))}
 
 
-def check_rows(output, expected):
+def check_rows(output, expected, no_claim=frozenset()):
     seen = set()
     for row in output["rows"]:
         pair = (row["report"], row["index"])
@@ -99,7 +99,8 @@ def check_rows(output, expected):
             raise ValueError(f"Unexpected or duplicate report/finding index: {pair}")
         seen.add(pair)
         items = row["items"]
-        if (row["scope"] == "focal") != (not items):
+        empty_nonclaim = row["scope"] == "other" and not items and pair in no_claim
+        if (row["scope"] == "focal") != (not items) and not empty_nonclaim:
             raise ValueError(f"Scope and nonfocal item count disagree: {pair}")
         keys = [item["key"] for item in items]
         if len(keys) != len(set(keys)) or any(not KEY.fullmatch(key) for key in keys):
@@ -206,20 +207,80 @@ def prepare(args):
         yield case_id, path, packet, linkage, reports
 
 
+def no_claim_indices(reports):
+    return {(token, i) for token, findings in reports.items() for i, finding in enumerate(findings)
+            if finding["status"] == "no_material_issue"}
+
+
+def keyed_template(expected):
+    original = score.read_json(TEMPLATE.with_suffix(".schema.json"))
+    properties = original["properties"]["rows"]["items"]["properties"]
+    value = {"type": "object", "properties": {k: properties[k] for k in ("scope", "items")},
+             "required": ["scope", "items"], "additionalProperties": False}
+    keys = [f"{token}__{index}" for token, index in sorted(expected)]
+    schema = {"type": "object", "properties": {k: {"$ref": "#/$defs/finding"} for k in keys},
+              "required": keys, "additionalProperties": False, "$defs": {"finding": value}}
+    instructions = (b"\n\nReturn the assessment for each actual report and zero-based finding index using "
+                    b"the exact required property reportID__index in the schema. No property is provided "
+                    b"for a report with zero findings. The value contains the same scope and items. "
+                    b"A finding explicitly marked no_material_issue which asserts no nonfocal issue "
+                    b"may use other with an empty items array. Assess all items directly from the supplied sources.")
+    return TEMPLATE.with_suffix(".md").read_bytes() + instructions, encoded(schema)
+
+
+def keyed_rows(output, expected):
+    required = {f"{token}__{index}" for token, index in expected}
+    if set(output) != required:
+        raise ValueError("Keyed review differs from the exact sealed report/finding identifiers")
+    return {"rows": [{"report": token, "index": index, **output[f"{token}__{index}"]}
+                     for token, index in sorted(expected)]}
+
+
+def checked_receipt(path, packet, template, expected, no_claim, timeout, *, keyed=False):
+    data = path.read_bytes()
+    receipt = runner.parse_json(data)
+    identity, schema_data, _ = trial.prepare_call(packet, template, "D", timeout)
+    if any(receipt.get(k) != v for k, v in identity.items()):
+        raise ValueError(f"Review input or configuration differs from frozen materials: {path}")
+    if receipt["status"] != "ok":
+        if (receipt.get("error") or {}).get("kind") == "schema":
+            return None, runner.digest(data)
+        raise ValueError(f"Review has a transport or execution failure requiring a same-configuration retry: {path}")
+    schema = runner.parse_json(schema_data)
+    try:
+        runner.validate_output(receipt["output"], schema, schema)
+        rows = keyed_rows(receipt["output"], expected) if keyed else receipt["output"]
+        check_rows(rows, expected, no_claim)
+    except ValueError:
+        return None, runner.digest(data)
+    return rows, runner.digest(data)
+
+
 def model_job(args, job):
-    path, packet, expected = job
-    return trial.run_receipt(args, path, packet, TEMPLATE, "D", lambda result: check_rows(result, expected))
+    path, packet, template, expected, no_claim, keyed = job
+    def validate(output):
+        check_rows(keyed_rows(output, expected) if keyed else output, expected, no_claim)
+    return trial.run_receipt(args, path, packet, template, "D", validate)
 
 
 def run(args):
-    jobs, empty = [], 0
+    jobs, empty, accepted = [], 0, 0
     for case_id, path, packet, linkage, reports in prepare(args):
         expected = expectations(reports)
-        if expected:
-            jobs.append((case_id, (path, packet, expected)))
-        else:
+        if not expected:
             empty += 1
-    print(f"Validated {len(jobs)} same-task review inputs; {empty} tasks contain zero findings.", flush=True)
+            continue
+        no_claim = no_claim_indices(reports)
+        keyed = args.recover_structure
+        if keyed:
+            original, _ = checked_receipt(path, packet, TEMPLATE, expected, no_claim, args.timeout)
+            if original is not None:
+                accepted += 1
+                continue
+        destination = path.parent / "keyed" / path.name if keyed else path
+        template = keyed_template(expected) if keyed else TEMPLATE
+        jobs.append((case_id, (destination, packet, template, expected, no_claim, keyed)))
+    print(f"Validated {len(jobs)} review inputs; {accepted} valid original receipts; {empty} empty tasks.", flush=True)
     if args.dry_run or not jobs:
         return 0
     return trial.run_parallel(args, jobs, lambda job: model_job(args, job))
@@ -230,25 +291,31 @@ def export(args):
     for case_id, path, packet, linkage, reports in prepare(args):
         expected = expectations(reports)
         checked = {}
-        receipt_hash = None
+        receipt_hash, original_hash, mode, scopes = None, None, "empty", defaultdict(list)
         if expected:
-            data = path.read_bytes()
-            receipt = runner.parse_json(data)
-            identity, schema_data, _ = trial.prepare_call(packet, TEMPLATE, "D", args.timeout)
-            if receipt["status"] != "ok" or any(receipt.get(k) != v for k, v in identity.items()):
-                raise ValueError(f"Invalid or changed independent review: {case_id}")
-            schema = runner.parse_json(schema_data)
-            runner.validate_output(receipt["output"], schema, schema)
-            check_rows(receipt["output"], expected)
+            no_claim = no_claim_indices(reports)
+            output, original_hash = checked_receipt(path, packet, TEMPLATE, expected, no_claim, args.timeout)
+            mode, receipt_hash = "original", original_hash
+            if output is None and args.recover_structure:
+                output, receipt_hash = checked_receipt(path.parent / "keyed" / path.name, packet,
+                                                        keyed_template(expected), expected, no_claim,
+                                                        args.timeout, keyed=True)
+                mode = "keyed_recovery"
+            if output is None:
+                raise ValueError(f"No complete open review for {case_id}")
             _, texts, _ = runner.prepare_material(packet)
             sources = {k: v for k, v in texts.items() if k not in ADDITIONS or k == "observations.txt"}
-            checked = checked_items(receipt["output"], sources)
-            receipt_hash = runner.digest(data)
+            checked = checked_items(output, sources)
+            for entry in output["rows"]:
+                scopes[entry["report"]].append({"index": entry["index"], "scope": entry["scope"],
+                                                "open_item_count": len(entry["items"])})
         for token, link in sorted(linkage.items(), key=lambda entry: entry[1]["group"]):
             rows.append({"task_id": case_id, "group": link["group"], "repeat": args.repeat,
                          "finding_indices_checked": list(range(len(reports[token]))),
                          "findings": flatten(checked.get(token, {})),
+                         "finding_scopes": sorted(scopes[token], key=lambda item: item["index"]),
                          "blind_packet_sha256": link["blind_packet_sha256"],
+                         "open_review_mode": mode, "original_open_review_receipt_sha256": original_hash,
                          "open_review_receipt_sha256": receipt_hash})
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile("wb", dir=args.output.parent, delete=False) as stream:
@@ -277,6 +344,8 @@ def main():
     parser.add_argument("--vocabulary", type=Path, action="append", default=[],
                         help="Prior open-review JSONL, supplying task-specific issue keys only")
     parser.add_argument("--retry-invalid", action="store_true")
+    parser.add_argument("--recover-structure", action="store_true",
+                        help="Run or export an exact-key review only after a structurally invalid original result")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--output", type=Path, help="Destination JSONL for export")
     args = parser.parse_args()

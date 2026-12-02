@@ -242,7 +242,10 @@ def score_repeat(number, cases, groups, runtime, hashes, grade_schema, reviews, 
 
 def open_review_cost(runtime, number, ids):
     directory = runtime / "open" / "trial" / f"rep-{number}"
-    return model_cost([r for i in ids for r in attempts_at(directory, i)])
+    standard = [r for i in ids for r in attempts_at(directory, i)]
+    keyed = [r for i in ids for r in attempts_at(directory / "keyed", i)]
+    return {**model_cost(standard + keyed), "original_format_cost": model_cost(standard),
+            "keyed_recovery_cost": model_cost(keyed)}
 
 
 def efficiency_gate(cases, partial):

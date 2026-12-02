@@ -49,3 +49,7 @@ if ($gate.decision -eq 'run') {
 ```
 
 实验一也可以单独核验。向 `summarize_diagnosis.py` 提供实验 02 的历史审计目录时，脚本会逐份比对 172 份前置笔记和最终答案收据的 SHA-256，并与原分的逐题记录核对。没有原始运行目录时，只使用公开逐项记录即可重建汇总。[原分与历史参考结果](https://github.com/bapp-me/bench-verifier-research/blob/a57ce8b5fc0d88b63b8afa84c3180641b72c5065/experiments/02-semantic-defects/formal_results.json)
+
+若同题匿名开放核查多次遗漏或错配原 finding，向 `check_open.py run` 与 `export` 添加 `--recover-structure`。工具优先采用完整的原始收据，只对仍不完整的题另存固定键复核。没有发现的原始报告不分配输出行。各次调用均计入开销。
+
+要用实验 03 的附录对 86 份历史答卷再次盲评，运行 `rescore_history.py run --appendix $facts`，随后运行 `rescore_history.py summarize --appendix $facts --output "$run/history-rescore.json"`。用 `publish_ledger.py --runtime $run --output "$run/receipts.jsonl"` 可从原收据重建脱敏的调用与用量账本。后者同时列出正式调用、失败尝试和单独的连通性检查。
