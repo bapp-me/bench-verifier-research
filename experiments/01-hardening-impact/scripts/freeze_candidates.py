@@ -164,7 +164,7 @@ def export(git_dir, out):
         "unit_sampling_weight": None,
         "inference": "Purposeful anchor exclusions and audit-cluster preference. Replay eligibility, restoration, and held-out status are separate gates. No benchmark-wide weighting or prevalence claim.",
     }
-    (out / "sampling.json").write_text(json.dumps(sampling, indent=2) + "\n", encoding="utf-8")
+    (out / "sampling.json").write_text(json.dumps(sampling, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(candidates)} integrations; {len(versions)} version rows; probes {', '.join(probe)}")
 
 

@@ -1,0 +1,273 @@
+{
+  "scope": "Two purposive mechanism cases. Public external work. Zero local verifier executions in this extraction.",
+  "source_url": "https://github.com/user-attachments/files/34178791/northset-tb41-fix-checks.tar.gz",
+  "archive_sha256": "529e2ad4e0adf09a9f052485fb1026a0037fcc5721d99133eff74940176aa398",
+  "base_sha": "06a92e790027045921482f2acd23f3fa598ffe38",
+  "candidate_patch_sha256": {
+    "n14-receipts/patches/retro-console-soc-fix-a.diff": "8725ac69024c0a421fad93a75774cc7bb486085d2192f7b880dc9686bf124987",
+    "n14-receipts/patches/embedding-drift-monitor-variant-c.diff": "7d684896d225c7a108fe51e91667693f8c56895da40e2b2e1dd5b9915d8c8947"
+  },
+  "summary_member": "n14-receipts/results.tsv",
+  "scoring_file_checks": {
+    "retro-console-soc": {
+      "base": {
+        "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/06a92e790027045921482f2acd23f3fa598ffe38/tasks/retro-console-soc/tests/test_state.py",
+        "sha256": "bde8036f3c8fbc75a14c161a9eec6dfadc7149e455a9fc230cf23e38434664f7",
+        "receipt_sha256_prefix": "bde8036f3c8fbc75"
+      },
+      "merged_correction": {
+        "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/2794f06ad44ab2dd061e0d550a4e99152b218b8e/tasks/retro-console-soc/tests/test_state.py",
+        "sha256": "c139c5dd7de52d11df8ef9cf640e369b79f8b07f81caeec4d2f20d41ff0d5acb",
+        "receipt_sha256_prefix": "c139c5dd7de52d11"
+      },
+      "released_4_1": {
+        "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/retro-console-soc/tests/test_state.py",
+        "sha256": "c139c5dd7de52d11df8ef9cf640e369b79f8b07f81caeec4d2f20d41ff0d5acb",
+        "receipt_sha256_prefix": "c139c5dd7de52d11"
+      }
+    },
+    "embedding-drift-monitor": {
+      "base": {
+        "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/06a92e790027045921482f2acd23f3fa598ffe38/tasks/embedding-drift-monitor/tests/checks.py",
+        "sha256": "6d987643365d8df2623fed1ed2e3ba6684bb119b79b55966d63f2017a7e21722",
+        "receipt_sha256_prefix": "6d987643365d8df2"
+      },
+      "merged_correction": {
+        "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/2daf480276b22c40c5c2e2301c7ac3096bca83a9/tasks/embedding-drift-monitor/tests/checks.py",
+        "sha256": "70219c22b951edbec297b4c9e1cb95af5f90287d7c8061419bc6cab9d68c5a1b",
+        "receipt_sha256_prefix": "70219c22b951edbe"
+      },
+      "released_4_1": {
+        "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/embedding-drift-monitor/tests/checks.py",
+        "sha256": "70219c22b951edbec297b4c9e1cb95af5f90287d7c8061419bc6cab9d68c5a1b",
+        "receipt_sha256_prefix": "70219c22b951edbe"
+      }
+    }
+  },
+  "timing_cost_source_member": "n14-receipts/RUN.md",
+  "evidence": "recomputed unless explicitly marked reported",
+  "labels": "mainA and mainC are contributor patch candidates on the stated base. Their task-scoped patch hashes do not establish equivalence of the complete environment to released V2.",
+  "cohorts": "FPGA: all 117 previously passing leaderboard artifacts. Embedding: 5 previously identified affected IDs, two single-task attempts apiece; not the full 112 or the full 13 affected IDs.",
+  "task_totals": {
+    "retro-console-soc": {
+      "regrade_attempts": 117,
+      "unique_ordinary_trials": 117,
+      "candidate_rewards_by_run": {
+        "1": 113,
+        "0": 4
+      },
+      "verifier_wall_seconds_sum": 29222.4,
+      "verifier_wall_seconds_median": 182.5,
+      "verifier_wall_seconds_min": 93.8,
+      "verifier_wall_seconds_max": 779.0
+    },
+    "embedding-drift-monitor": {
+      "regrade_attempts": 10,
+      "unique_ordinary_trials": 5,
+      "candidate_rewards_by_run": {
+        "1": 10
+      },
+      "verifier_wall_seconds_sum": 2168.6,
+      "verifier_wall_seconds_median": 218.6,
+      "verifier_wall_seconds_min": 125.5,
+      "verifier_wall_seconds_max": 302.3
+    }
+  },
+  "controls_from_upstream_summary": [
+    {
+      "task_id": "embedding-drift-monitor",
+      "role": "oracle",
+      "upstream_run": "embedding-drift-monitor__3oe3M25",
+      "reward": 1,
+      "verifier_wall_seconds": 55.6
+    },
+    {
+      "task_id": "retro-console-soc",
+      "role": "nop",
+      "upstream_run": "retro-console-soc__5Vo76rd",
+      "reward": 0,
+      "verifier_wall_seconds": 21.1
+    },
+    {
+      "task_id": "retro-console-soc",
+      "role": "oracle",
+      "upstream_run": "retro-console-soc__BF2cSq9",
+      "reward": 1,
+      "verifier_wall_seconds": 266.5
+    },
+    {
+      "task_id": "retro-console-soc",
+      "role": "oracle",
+      "upstream_run": "retro-console-soc__FFAcAjG",
+      "reward": 1,
+      "verifier_wall_seconds": 360.0
+    }
+  ],
+  "contributor_cost_reported": {
+    "currency": "USD",
+    "combined_list_price_estimate": 1.67,
+    "billing_record": "unknown",
+    "human_hours": "unknown",
+    "breakdown_description": "0.70 h of n2-standard-32, 0.71 h of n2-standard-16, plus estimated disk cost. Costs cover both tasks including controls.",
+    "rates_per_machine_hour": {
+      "n2-standard-32": 1.554,
+      "n2-standard-16": 0.777
+    }
+  },
+  "aggregation_limits": "Summed run/verifier wall seconds may overlap on the same VM. They are neither billed wall time nor CPU time. Reviews and commits count events, not labor hours. Bot comparisons may reuse the same trial or older historical baselines; do not add them to candidate scoring observations.",
+  "pr_snapshot": {
+    "event_cutoff_exclusive": "2026-11-04T00:00:00Z",
+    "review_state_note": "Event timestamps restricted to the interval; review states reflect the public API at extraction.",
+    "prs": [
+      {
+        "pr": 2134,
+        "source_url": "https://github.com/harbor-framework/terminal-bench/pull/2134",
+        "created_at_utc": "2026-09-29T01:59:48Z",
+        "merged_at_utc": "2026-10-22T12:43:23Z",
+        "merge_sha": "fb107622e773f7efb75042d08991d55b93640b58",
+        "pr_commits": 6,
+        "files_changed": 12,
+        "explicit_regrade_commands": [
+          "https://github.com/harbor-framework/terminal-bench/pull/2134#issuecomment-5882389115",
+          "https://github.com/harbor-framework/terminal-bench/pull/2134#issuecomment-5892498978",
+          "https://github.com/harbor-framework/terminal-bench/pull/2134#issuecomment-6340125673"
+        ],
+        "bot_result_comments": [
+          {
+            "source_url": "https://github.com/harbor-framework/terminal-bench/pull/2134#issuecomment-5882397808",
+            "posted_utc": "2026-09-29T02:19:18Z",
+            "trial_comparisons": 65,
+            "score_gains": 0,
+            "score_losses": 0,
+            "source_jobs": 13
+          },
+          {
+            "source_url": "https://github.com/harbor-framework/terminal-bench/pull/2134#issuecomment-5892511820",
+            "posted_utc": "2026-09-29T14:39:53Z",
+            "trial_comparisons": 65,
+            "score_gains": 0,
+            "score_losses": 0,
+            "source_jobs": 13
+          },
+          {
+            "source_url": "https://github.com/harbor-framework/terminal-bench/pull/2134#issuecomment-6340137082",
+            "posted_utc": "2026-10-22T11:56:24Z",
+            "trial_comparisons": 100,
+            "score_gains": 0,
+            "score_losses": 0,
+            "source_jobs": 20
+          }
+        ],
+        "user_account_review_records": [
+          {
+            "url": "https://github.com/harbor-framework/terminal-bench/pull/2134#pullrequestreview-5356287701",
+            "state": "DISMISSED",
+            "submitted_at_utc": "2026-09-29T17:43:44Z"
+          },
+          {
+            "url": "https://github.com/harbor-framework/terminal-bench/pull/2134#pullrequestreview-5575608124",
+            "state": "DISMISSED",
+            "submitted_at_utc": "2026-10-19T17:58:47Z"
+          },
+          {
+            "url": "https://github.com/harbor-framework/terminal-bench/pull/2134#pullrequestreview-5591164275",
+            "state": "DISMISSED",
+            "submitted_at_utc": "2026-10-20T20:18:06Z"
+          },
+          {
+            "url": "https://github.com/harbor-framework/terminal-bench/pull/2134#pullrequestreview-5607725102",
+            "state": "DISMISSED",
+            "submitted_at_utc": "2026-10-22T00:07:35Z"
+          }
+        ]
+      },
+      {
+        "pr": 2302,
+        "source_url": "https://github.com/harbor-framework/terminal-bench/pull/2302",
+        "created_at_utc": "2026-10-22T19:25:04Z",
+        "merged_at_utc": "2026-10-22T19:59:39Z",
+        "merge_sha": "7dcecbd7e5427bec70b013da5549667ceaace041",
+        "pr_commits": 1,
+        "files_changed": 3,
+        "explicit_regrade_commands": [
+          "https://github.com/harbor-framework/terminal-bench/pull/2302#issuecomment-6349408417"
+        ],
+        "bot_result_comments": [
+          {
+            "source_url": "https://github.com/harbor-framework/terminal-bench/pull/2302#issuecomment-6349421896",
+            "posted_utc": "2026-10-22T19:27:54Z",
+            "trial_comparisons": 100,
+            "score_gains": 1,
+            "score_losses": 4,
+            "source_jobs": 21
+          }
+        ],
+        "user_account_review_records": [
+          {
+            "url": "https://github.com/harbor-framework/terminal-bench/pull/2302#pullrequestreview-5620096549",
+            "state": "APPROVED",
+            "submitted_at_utc": "2026-10-22T19:59:29Z"
+          }
+        ]
+      },
+      {
+        "pr": 2472,
+        "source_url": "https://github.com/harbor-framework/terminal-bench/pull/2472",
+        "created_at_utc": "2026-10-30T10:54:21Z",
+        "merged_at_utc": "2026-11-03T09:02:45Z",
+        "merge_sha": "2794f06ad44ab2dd061e0d550a4e99152b218b8e",
+        "pr_commits": 2,
+        "files_changed": 3,
+        "explicit_regrade_commands": [
+          "https://github.com/harbor-framework/terminal-bench/pull/2472#issuecomment-6596697015"
+        ],
+        "bot_result_comments": [
+          {
+            "source_url": "https://github.com/harbor-framework/terminal-bench/pull/2472#issuecomment-6596706879",
+            "posted_utc": "2026-11-03T06:04:55Z",
+            "trial_comparisons": 100,
+            "score_gains": 1,
+            "score_losses": 4,
+            "source_jobs": 21
+          }
+        ],
+        "user_account_review_records": [
+          {
+            "url": "https://github.com/harbor-framework/terminal-bench/pull/2472#pullrequestreview-5749442578",
+            "state": "APPROVED",
+            "submitted_at_utc": "2026-11-03T09:02:39Z"
+          }
+        ]
+      },
+      {
+        "pr": 2473,
+        "source_url": "https://github.com/harbor-framework/terminal-bench/pull/2473",
+        "created_at_utc": "2026-10-30T11:06:47Z",
+        "merged_at_utc": "2026-11-03T09:03:01Z",
+        "merge_sha": "2daf480276b22c40c5c2e2301c7ac3096bca83a9",
+        "pr_commits": 2,
+        "files_changed": 3,
+        "explicit_regrade_commands": [
+          "https://github.com/harbor-framework/terminal-bench/pull/2473#issuecomment-6596698634"
+        ],
+        "bot_result_comments": [
+          {
+            "source_url": "https://github.com/harbor-framework/terminal-bench/pull/2473#issuecomment-6596709179",
+            "posted_utc": "2026-11-03T06:05:04Z",
+            "trial_comparisons": 100,
+            "score_gains": 0,
+            "score_losses": 0,
+            "source_jobs": 20
+          }
+        ],
+        "user_account_review_records": [
+          {
+            "url": "https://github.com/harbor-framework/terminal-bench/pull/2473#pullrequestreview-5749445634",
+            "state": "APPROVED",
+            "submitted_at_utc": "2026-11-03T09:02:56Z"
+          }
+        ]
+      }
+    ]
+  }
+}

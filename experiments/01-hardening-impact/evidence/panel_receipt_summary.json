@@ -1,0 +1,128 @@
+{
+  "sources": {
+    "oct_batch1": {
+      "url": "https://github.com/user-attachments/files/34160492/northset-tb41-preregrade-final.tar.gz",
+      "sha256": "16b7f4b7e9585fd8821c575275b0f10310be181bb9565e8340e68474f1bad3a9",
+      "source_url": "https://github.com/harbor-framework/terminal-bench/issues/2256#issuecomment-6512341190",
+      "published_utc": "2026-10-30T01:04:23Z"
+    },
+    "oct_batch2": {
+      "url": "https://github.com/user-attachments/files/34175506/northset-tb41-update.tar.gz",
+      "sha256": "9fb3f2f12f962f88bca7272d4fb4740a2747eaa6823ce82dadf483c5afd7d90d",
+      "source_url": "https://github.com/harbor-framework/terminal-bench/issues/2256#issuecomment-6520025471",
+      "published_utc": "2026-10-30T10:00:33Z"
+    },
+    "nov_release": {
+      "url": "https://github.com/user-attachments/files/34374446/northset-tb41-release-regrade.tar.gz",
+      "sha256": "c1d2708e927f70aaf3615ebe352c6b79c0335e133c92c06fd6d09134f2e95b68",
+      "source_url": "https://github.com/harbor-framework/terminal-bench/issues/2256#issuecomment-6632002242",
+      "published_utc": "2026-11-04T13:33:50Z"
+    }
+  },
+  "by_task": {
+    "embedding-drift-monitor": {
+      "distinct_recorded_passes": 112,
+      "october_by_batch": {
+        "oct_batch1": {
+          "passes_in_frame": 42,
+          "two_fails_with_clean_v400_control": 8
+        },
+        "oct_batch2": {
+          "passes_in_frame": 70,
+          "two_fails_with_clean_v400_control": 5
+        }
+      },
+      "october_controlled_cases_with_quiet_pass": 4,
+      "october_controlled_cases_passing_another_original_run": 10,
+      "october_controlled_cases_passing_variant_C": 8,
+      "october_controlled_cases_passing_tested_correction_candidates": 13,
+      "november": {
+        "nov_first": {
+          "pass": 104,
+          "error": 8
+        },
+        "nov_repeat": {
+          "NA": 104,
+          "error": 4,
+          "pass": 4
+        },
+        "nov_quiet_repeat": {
+          "NA": 108,
+          "pass": 3,
+          "error": 1
+        },
+        "nov_v410_published_package": {
+          "NA": 112
+        }
+      },
+      "nov_clean_pass_in_any_main_attempt_among_october_controlled_cases": 12,
+      "nov_clean_pass_in_any_main_attempt_among_all": 111,
+      "source_ids_linked_only_by_publisher_crosswalk": 15,
+      "upstream_run_count_by_lane": {
+        "nov_release": 136,
+        "oct_batch1": 69,
+        "oct_batch2": 85,
+        "oct_same_vm": 54
+      },
+      "task_seconds_sum_where_recorded_by_lane": {
+        "oct_batch1": 11243,
+        "oct_batch2": 8250,
+        "oct_same_vm": 7293,
+        "nov_release": 38564
+      },
+      "local_verifier_executions": 0,
+      "independent_correctness_adjudications": 0
+    },
+    "retro-console-soc": {
+      "distinct_recorded_passes": 117,
+      "october_by_batch": {
+        "oct_batch1": {
+          "passes_in_frame": 46,
+          "two_fails_with_clean_v400_control": 4
+        },
+        "oct_batch2": {
+          "passes_in_frame": 71,
+          "two_fails_with_clean_v400_control": 1
+        }
+      },
+      "october_controlled_cases_with_quiet_pass": 0,
+      "october_controlled_cases_passing_another_original_run": 0,
+      "october_controlled_cases_passing_variant_C": 0,
+      "october_controlled_cases_passing_tested_correction_candidates": 1,
+      "november": {
+        "nov_first": {
+          "pass": 113,
+          "fail": 4
+        },
+        "nov_repeat": {
+          "NA": 113,
+          "fail": 4
+        },
+        "nov_quiet_repeat": {
+          "NA": 113,
+          "fail": 4
+        },
+        "nov_v410_published_package": {
+          "NA": 113,
+          "fail": 4
+        }
+      },
+      "nov_clean_pass_in_any_main_attempt_among_october_controlled_cases": 1,
+      "nov_clean_pass_in_any_main_attempt_among_all": 113,
+      "source_ids_linked_only_by_publisher_crosswalk": 19,
+      "upstream_run_count_by_lane": {
+        "nov_release": 129,
+        "oct_batch2": 73,
+        "oct_batch1": 54,
+        "nov_packages": 8
+      },
+      "task_seconds_sum_where_recorded_by_lane": {
+        "oct_batch1": 15485,
+        "oct_batch2": 16880,
+        "nov_release": 28624
+      },
+      "local_verifier_executions": 0,
+      "independent_correctness_adjudications": 0
+    }
+  }
+}

@@ -1,0 +1,1047 @@
+{
+  "scope": "Upstream declared environment, verifier, agent and artifact configuration; actual image availability, wall time, spending, and restoration fidelity require separate measurements. Null denotes an absent field.",
+  "rows": [
+    {
+      "unit_id": "pr1990-build-isolation",
+      "version": "V0",
+      "commit_sha": "6b064bc284c656d8e288cc5c66367f1229f530e9",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/6b064bc284c656d8e288cc5c66367f1229f530e9/tasks/mvcc-lsm-compaction/task.toml",
+      "git_blob": "615bed4cc587fd902ff551911bdf4b74514e7ee5",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0,
+          "mcp_servers": [],
+          "env": {}
+        },
+        "verifier": {
+          "timeout_sec": 900.0,
+          "environment_mode": "separate",
+          "env": {}
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/Makefile",
+          "/app/crash_report.txt",
+          "/app/include/mvcc_lsm/flush_builder.h",
+          "/app/include/mvcc_lsm/lsm_db.h",
+          "/app/include/mvcc_lsm/snapshot_context.h",
+          "/app/include/mvcc_lsm/types.h",
+          "/app/include/mvcc_lsm/version.h",
+          "/app/include/mvcc_lsm/version_store.h",
+          "/app/src/flush_builder.cc",
+          "/app/src/lsm_db.cc",
+          "/app/src/snapshot_context.cc",
+          "/app/src/version_store.cc",
+          "/app/tests/regression_test.cc",
+          "/app/tests/stress_repro.cc"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr1990-build-isolation",
+      "version": "V1",
+      "commit_sha": "8fe2e78678aa3c4da8a36d1e9468e845cb9e6f10",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/8fe2e78678aa3c4da8a36d1e9468e845cb9e6f10/tasks/mvcc-lsm-compaction/task.toml",
+      "git_blob": "fe47a9080938166994bb7b3f46201d8501d4dc03",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0,
+          "mcp_servers": [],
+          "env": {}
+        },
+        "verifier": {
+          "timeout_sec": 900.0,
+          "environment_mode": "separate",
+          "env": {}
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/Makefile",
+          "/app/crash_report.txt",
+          "/app/include/mvcc_lsm/flush_builder.h",
+          "/app/include/mvcc_lsm/lsm_db.h",
+          "/app/include/mvcc_lsm/snapshot_context.h",
+          "/app/include/mvcc_lsm/types.h",
+          "/app/include/mvcc_lsm/version.h",
+          "/app/include/mvcc_lsm/version_store.h",
+          "/app/src/flush_builder.cc",
+          "/app/src/lsm_db.cc",
+          "/app/src/snapshot_context.cc",
+          "/app/src/version_store.cc",
+          "/app/tests/regression_test.cc",
+          "/app/tests/stress_repro.cc"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr1990-build-isolation",
+      "version": "V2",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/mvcc-lsm-compaction/task.toml",
+      "git_blob": "b15f638267810909417a233eb7be4e71d23e772c",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0,
+          "mcp_servers": [],
+          "env": {}
+        },
+        "verifier": {
+          "timeout_sec": 900.0,
+          "environment_mode": "separate",
+          "env": {}
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/Makefile",
+          "/app/crash_report.txt",
+          "/app/include/mvcc_lsm/flush_builder.h",
+          "/app/include/mvcc_lsm/lsm_db.h",
+          "/app/include/mvcc_lsm/snapshot_context.h",
+          "/app/include/mvcc_lsm/types.h",
+          "/app/include/mvcc_lsm/version.h",
+          "/app/include/mvcc_lsm/version_store.h",
+          "/app/src/flush_builder.cc",
+          "/app/src/lsm_db.cc",
+          "/app/src/snapshot_context.cc",
+          "/app/src/version_store.cc",
+          "/app/tests/regression_test.cc",
+          "/app/tests/stress_repro.cc"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr1990-build-isolation",
+      "version": "release",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/mvcc-lsm-compaction/task.toml",
+      "git_blob": "b15f638267810909417a233eb7be4e71d23e772c",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0,
+          "mcp_servers": [],
+          "env": {}
+        },
+        "verifier": {
+          "timeout_sec": 900.0,
+          "environment_mode": "separate",
+          "env": {}
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/Makefile",
+          "/app/crash_report.txt",
+          "/app/include/mvcc_lsm/flush_builder.h",
+          "/app/include/mvcc_lsm/lsm_db.h",
+          "/app/include/mvcc_lsm/snapshot_context.h",
+          "/app/include/mvcc_lsm/types.h",
+          "/app/include/mvcc_lsm/version.h",
+          "/app/include/mvcc_lsm/version_store.h",
+          "/app/src/flush_builder.cc",
+          "/app/src/lsm_db.cc",
+          "/app/src/snapshot_context.cc",
+          "/app/src/version_store.cc",
+          "/app/tests/regression_test.cc",
+          "/app/tests/stress_repro.cc"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2060-install-isolation",
+      "version": "V0",
+      "commit_sha": "c2ce377a04fe21a5b7d149f570ce42511356d776",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/c2ce377a04fe21a5b7d149f570ce42511356d776/tasks/ontology-kg-querying/task.toml",
+      "git_blob": "3bc6eadbd66c8d07a1f4f48271da3b19365bdec8",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1200.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0,
+          "mcp_servers": [],
+          "env": {}
+        },
+        "verifier": {
+          "timeout_sec": 1500.0,
+          "environment_mode": "separate",
+          "env": {}
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/pipeline.py",
+          "/app/cross_border_operational_points.rq",
+          "/app/qualified_cross_border_points.rq",
+          "/app/requirements.txt",
+          "/app/2024-q2/unified.ttl",
+          "/app/2024-q2/austria_2024_q2.ttl",
+          "/app/2024-q2/belgium_2024_q2.ttl",
+          "/app/2024-q2/germany_2024_q2.ttl",
+          "/app/2024-q2/greece_2024_q2.ttl",
+          "/app/2024-q2/italy_2024_q2.ttl",
+          "/app/2024-q2/netherlands_2024_q2.ttl",
+          "/app/2024-q2/ontology_core.owl",
+          "/app/2024-q2/ontology_network.owl",
+          "/app/2024-q2/validation_shapes.owl",
+          "/app/2024-q2/ontology_vehicle.owl",
+          "/app/2024-q2/slovenia_2024_q2.ttl",
+          "/app/2024-q2/spain_2024_q2.ttl"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2060-install-isolation",
+      "version": "V1",
+      "commit_sha": "6b064bc284c656d8e288cc5c66367f1229f530e9",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/6b064bc284c656d8e288cc5c66367f1229f530e9/tasks/ontology-kg-querying/task.toml",
+      "git_blob": "182d7af3816e2433d300e436cf84ac60fa220583",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1200.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0,
+          "mcp_servers": [],
+          "env": {}
+        },
+        "verifier": {
+          "timeout_sec": 1500.0,
+          "environment_mode": "separate",
+          "env": {}
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/pipeline.py",
+          "/app/cross_border_operational_points.rq",
+          "/app/qualified_cross_border_points.rq",
+          "/app/requirements.txt",
+          "/app/2024-q2/unified.ttl",
+          "/app/2024-q2/austria_2024_q2.ttl",
+          "/app/2024-q2/belgium_2024_q2.ttl",
+          "/app/2024-q2/germany_2024_q2.ttl",
+          "/app/2024-q2/greece_2024_q2.ttl",
+          "/app/2024-q2/italy_2024_q2.ttl",
+          "/app/2024-q2/netherlands_2024_q2.ttl",
+          "/app/2024-q2/ontology_core.owl",
+          "/app/2024-q2/ontology_network.owl",
+          "/app/2024-q2/validation_shapes.owl",
+          "/app/2024-q2/ontology_vehicle.owl",
+          "/app/2024-q2/slovenia_2024_q2.ttl",
+          "/app/2024-q2/spain_2024_q2.ttl"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2060-install-isolation",
+      "version": "V2",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/ontology-kg-querying/task.toml",
+      "git_blob": "8126637c66689d6e3376095ba193da1b842a866a",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1200.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0,
+          "mcp_servers": [],
+          "env": {}
+        },
+        "verifier": {
+          "timeout_sec": 1500.0,
+          "environment_mode": "separate",
+          "env": {}
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/pipeline.py",
+          "/app/cross_border_operational_points.rq",
+          "/app/qualified_cross_border_points.rq",
+          "/app/requirements.txt",
+          "/app/2024-q2/unified.ttl",
+          "/app/2024-q2/austria_2024_q2.ttl",
+          "/app/2024-q2/belgium_2024_q2.ttl",
+          "/app/2024-q2/germany_2024_q2.ttl",
+          "/app/2024-q2/greece_2024_q2.ttl",
+          "/app/2024-q2/italy_2024_q2.ttl",
+          "/app/2024-q2/netherlands_2024_q2.ttl",
+          "/app/2024-q2/ontology_core.owl",
+          "/app/2024-q2/ontology_network.owl",
+          "/app/2024-q2/validation_shapes.owl",
+          "/app/2024-q2/ontology_vehicle.owl",
+          "/app/2024-q2/slovenia_2024_q2.ttl",
+          "/app/2024-q2/spain_2024_q2.ttl"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2060-install-isolation",
+      "version": "release",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/ontology-kg-querying/task.toml",
+      "git_blob": "8126637c66689d6e3376095ba193da1b842a866a",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1200.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0,
+          "mcp_servers": [],
+          "env": {}
+        },
+        "verifier": {
+          "timeout_sec": 1500.0,
+          "environment_mode": "separate",
+          "env": {}
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/pipeline.py",
+          "/app/cross_border_operational_points.rq",
+          "/app/qualified_cross_border_points.rq",
+          "/app/requirements.txt",
+          "/app/2024-q2/unified.ttl",
+          "/app/2024-q2/austria_2024_q2.ttl",
+          "/app/2024-q2/belgium_2024_q2.ttl",
+          "/app/2024-q2/germany_2024_q2.ttl",
+          "/app/2024-q2/greece_2024_q2.ttl",
+          "/app/2024-q2/italy_2024_q2.ttl",
+          "/app/2024-q2/netherlands_2024_q2.ttl",
+          "/app/2024-q2/ontology_core.owl",
+          "/app/2024-q2/ontology_network.owl",
+          "/app/2024-q2/validation_shapes.owl",
+          "/app/2024-q2/ontology_vehicle.owl",
+          "/app/2024-q2/slovenia_2024_q2.ttl",
+          "/app/2024-q2/spain_2024_q2.ttl"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2134-integration",
+      "version": "V0",
+      "commit_sha": "5db3b51814ba7fee7d3275bc3dea1a098bf128ad",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/5db3b51814ba7fee7d3275bc3dea1a098bf128ad/tasks/embedding-drift-monitor/task.toml",
+      "git_blob": "9c2749a72a541388190a411d32723675a20d9390",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0
+        },
+        "verifier": {
+          "timeout_sec": 300.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/drift_monitor",
+          "/app/data"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2134-integration",
+      "version": "V1",
+      "commit_sha": "fb107622e773f7efb75042d08991d55b93640b58",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/fb107622e773f7efb75042d08991d55b93640b58/tasks/embedding-drift-monitor/task.toml",
+      "git_blob": "396865a0c5b92fa690dedfa86321d57b7b0e3241",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0
+        },
+        "verifier": {
+          "timeout_sec": 300.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/drift_monitor",
+          "/app/data"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2134-integration",
+      "version": "V2",
+      "commit_sha": "2daf480276b22c40c5c2e2301c7ac3096bca83a9",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/2daf480276b22c40c5c2e2301c7ac3096bca83a9/tasks/embedding-drift-monitor/task.toml",
+      "git_blob": "1885d87afb5ae7ae415518c216dbc3cf7294e04d",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0
+        },
+        "verifier": {
+          "timeout_sec": 300.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/drift_monitor",
+          "/app/data"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2134-integration",
+      "version": "release",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/embedding-drift-monitor/task.toml",
+      "git_blob": "1885d87afb5ae7ae415518c216dbc3cf7294e04d",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0
+        },
+        "verifier": {
+          "timeout_sec": 300.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/drift_monitor",
+          "/app/data"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2302-integration",
+      "version": "V0",
+      "commit_sha": "58a97b0831627394a04c32d0d7097786ef2ca067",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/58a97b0831627394a04c32d0d7097786ef2ca067/tasks/retro-console-soc/task.toml",
+      "git_blob": "4f6c97e89a3f2d3e2d2aac7ad8de1b7a03da745a",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0
+        },
+        "verifier": {
+          "timeout_sec": 1200.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/src/"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2302-integration",
+      "version": "V1",
+      "commit_sha": "7dcecbd7e5427bec70b013da5549667ceaace041",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/7dcecbd7e5427bec70b013da5549667ceaace041/tasks/retro-console-soc/task.toml",
+      "git_blob": "549653c0b028c0104cf4facd3a750917d07bfd04",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0
+        },
+        "verifier": {
+          "timeout_sec": 1200.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/src/"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2302-integration",
+      "version": "V2",
+      "commit_sha": "2794f06ad44ab2dd061e0d550a4e99152b218b8e",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/2794f06ad44ab2dd061e0d550a4e99152b218b8e/tasks/retro-console-soc/task.toml",
+      "git_blob": "35788e69f8481d2d909d78555cb360819fdd6d25",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0
+        },
+        "verifier": {
+          "timeout_sec": 1200.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/src/"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2302-integration",
+      "version": "release",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/retro-console-soc/task.toml",
+      "git_blob": "35788e69f8481d2d909d78555cb360819fdd6d25",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0
+        },
+        "verifier": {
+          "timeout_sec": 1200.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/src/"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2455-integration",
+      "version": "V0",
+      "commit_sha": "93b2dc579e04b7ac2cc46c90830ffd665966db29",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/93b2dc579e04b7ac2cc46c90830ffd665966db29/tasks/session-window-debug/task.toml",
+      "git_blob": "ff9f6dc8c35bf8d8ba20c75ca4e6464755ab4b30",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240
+        },
+        "verifier": {
+          "timeout_sec": 300.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/app/"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2455-integration",
+      "version": "V1",
+      "commit_sha": "fe49f7094fbd179911d4b3701c37efada7d05cea",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/fe49f7094fbd179911d4b3701c37efada7d05cea/tasks/session-window-debug/task.toml",
+      "git_blob": "44afbd52eca42ae500e9cd97b350a029b79d1911",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240
+        },
+        "verifier": {
+          "timeout_sec": 300.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/app/"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2455-integration",
+      "version": "V2",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/session-window-debug/task.toml",
+      "git_blob": "4773798b098f83a0954cdf9589584ce436636d0b",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240
+        },
+        "verifier": {
+          "timeout_sec": 300.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/app/"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2455-integration",
+      "version": "release",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/session-window-debug/task.toml",
+      "git_blob": "4773798b098f83a0954cdf9589584ce436636d0b",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 600.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240
+        },
+        "verifier": {
+          "timeout_sec": 300.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/app/"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2461-rebuild",
+      "version": "V0",
+      "commit_sha": "526a2603c5cbf704fa6bafab340b24622f6503c3",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/526a2603c5cbf704fa6bafab340b24622f6503c3/tasks/freecad-platform-drawing/task.toml",
+      "git_blob": "14fea64b5965aeb01587c45025e5cddc0df112a2",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1800.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0,
+          "mcp_servers": [],
+          "env": {}
+        },
+        "verifier": {
+          "timeout_sec": 600.0,
+          "environment_mode": "separate",
+          "env": {}
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/build_part.py",
+          "/app/part.FCStd"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2461-rebuild",
+      "version": "V1",
+      "commit_sha": "5cabdec0ec07f263b79a207c1a42f9bc2a9f5fb0",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/5cabdec0ec07f263b79a207c1a42f9bc2a9f5fb0/tasks/freecad-platform-drawing/task.toml",
+      "git_blob": "43f334254677d9d494f6205af69bc6b7c962d912",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1800.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0,
+          "mcp_servers": [],
+          "env": {}
+        },
+        "verifier": {
+          "timeout_sec": 600.0,
+          "environment_mode": "separate",
+          "env": {}
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/build_part.py",
+          "/app/part.FCStd"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2461-rebuild",
+      "version": "V2",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/freecad-platform-drawing/task.toml",
+      "git_blob": "58bde0f6a5610829d3f7b89e92d7a2ccdb4e0856",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1800.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0,
+          "mcp_servers": [],
+          "env": {}
+        },
+        "verifier": {
+          "timeout_sec": 600.0,
+          "environment_mode": "separate",
+          "env": {}
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/build_part.py",
+          "/app/part.FCStd"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2461-rebuild",
+      "version": "release",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/freecad-platform-drawing/task.toml",
+      "git_blob": "58bde0f6a5610829d3f7b89e92d7a2ccdb4e0856",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1800.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0,
+          "mcp_servers": [],
+          "env": {}
+        },
+        "verifier": {
+          "timeout_sec": 600.0,
+          "environment_mode": "separate",
+          "env": {}
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/build_part.py",
+          "/app/part.FCStd"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2533-heading-consistency",
+      "version": "V0",
+      "commit_sha": "7347cef301293ded8229ae3c4f1f2e7598c279bb",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/7347cef301293ded8229ae3c4f1f2e7598c279bb/tasks/cargo-flight-dispatch/task.toml",
+      "git_blob": "ee67e8083c6a7ef234ae9004fcec4e5f317b242d",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1200.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0
+        },
+        "verifier": {
+          "environment_mode": "separate",
+          "timeout_sec": 600.0
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/navigation.py",
+          "/app/aircraft.py",
+          "/app/dispatch.py",
+          "/app/requirements.txt",
+          "/app/apt-packages.txt"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2533-heading-consistency",
+      "version": "V1",
+      "commit_sha": "739cdddc29b94c4fd082cfb62218c34a48a3a174",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/739cdddc29b94c4fd082cfb62218c34a48a3a174/tasks/cargo-flight-dispatch/task.toml",
+      "git_blob": "a0e1d03dc91891722d83ad29b641ed9ad02eeebb",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1200.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0
+        },
+        "verifier": {
+          "environment_mode": "separate",
+          "timeout_sec": 600.0
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/navigation.py",
+          "/app/aircraft.py",
+          "/app/dispatch.py",
+          "/app/requirements.txt",
+          "/app/apt-packages.txt"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2533-heading-consistency",
+      "version": "V2",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/cargo-flight-dispatch/task.toml",
+      "git_blob": "a0e1d03dc91891722d83ad29b641ed9ad02eeebb",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1200.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0
+        },
+        "verifier": {
+          "environment_mode": "separate",
+          "timeout_sec": 600.0
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/navigation.py",
+          "/app/aircraft.py",
+          "/app/dispatch.py",
+          "/app/requirements.txt",
+          "/app/apt-packages.txt"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2533-heading-consistency",
+      "version": "release",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/cargo-flight-dispatch/task.toml",
+      "git_blob": "a0e1d03dc91891722d83ad29b641ed9ad02eeebb",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1200.0,
+          "cpus": 2,
+          "memory_mb": 4096,
+          "storage_mb": 10240,
+          "gpus": 0
+        },
+        "verifier": {
+          "environment_mode": "separate",
+          "timeout_sec": 600.0
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/navigation.py",
+          "/app/aircraft.py",
+          "/app/dispatch.py",
+          "/app/requirements.txt",
+          "/app/apt-packages.txt"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2535-performance-repeatability",
+      "version": "V0",
+      "commit_sha": "9d2b28b4e6b76369d02a4ac39815f9e8f1c1262e",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/9d2b28b4e6b76369d02a4ac39815f9e8f1c1262e/tasks/distributed-dedup/task.toml",
+      "git_blob": "0fbcdc549dfff7791de0deef6d67fe5efaaa94c2",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1800.0,
+          "cpus": 8,
+          "memory_mb": 16384,
+          "storage_mb": 15000,
+          "gpus": 0
+        },
+        "verifier": {
+          "timeout_sec": 1800.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/submission/src/main/scala/tb/dedup/submission/SubmissionDedup.scala"
+        ]
+      },
+      "changed_contract_sections_vs_v0": []
+    },
+    {
+      "unit_id": "pr2535-performance-repeatability",
+      "version": "V1",
+      "commit_sha": "ac32d7e52246edfa15a27360236fc2da2301df83",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/ac32d7e52246edfa15a27360236fc2da2301df83/tasks/distributed-dedup/task.toml",
+      "git_blob": "77bcb06b89250fbe344cd30de61d48f37012d675",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1800.0,
+          "cpus": 8,
+          "memory_mb": 16384,
+          "storage_mb": 15000,
+          "gpus": 0
+        },
+        "verifier": {
+          "timeout_sec": 3900.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/submission/src/main/scala/tb/dedup/submission/SubmissionDedup.scala"
+        ]
+      },
+      "changed_contract_sections_vs_v0": [
+        "verifier"
+      ]
+    },
+    {
+      "unit_id": "pr2535-performance-repeatability",
+      "version": "V2",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/distributed-dedup/task.toml",
+      "git_blob": "77bcb06b89250fbe344cd30de61d48f37012d675",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1800.0,
+          "cpus": 8,
+          "memory_mb": 16384,
+          "storage_mb": 15000,
+          "gpus": 0
+        },
+        "verifier": {
+          "timeout_sec": 3900.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/submission/src/main/scala/tb/dedup/submission/SubmissionDedup.scala"
+        ]
+      },
+      "changed_contract_sections_vs_v0": [
+        "verifier"
+      ]
+    },
+    {
+      "unit_id": "pr2535-performance-repeatability",
+      "version": "release",
+      "commit_sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+      "source_url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/distributed-dedup/task.toml",
+      "git_blob": "77bcb06b89250fbe344cd30de61d48f37012d675",
+      "configuration": {
+        "environment": {
+          "build_timeout_sec": 1800.0,
+          "cpus": 8,
+          "memory_mb": 16384,
+          "storage_mb": 15000,
+          "gpus": 0
+        },
+        "verifier": {
+          "timeout_sec": 3900.0,
+          "environment_mode": "separate"
+        },
+        "agent": {
+          "timeout_sec": 28800.0
+        },
+        "artifacts": [
+          "/app/submission/src/main/scala/tb/dedup/submission/SubmissionDedup.scala"
+        ]
+      },
+      "changed_contract_sections_vs_v0": [
+        "verifier"
+      ]
+    }
+  ]
+}
