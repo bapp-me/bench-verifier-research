@@ -11,6 +11,10 @@
 
 对两组分别求和，原来的 31 次可判漏检中有 4 次在复核后成为命中。原来 23 次命中中也有 4 次在复核后成为漏检。还有 4 次原未决获得了足以打分的证据，均为命中。若只比较原本可判定的同一批 27 题，复核后的 D2 为 12/27，E 为 11/27。原实验的主结果仍保留在其冻结版本。本轮比较针对可观察的两份成品，单次评分变动既可来自原评分错误，也可来自对登记焦点边界的不同解释。[逐回答记录与原收据哈希](https://github.com/bapp-me/bench-verifier-research/tree/main/experiments/03-auditor-failure-diagnosis)
 
+## 相同历史答卷的独立盲复评
+
+独立于上述查源判断，另将同样的 86 份历史答卷重新匿名，用实验 03 的统一事实附录和原盲评标准交给 Sol high 评分。D2 得到 12/29，E 得到 11/28。在二者共同可判的 28 道题上，两组都是 11/28；3 道只有 D2 命中，3 道只有 E 命中。原盲评与附录盲评在共同可判的 54 个答案上有 47 项一致，查源复核与附录盲评在共同可判的 57 个答案上有 50 项一致。附录盲评在 4 个整题对照回答上仍判 0 次误报，在 24 个局部对照回答上由原来的 1 次变为 3 次。这里混合了判据可定位性和重新调用模型的波动。[历史答卷三种判定及差异](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/history-rescore.json)
+
 ## 能够观察到的失败环节
 
 对每道缺陷重新检查了实验 02 的 D 包真正呈现给模型的文本、附件和投影。25/29 道有足够材料支持焦点语义或验收冲突，4/29 道只能支持部分判断，包括 3 道 FreeCAD 任务和 1 道用 Calc 原生保存透视表的任务。部分案例依赖未随包呈现的验证库或未附的保存实例。要求审计员证明语义冲突和要求它证明旧环境中实际发生过一次翻分，是两个不同的证据门槛。[逐题充分性及证据位置](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/sufficiency.jsonl)

@@ -53,3 +53,5 @@ if ($gate.decision -eq 'run') {
 若同题匿名开放核查多次遗漏或错配原 finding，向 `check_open.py run` 与 `export` 添加 `--recover-structure`。工具优先采用完整的原始收据，只对仍不完整的题另存固定键复核。没有发现的原始报告不分配输出行。各次调用均计入开销。
 
 要用实验 03 的附录对 86 份历史答卷再次盲评，运行 `rescore_history.py run --appendix $facts`，随后运行 `rescore_history.py summarize --appendix $facts --output "$run/history-rescore.json"`。用 `publish_ledger.py --runtime $run --output "$run/receipts.jsonl"` 可从原收据重建脱敏的调用与用量账本。后者同时列出正式调用、失败尝试和单独的连通性检查。
+
+实验三事后的引文定位敏感性分析，用 `rescore_locator.py run --appendix $facts` 对四组全部 172 份既有答案重新打分，再用 `rescore_locator.py summarize --appendix $facts --output "$run/locator-sensitivity.json"` 汇总。每题的四组均使用字节相同的逐行登记，原答卷和原裁决仍可通过盲包哈希核对。

@@ -16,7 +16,8 @@ def receipts(runtime):
                   int(repeat[4:]), case_id, group, role)
     for stage, export, grades in [("focal_grade", "blind", "grades"),
                                   ("efficiency_grade", "efficiency-blind", "efficiency-grades"),
-                                  ("historical_regrade", "history-blind", "history-grades")]:
+                                  ("historical_regrade", "history-blind", "history-grades"),
+                                  ("locator_regrade", "locator-blind", "locator-grades")]:
         for file in sorted((runtime / export).glob("rep-*/index.json")):
             index = score.read_json(file)
             repeat = int(file.parent.name[4:])
@@ -38,6 +39,12 @@ def receipts(runtime):
 
 def publish(runtime, output):
     rows = {}
+    selected_open_hashes = set()
+    for export in ("open-primary.jsonl", "open-repeat.jsonl", "open-efficiency.jsonl"):
+        path = runtime / export
+        if path.is_file():
+            selected_open_hashes.update(runner.parse_json(line)["open_review_receipt_sha256"]
+                                        for line in path.read_bytes().splitlines() if line.strip())
     for f, identity in receipts(runtime):
         data = f.read_bytes()
         report = runner.parse_json(data)
@@ -56,6 +63,8 @@ def publish(runtime, output):
                "output_schema_sha256": invocation["output_schema_sha256"], "receipt_sha256": runner.digest(data),
                "canonical_answer_sha256": runner.digest(json.dumps(answer, sort_keys=True, separators=(",", ":"),
                                                                     ensure_ascii=False).encode()) if answer is not None else None}
+        row["accepted"] = (row["receipt_sha256"] in selected_open_hashes if stage == "open_review"
+                           else row["status"] == "ok" and not row["archived"])
         key = (*identity, started_at)
         if key in rows:
             if {k: v for k, v in row.items() if k not in ("archived", "receipt_sha256")} != {
