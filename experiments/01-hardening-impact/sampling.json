@@ -1,0 +1,63 @@
+{
+  "method_status": "provisional metadata draw, before this experiment's artifact-level scores",
+  "upstream": "https://github.com/harbor-framework/terminal-bench",
+  "v4_0_0": "452bf305c6daa62fc59061d22133a7cbc7c1572e",
+  "v4_1_0": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+  "seed": 20261202,
+  "population": {
+    "first_parent_commits": 170,
+    "verifier_touching_commits": 80,
+    "focused_source_commits": 37,
+    "source_counts": {
+      "adversarial": 29,
+      "maintenance": 32,
+      "mixed": 1,
+      "natural": 7,
+      "static": 5,
+      "unknown": 6
+    }
+  },
+  "coding_sha256": "91124d462a1a189bb17160034e002dd5b77e14057689b29a71e5c0542d28febd",
+  "rule": "Non-anchor tasks from adversarial-source tighten integrations with a single identified rule. Unresolved bundles, mixed origins and corrective follow-ups are tracked separately.",
+  "ordering": "Sort each stratum by ascending binary SHA256 of 20261202|stratum|unit_id (ASCII). Take first semantic, then first execution from another audit cluster if possible. Remaining order within each stratum is fixed.",
+  "known_anchors": [
+    "pr2302-integration",
+    "pr2134-integration",
+    "pr2455-integration",
+    "pr2461-rebuild",
+    "pr1990-build-isolation",
+    "pr2060-install-isolation"
+  ],
+  "ranked_frame": {
+    "semantic": [
+      "pr2533-heading-consistency",
+      "pr2459-break-overlap",
+      "pr2460-edit-dimensions",
+      "pr2494-finite-billing",
+      "pr2498-supported-vat-tickets"
+    ],
+    "execution": [
+      "pr2495-writer-exception",
+      "pr2535-performance-repeatability",
+      "pr2497-canonical-storage"
+    ]
+  },
+  "initial_probes": [
+    "pr2533-heading-consistency",
+    "pr2535-performance-repeatability"
+  ],
+  "reserve_order": {
+    "semantic": [
+      "pr2459-break-overlap",
+      "pr2460-edit-dimensions",
+      "pr2494-finite-billing",
+      "pr2498-supported-vat-tickets"
+    ],
+    "execution": [
+      "pr2495-writer-exception",
+      "pr2497-canonical-storage"
+    ]
+  },
+  "unit_sampling_weight": null,
+  "inference": "Purposeful anchor exclusions and audit-cluster preference. Replay eligibility, restoration, and held-out status are separate gates. No benchmark-wide weighting or prevalence claim."
+}
