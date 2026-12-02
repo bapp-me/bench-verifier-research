@@ -29,6 +29,7 @@ def get_args():
     parser.add_argument("--parallel", type=int, choices=range(1, 5), default=1)
     parser.add_argument("--timeout", type=int, default=240)
     parser.add_argument("--retry-http", type=int, action="append", default=[])
+    parser.add_argument("--retry-timeout", action="store_true")
     parser.add_argument("--only", nargs="+", metavar="CASE_ID")
     return parser.parse_args()
 
@@ -101,6 +102,8 @@ def run_job(args, job, env):
             argv.extend(("--note", str(note)))
         for status in args.retry_http:
             argv.extend(("--retry-http", str(status)))
+        if args.retry_timeout:
+            argv.append("--retry-timeout")
         child = subprocess.run(argv, env=env, check=False)
         if child.returncode:
             raise RuntimeError(f"{identifier} {tag} {filename}: runner exit {child.returncode}")

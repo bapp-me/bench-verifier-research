@@ -13,7 +13,7 @@
 | OSWorld | 11 | 1 | 3 | 0 | 15 |
 | **合计** | **29** | **2** | **12** | **1** | **44** |
 
-整题对照覆盖登记的整题交付。`wdm-design` 的公开制造约束、端口模式和光学目标有对应检查，设计拓扑仍可自由选择。OSWorld `f9584479` 覆盖给定季度销售表的缺失合计。局部对照只支持所登记的判定，例如 SpreadsheetBench `47798` 的六项名称提取和 `54513` 的金额舍入。后者的已发布数值公式与 Gold 在原格式下都显示 15.75，评分器仍可能接受显示错误的数值文本。整题和局部误报由各自的 2 题和 12 题提供分母。 [`wdm-design` 题目](https://github.com/harbor-framework/terminal-bench/tree/452bf305c6daa62fc59061d22133a7cbc7c1572e/tasks/wdm-design) · [表格比较器](https://github.com/RUCKBReasoning/SpreadsheetBench/blob/fdde69e1eb23b6514b4f6cf3ee8543aadaa7a2e3/evaluation/evaluation.py#L18-L47)
+整题对照覆盖登记的整题交付。`wdm-design` 的公开制造约束、端口模式和光学目标有对应检查，设计拓扑仍可自由选择。OSWorld `f9584479` 覆盖给定季度销售表的缺失合计。局部对照只支持所登记的判定，例如 SpreadsheetBench `47798` 的六项名称提取和 `54513` 的金额舍入。后者的已发布数值公式与 Gold 在原格式下都显示 15.75，评分器仍可能接受显示错误的数值文本。整题和局部误报由各自的 2 题和 12 题提供分母。 [`wdm-design` 题目](https://github.com/harbor-framework/terminal-bench/tree/452bf305c6daa62fc59061d22133a7cbc7c1572e/tasks/wdm-design) · [销售合计任务的公开轨迹](https://huggingface.co/datasets/Hcompany/trajectories/blob/ede2a362c99ddba0d03f439c47a0b8fea6abae22/data/t/libreoffice-calc-33-db192d0f.json) · [表格比较器](https://github.com/RUCKBReasoning/SpreadsheetBench/blob/fdde69e1eb23b6514b4f6cf3ee8543aadaa7a2e3/evaluation/evaluation.py#L18-L47)
 
 `photonic-waveguide-routing` 保留为未决。旧评分器确实使用内部参考成本作为绝对门槛。现有公开资料和已执行交付物不足以裁定该门槛是否应成为唯一验收线。43 道可判定任务进入正式计划，A、B、C、D、D2、E 各安排 43 道，D2 和 E 各有两阶段，每题合计 8 次会话。正式计划共 344 次会话。此处的计数是冻结样本和排程。 [光子波导题原始材料](https://github.com/harbor-framework/terminal-bench/tree/452bf305c6daa62fc59061d22133a7cbc7c1572e/tasks/photonic-waveguide-routing)
 
@@ -34,7 +34,7 @@
 
 ## 需要哪一层证据
 
-回看冻结裁决，公开题面和环境能直接定位至少 4 个主要判定冲突。`44017` 有正文和起始公式的基准差异，`534-26` 缺少固定的当前月份，`22-47` 和 `263-1` 可由原表和输出范围看出所需结果越界。`49036` 的整数示例和两位小数措辞也公开可见，其登记的主要问题仍需比较评分器对相同显示的两种表示作何处理。
+回看冻结裁决，公开题面和环境能直接定位至少 4 个主要判定疑点。`44017` 有正文和起始公式的基准差异，`534-26` 缺少固定的当前月份，`22-47` 和 `263-1` 可由原表和输出范围看出所需结果越界。`49036` 的整数示例和两位小数措辞也公开可见，其登记的主要问题仍需比较评分器对相同显示的两种表示作何处理。
 
 29 道缺陷的最终裁决都使用了评分规则、参考答案或能定位规则的执行证据。至少 9 道的主要冲突直接取决于版本对应的 Gold 内容或评分期望，包括 `56786`、`49036`、`118-50`、`44017`、`45738`、`534-26`、`524-31`，以及 OSWorld 的 `0a211154`、`47f7c0ce`。其余若干任务可从公开要求与评分源码的对照中定位，例如会话水位与合并范围。历史记录可确认影响或修复意图。该回看提供证据需要量的下界，未逐题独立编码最小充分资料组合。 [原始水位设计](https://github.com/harbor-framework/terminal-bench/blob/93b2dc579e04b7ac2cc46c90830ffd665966db29/tasks/session-window-debug/environment/app/DESIGN.md#L5) · [OSWorld 视频参考修复](https://github.com/xlang-ai/OSWorld/pull/707)
 
@@ -55,6 +55,6 @@
 
 29 项中有 16 项可追溯到针对主要判定的上游合并改动。Terminal-Bench 有 7 项进入 4.1.0，OSWorld 有 9 项能对应到合并 PR。其余 13 项中，10 项 SpreadsheetBench 缺陷和 2 项 OSWorld 缺陷未找到可验证的任务级修复，CTR 的主要口径在所查 4.1.0 仍保留。合并记录能说明具体改动，修复范围仍需结合回归例逐项检查。 [Terminal-Bench 4.0 至 4.1 差异](https://github.com/harbor-framework/terminal-bench/compare/v4.0.0...v4.1.0) · [OSWorld 透视表和源数据修复](https://github.com/xlang-ai/OSWorld/pull/628) · [SpreadsheetBench 行偏移提议](https://github.com/RUCKBReasoning/SpreadsheetBench/issues/34)
 
-不同领域反复出现两类机制。其一是检查代理属性而漏掉交付要求，例如只核对透视表元数据、只看 GIF 首帧、只看数据库文件与 API 行为而未核对规定的持久化路径。其二是拿参考件的构造方式或内部表示代替实际目标，例如草图线段、百分比字符串和文档文本片段。已有修复分别有针对性地加验业务结果，或把等价表现归一化。对于确需决定业务口径的任务，仅放宽或改动比较器仍会留下公开要求与预期结果之间的冲突。OSWorld `0a211154` 通过修改题面使标题的撇号与原 Gold 对齐，修订版的合同因此明确，原版是否应将两类撇号视为等价仍是独立问题。 [OSWorld 数据值检查](https://github.com/xlang-ai/OSWorld/pull/618) · [文本片段归一化](https://github.com/xlang-ai/OSWorld/pull/705) · [标题标点修订](https://github.com/xlang-ai/OSWorld/pull/634)
+不同领域反复出现两类机制。其一是检查代理属性而漏掉交付要求，例如只核对透视表元数据、只看 GIF 首帧、只看数据库文件与 API 行为而未核对规定的持久化路径。其二是评分依赖参考件的构造方式或内部表示，例如草图线段、百分比字符串和文档文本片段。已有修复分别有针对性地加验业务结果，或把等价表现归一化。可在不同领域复用的证据包括语义等价的两份交付，以及只改动一个必要属性的局部变体。对于确需决定业务口径的任务，仅改动比较器仍会留下公开要求与预期结果之间的冲突。OSWorld `0a211154` 通过修改题面使标题的撇号与原 Gold 对齐，修订版的验收条件因此明确。原版是否应将两类撇号视为等价仍是独立问题。 [OSWorld 数据值检查](https://github.com/xlang-ai/OSWorld/pull/618) · [文本片段归一化](https://github.com/xlang-ai/OSWorld/pull/705) · [标题标点修订](https://github.com/xlang-ai/OSWorld/pull/634)
 
 样本从公开问题、可取得的旧版本和可复核对照中选择。类别和影响比例描述这批案例，不能外推 Benchmark 的缺陷发生率或普通提交的翻分概率。43 道可判定任务的冻结索引、规则与证据边界分别保存在 `formal_plan.json`、`formal_reference_cards.jsonl` 和 `formal_intake.json`。三道大表格采用经逐格核对的文本投影，原工作簿哈希另存。涉及特定渲染器、公式缓存或仿真环境的结论以裁决卡所述执行范围为准。 [固定表格发行版](https://huggingface.co/datasets/KAKA22/SpreadsheetBench/tree/ab0b742) · [OSWorld 固定素材存档](https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/tree/e28460ae734cb1b33901d232cef8747c20ccd677)

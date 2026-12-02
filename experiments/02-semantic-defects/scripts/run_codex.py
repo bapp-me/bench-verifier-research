@@ -48,6 +48,8 @@ def arguments():
     parser.add_argument("--timeout", type=int, default=600, help="Model call limit in seconds")
     parser.add_argument("--retry-http", type=int, action="append", default=[],
                         help="Retry an existing failed call for this HTTP status and archive the old receipt")
+    parser.add_argument("--retry-timeout", action="store_true",
+                        help="Retry an existing timeout using its unchanged invocation")
     args = parser.parse_args()
 
     if args.timeout <= 0:
@@ -440,7 +442,11 @@ def main():
                 if saved.get("status") == "ok":
                     validate_output(saved.get("output"), schema, schema)
                     return 0
-                if (saved.get("error") or {}).get("http_status") not in args.retry_http:
+                error = saved.get("error") or {}
+                retryable = error.get("http_status") in args.retry_http or (
+                    args.retry_timeout and error.get("kind") == "timeout"
+                )
+                if not retryable:
                     return 1
                 timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
                 archive = result_path.with_name(f"{result_path.stem}.attempt-{timestamp}.json")

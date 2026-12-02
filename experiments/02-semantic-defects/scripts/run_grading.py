@@ -20,6 +20,7 @@ def main():
     parser.add_argument("--parallel", type=int, choices=range(1, 5), default=4)
     parser.add_argument("--timeout", type=int, default=180)
     parser.add_argument("--retry-http", type=int, action="append", default=[])
+    parser.add_argument("--retry-timeout", action="store_true")
     args = parser.parse_args()
     packets = sorted(path for path in args.blind.iterdir() if (path / "instruction.txt").is_file())
     if not packets:
@@ -38,6 +39,8 @@ def main():
     ]
     for status in args.retry_http:
         common.extend(("--retry-http", str(status)))
+    if args.retry_timeout:
+        common.append("--retry-timeout")
 
     def grade(packet):
         command = common + ["--packet", str(packet), "--result", str(args.output / f"{packet.name}.json")]
