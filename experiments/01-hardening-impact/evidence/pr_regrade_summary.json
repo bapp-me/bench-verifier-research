@@ -1,0 +1,136 @@
+{
+  "source_evidence": "recomputed_from_published_upstream_ci_receipts",
+  "retrieved_on_utc": "2026-12-02",
+  "citation": "https://github.com/harbor-framework/terminal-bench/blob/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/scripts/ci/hosted_regrade.py#L569-L674",
+  "frame": {
+    "adversarial": 29,
+    "mixed": 1,
+    "natural": 7
+  },
+  "scan_status_prs": {
+    "no_upstream_bot_receipt_observed": 7,
+    "scanned": 30
+  },
+  "all_paired_receipts": {
+    "overall": {
+      "task_receipts": 37,
+      "observed_prs": 30,
+      "zero_change_receipts": 17,
+      "rescored": 3172,
+      "changed": 95,
+      "up": 48,
+      "down": 47,
+      "rescore_failed": 22,
+      "skipped": 11
+    },
+    "adversarial": {
+      "task_receipts": 31,
+      "observed_prs": 24,
+      "zero_change_receipts": 16,
+      "rescored": 2620,
+      "changed": 72,
+      "up": 31,
+      "down": 41,
+      "rescore_failed": 17,
+      "skipped": 3
+    },
+    "mixed": {
+      "task_receipts": 0,
+      "observed_prs": 0,
+      "zero_change_receipts": null,
+      "rescored": null,
+      "changed": null,
+      "up": null,
+      "down": null,
+      "rescore_failed": null,
+      "skipped": null
+    },
+    "natural": {
+      "task_receipts": 6,
+      "observed_prs": 6,
+      "zero_change_receipts": 1,
+      "rescored": 552,
+      "changed": 23,
+      "up": 17,
+      "down": 6,
+      "rescore_failed": 5,
+      "skipped": 8
+    }
+  },
+  "latest_paired_receipt_per_pr_and_task": {
+    "overall": {
+      "task_receipts": 30,
+      "observed_prs": 30,
+      "zero_change_receipts": 14,
+      "rescored": 2720,
+      "changed": 72,
+      "up": 42,
+      "down": 30,
+      "rescore_failed": 19,
+      "skipped": 11
+    },
+    "adversarial": {
+      "task_receipts": 24,
+      "observed_prs": 24,
+      "zero_change_receipts": 13,
+      "rescored": 2168,
+      "changed": 49,
+      "up": 25,
+      "down": 24,
+      "rescore_failed": 14,
+      "skipped": 3
+    },
+    "mixed": {
+      "task_receipts": 0,
+      "observed_prs": 0,
+      "zero_change_receipts": null,
+      "rescored": null,
+      "changed": null,
+      "up": null,
+      "down": null,
+      "rescore_failed": null,
+      "skipped": null
+    },
+    "natural": {
+      "task_receipts": 6,
+      "observed_prs": 6,
+      "zero_change_receipts": 1,
+      "rescored": 552,
+      "changed": 23,
+      "up": 17,
+      "down": 6,
+      "rescore_failed": 5,
+      "skipped": 8
+    }
+  },
+  "latest_rule": "Latest creation timestamp (UTC) of the visible upstream bot comment with a parsed numeric denominator, ties by largest numeric issue-comment ID. Sticky edits may post-date creation. Selecting the latest can select a different tested SHA and source subset.",
+  "workload": {
+    "distinct_linked_github_action_runs": 37,
+    "distinct_linked_harbor_regrade_jobs": 640,
+    "distinct_source_jobs": 20,
+    "distinct_pr_sha_task_combinations": 35,
+    "scope_classification_of_paired_receipts": {
+      "all_sources_in_upstream_leaderboard_registry": 37
+    }
+  },
+  "out_of_scope_examples_acknowledged_by_upstream_authors": [
+    {
+      "pr": 2535,
+      "upstream": "https://github.com/harbor-framework/terminal-bench/pull/2535",
+      "fork_receipt": "https://github.com/walkerhughes/terminal-bench/pull/169#issuecomment-6603063448"
+    },
+    {
+      "pr": 2297,
+      "upstream": "https://github.com/harbor-framework/terminal-bench/pull/2297",
+      "fork_receipt": "https://github.com/walkerhughes/terminal-bench/pull/119#issuecomment-6337529376"
+    }
+  ],
+  "scope_limitations": [
+    "Counts are PR-version-by-trial comparisons. Original artifacts may recur across runs and patches.",
+    "Source job IDs are checked against the frozen upstream leaderboard registry and the separate 4.1 chart's original job IDs. Registry membership establishes leaderboard provenance, not independent manual verification of every prompt or solution.",
+    "Only currently visible upstream bot reports are counted. Missing or overwritten comments, fork runs, local runs, incomplete source jobs and human-only reports affect coverage. A missing receipt is not a zero-result run.",
+    "Number changed is based on reward, including any numerical change supported by the bot. It is not an FP, FN, causal patch effect or independent correctness verdict. The compared baseline is a historical reward, not necessarily the integration parent.",
+    "Rescore failures and skips are outside the numeric denominator. No reported change does not establish behavior on outputs without paired scores.",
+    "Regrade jobs and workflow runs measure published maintenance work; no attribution of human hours, monetary cost, or avoided expenditure is made."
+  ]
+}
