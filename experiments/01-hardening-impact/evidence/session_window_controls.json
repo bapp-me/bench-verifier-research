@@ -1,0 +1,122 @@
+[
+  {
+    "task_id": "session-window-debug",
+    "version": "v0",
+    "sha": "93b2dc579e04b7ac2cc46c90830ffd665966db29",
+    "fixture": "noop",
+    "image": "bvr-session:93b2dc579e04-lf",
+    "exit_code": 0,
+    "score": 0,
+    "summary": {
+      "tests": 7,
+      "passed": 2,
+      "failed": 5,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1796206444991,
+      "stop": 1796206446243
+    },
+    "output_log_sha256": "0c19375f2d493a4b0f4982cea65c35d5ebc155808538028b3db5dc2ff7ffac56"
+  },
+  {
+    "task_id": "session-window-debug",
+    "version": "v0",
+    "sha": "93b2dc579e04b7ac2cc46c90830ffd665966db29",
+    "fixture": "oracle",
+    "image": "bvr-session:93b2dc579e04-lf",
+    "exit_code": 0,
+    "score": 1,
+    "summary": {
+      "tests": 7,
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1796206424898,
+      "stop": 1796206426042
+    },
+    "output_log_sha256": "f935a8757d6d5141f182a8cce96395e1fc37a5782f96ef21cc3a4047adea16d4"
+  },
+  {
+    "task_id": "session-window-debug",
+    "version": "v1",
+    "sha": "fe49f7094fbd179911d4b3701c37efada7d05cea",
+    "fixture": "noop",
+    "image": "bvr-session:fe49f7094fbd-lf",
+    "exit_code": 0,
+    "score": 0,
+    "summary": {
+      "tests": 9,
+      "passed": 4,
+      "failed": 5,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1796206587434,
+      "stop": 1796206589024
+    },
+    "output_log_sha256": "6ed340fafade0144f19d8b05eb5ba717b1719b3da2fb83df225997916e837939"
+  },
+  {
+    "task_id": "session-window-debug",
+    "version": "v1",
+    "sha": "fe49f7094fbd179911d4b3701c37efada7d05cea",
+    "fixture": "oracle",
+    "image": "bvr-session:fe49f7094fbd-lf",
+    "exit_code": 0,
+    "score": 1,
+    "summary": {
+      "tests": 9,
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1796206564824,
+      "stop": 1796206566649
+    },
+    "output_log_sha256": "706be4e92273b1cffe06f8af9bb066406f29e420e19a8992128e63d6585ca0aa"
+  },
+  {
+    "task_id": "session-window-debug",
+    "version": "v2",
+    "sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+    "fixture": "noop",
+    "image": "bvr-session:4070d6cef56a-lf",
+    "exit_code": 0,
+    "score": 0,
+    "summary": {
+      "tests": 9,
+      "passed": 4,
+      "failed": 5,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1796206729414,
+      "stop": 1796206731437
+    },
+    "output_log_sha256": "6dbddf3fa8604aa118ccf2b9b33ac4a49fb3f77ae1c85b308d40a81e981a1b71"
+  },
+  {
+    "task_id": "session-window-debug",
+    "version": "v2",
+    "sha": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+    "fixture": "oracle",
+    "image": "bvr-session:4070d6cef56a-lf",
+    "exit_code": 0,
+    "score": 1,
+    "summary": {
+      "tests": 9,
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1796206707150,
+      "stop": 1796206708718
+    },
+    "output_log_sha256": "7d453cd7a1cb17333abede207f26a71918a7c2bc7e23024eb283ea6d81aeec08"
+  }
+]

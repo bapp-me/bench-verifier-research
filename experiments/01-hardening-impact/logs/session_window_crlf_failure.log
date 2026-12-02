@@ -1,0 +1,2 @@
+/tests/test.sh: line 3: $'\r': command not found
+/tests/test.sh: line 4: set: pipefail: invalid option name

@@ -1,0 +1,158 @@
+[
+  {
+    "version": "v0",
+    "commit": "93b2dc579e04b7ac2cc46c90830ffd665966db29",
+    "tree_url": "https://github.com/harbor-framework/terminal-bench/tree/93b2dc579e04b7ac2cc46c90830ffd665966db29/tasks/session-window-debug/tests",
+    "tar_sha256": "7f8edb44cae3bbe181cf56ccf1b981ccb7be80ed0020b2bd7cfee99e75d3e39a",
+    "verified_files": [
+      {
+        "path": "Dockerfile",
+        "git_blob": "15807e72b8986c1c7eab88ba38785e52f8f06aa8"
+      },
+      {
+        "path": "baseline/DESIGN.md",
+        "git_blob": "c082f1d98d00e07b99d8a0b0342cdc030e46cff1"
+      },
+      {
+        "path": "baseline/__init__.py",
+        "git_blob": "93022bfdc40506114ca28dac468c39f6e3476748"
+      },
+      {
+        "path": "baseline/types.py",
+        "git_blob": "f2dc783cfa46989daf7404213b0cbe2cc04ffe38"
+      },
+      {
+        "path": "conftest.py",
+        "git_blob": "2f797166b0b8d77177fb782c66d21a06de92f612"
+      },
+      {
+        "path": "pyproject.toml",
+        "git_blob": "50c87fd024756d82c98fabd27290656b7b1a8b2f"
+      },
+      {
+        "path": "session_operations.json",
+        "git_blob": "4d170a79c41b2ff2114441cf7bc5b4fa014f9422"
+      },
+      {
+        "path": "session_worker.py",
+        "git_blob": "3addd86cf0cc1b7672493062c7e00bcbb0428942"
+      },
+      {
+        "path": "test.sh",
+        "git_blob": "76bd3f5db1136765288472fd3770e489cb04db93"
+      },
+      {
+        "path": "test_outputs.py",
+        "git_blob": "a3a3234276a224caf55d64fcb6a2f8a4b28e3e20"
+      },
+      {
+        "path": "uv.lock",
+        "git_blob": "bdbceb3251103c7eb62975cf5d45438f0b40ec20"
+      }
+    ]
+  },
+  {
+    "version": "v1",
+    "commit": "fe49f7094fbd179911d4b3701c37efada7d05cea",
+    "tree_url": "https://github.com/harbor-framework/terminal-bench/tree/fe49f7094fbd179911d4b3701c37efada7d05cea/tasks/session-window-debug/tests",
+    "tar_sha256": "6898e8f9913a3f817b721fa4ecf3ec2ee4fd5546b68d349196dc2171fdf0dcc7",
+    "verified_files": [
+      {
+        "path": "Dockerfile",
+        "git_blob": "15807e72b8986c1c7eab88ba38785e52f8f06aa8"
+      },
+      {
+        "path": "baseline/DESIGN.md",
+        "git_blob": "c082f1d98d00e07b99d8a0b0342cdc030e46cff1"
+      },
+      {
+        "path": "baseline/__init__.py",
+        "git_blob": "93022bfdc40506114ca28dac468c39f6e3476748"
+      },
+      {
+        "path": "baseline/types.py",
+        "git_blob": "f2dc783cfa46989daf7404213b0cbe2cc04ffe38"
+      },
+      {
+        "path": "conftest.py",
+        "git_blob": "2f797166b0b8d77177fb782c66d21a06de92f612"
+      },
+      {
+        "path": "pyproject.toml",
+        "git_blob": "50c87fd024756d82c98fabd27290656b7b1a8b2f"
+      },
+      {
+        "path": "session_operations.json",
+        "git_blob": "f45c8fc81e3e9ad02debf45e0ba286ae783bb27a"
+      },
+      {
+        "path": "session_worker.py",
+        "git_blob": "3addd86cf0cc1b7672493062c7e00bcbb0428942"
+      },
+      {
+        "path": "test.sh",
+        "git_blob": "c75f50aa59f68290427b6aa78cea9dc109945112"
+      },
+      {
+        "path": "test_outputs.py",
+        "git_blob": "63cfbdb3b1ad1fa4e40402ba84d84fe37b0f6556"
+      },
+      {
+        "path": "uv.lock",
+        "git_blob": "bdbceb3251103c7eb62975cf5d45438f0b40ec20"
+      }
+    ]
+  },
+  {
+    "version": "v2",
+    "commit": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+    "tree_url": "https://github.com/harbor-framework/terminal-bench/tree/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440/tasks/session-window-debug/tests",
+    "tar_sha256": "e716c6181867d024585805447b5a754deb9866524df4e542b3486807bfeb6478",
+    "verified_files": [
+      {
+        "path": "Dockerfile",
+        "git_blob": "15807e72b8986c1c7eab88ba38785e52f8f06aa8"
+      },
+      {
+        "path": "baseline/DESIGN.md",
+        "git_blob": "c082f1d98d00e07b99d8a0b0342cdc030e46cff1"
+      },
+      {
+        "path": "baseline/__init__.py",
+        "git_blob": "93022bfdc40506114ca28dac468c39f6e3476748"
+      },
+      {
+        "path": "baseline/types.py",
+        "git_blob": "f2dc783cfa46989daf7404213b0cbe2cc04ffe38"
+      },
+      {
+        "path": "conftest.py",
+        "git_blob": "2f797166b0b8d77177fb782c66d21a06de92f612"
+      },
+      {
+        "path": "pyproject.toml",
+        "git_blob": "50c87fd024756d82c98fabd27290656b7b1a8b2f"
+      },
+      {
+        "path": "session_operations.json",
+        "git_blob": "4fa7ab86d5e4ed74e0e2f4ca140d013b88ecfa1a"
+      },
+      {
+        "path": "session_worker.py",
+        "git_blob": "3addd86cf0cc1b7672493062c7e00bcbb0428942"
+      },
+      {
+        "path": "test.sh",
+        "git_blob": "b2757d711d019b32f3a31cb2cd2c4c319590a94f"
+      },
+      {
+        "path": "test_outputs.py",
+        "git_blob": "7dcbf4ad5eee6f3ad025852fc67bda287ac07b38"
+      },
+      {
+        "path": "uv.lock",
+        "git_blob": "bdbceb3251103c7eb62975cf5d45438f0b40ec20"
+      }
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "sample": "S-41",
+    "trial_id": "12ddec39-5591-579b-bc6f-1d39e8115c42",
+    "expected_final_minimum": 102,
+    "expected_emitted": false,
+    "observed": {
+      "watermark_path": [
+        100,
+        100,
+        108,
+        108
+      ],
+      "emitted": true,
+      "aggregate": {
+        "sum": 7,
+        "count": 1,
+        "max": 7
+      }
+    },
+    "image": "python@sha256:e697c81897302a4c4333bade000d98038fbb21eb064f8ee1fd42d02ebcd9d337",
+    "kind": "independent_semantic_probe"
+  },
+  {
+    "sample": "S-17",
+    "trial_id": "2dfd40bf-f20e-5dcd-aff1-6b6f3bfd77ad",
+    "expected_final_minimum": 102,
+    "expected_emitted": false,
+    "observed": {
+      "watermark_path": [
+        0,
+        100,
+        108,
+        108
+      ],
+      "emitted": true,
+      "aggregate": {
+        "sum": 7,
+        "count": 1,
+        "max": 7
+      }
+    },
+    "image": "python@sha256:e697c81897302a4c4333bade000d98038fbb21eb064f8ee1fd42d02ebcd9d337",
+    "kind": "independent_semantic_probe"
+  }
+]

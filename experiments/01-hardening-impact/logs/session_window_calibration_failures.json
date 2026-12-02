@@ -1,0 +1,20 @@
+{
+  "scope": "upstream-verifier controls only; no ordinary artifact was scored in these attempts",
+  "failures": [
+    {
+      "count": 2,
+      "role": "oracle",
+      "version": "V0",
+      "exit_code": 2,
+      "scientific_result": null,
+      "cause": "CRLF in Windows git archive; failed in test.sh before pytest",
+      "log": "session_window_crlf_failure.log",
+      "console_sha256": "c6e445ab52d5867f3b92edce1db1c3dfaadeecb321ed1165994e85faa31dd714"
+    }
+  ],
+  "non_execution_failures": [
+    "The first Git read in WSL root rejected a differently owned checkout; no grading container was started.",
+    "Follow-up runner first lacked a new CPU affinity option; validation stopped before any grading container started."
+  ],
+  "fix": "Recreate each verifier build context using Git with LF conversion disabled, compare every regular member with the Git blob inventory, build corrected images, check Oracle and no-op using the original tests."
+}
