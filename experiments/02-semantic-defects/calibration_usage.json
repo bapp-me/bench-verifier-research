@@ -1,0 +1,74 @@
+{
+  "final_outputs": {
+    "audit/A": 8,
+    "audit/B": 8,
+    "audit/C": 8,
+    "audit/D": 8,
+    "audit/D2": 8,
+    "audit/E": 8,
+    "reference/sol": 8,
+    "reference/terra": 3
+  },
+  "sessions": {
+    "audit/sol": {
+      "attempts": {
+        "ok": 64
+      },
+      "failures": {},
+      "initial": {
+        "ok": 64
+      },
+      "latest": {
+        "ok": 64
+      },
+      "usage": {
+        "cached_input_tokens": 62976,
+        "input_tokens": 1180391,
+        "output_tokens": 101688,
+        "reasoning_output_tokens": 22771
+      }
+    },
+    "reference/sol": {
+      "attempts": {
+        "ok": 16
+      },
+      "failures": {},
+      "initial": {
+        "ok": 16
+      },
+      "latest": {
+        "ok": 16
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 289178,
+        "output_tokens": 22538,
+        "reasoning_output_tokens": 1988
+      }
+    },
+    "reference/terra": {
+      "attempts": {
+        "failed": 11,
+        "ok": 7
+      },
+      "failures": {
+        "http_404": 7,
+        "model_unavailable_in_account_group": 4
+      },
+      "initial": {
+        "failed": 7,
+        "ok": 5
+      },
+      "latest": {
+        "failed": 5,
+        "ok": 7
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 113957,
+        "output_tokens": 10707,
+        "reasoning_output_tokens": 1289
+      }
+    }
+  }
+}

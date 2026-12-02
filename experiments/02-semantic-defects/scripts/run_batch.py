@@ -24,14 +24,18 @@ def get_args():
     parser.add_argument("--packets", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--phase", required=True, choices=("reference", "audit"))
+    parser.add_argument("--reviewer", choices=("sol", "terra"), help="Select one reference reviewer")
     parser.add_argument("--codex", type=Path)
     parser.add_argument("--parallel", type=int, choices=range(1, 5), default=1)
     parser.add_argument("--timeout", type=int, default=240)
+    parser.add_argument("--retry-http", type=int, action="append", default=[])
     parser.add_argument("--only", nargs="+", metavar="CASE_ID")
     return parser.parse_args()
 
 
-def plan_jobs(plan, packets, phase, selected):
+def plan_jobs(plan, packets, phase, selected, reviewer=None):
+    if reviewer and phase != "reference":
+        raise ValueError("--reviewer only applies to the reference phase")
     jobs = []
     seen = set()
     for case in plan["cases"]:
@@ -58,7 +62,8 @@ def plan_jobs(plan, packets, phase, selected):
             }
         if actual_files != case["file_receipts"]:
             raise ValueError(f"Packet has drifted since the plan was frozen: {identifier}")
-        tags = ("terra", "sol") if phase == "reference" else tuple(case["conditions"])
+        references = (reviewer,) if reviewer else ("terra", "sol")
+        tags = references if phase == "reference" else tuple(case["conditions"])
         allowed = {"A", "B", "C", "D", "E", "D2"}
         if phase == "audit" and (set(tags) - allowed or len(set(tags)) != len(tags)):
             raise ValueError(f"Invalid or repeated arm for {identifier}")
@@ -79,10 +84,14 @@ def run_job(args, job, env):
 
     def execute(role, condition, reviewer, filename, template, note=None):
         target = output / filename
+        timeout = args.timeout
+        if target.is_file():
+            saved = json.loads(target.read_text(encoding="utf-8"))
+            timeout = saved["invocation"]["timeout_seconds"]
         argv = [
             sys.executable, str(EXPERIMENT / "scripts" / "run_codex.py"),
             "--role", role, "--condition", condition, "--reviewer", reviewer,
-            "--packet", str(packet), "--result", str(target), "--timeout", str(args.timeout),
+            "--packet", str(packet), "--result", str(target), "--timeout", str(timeout),
             "--schema", str(EXPERIMENT / "prompts" / f"{template}.schema.json"),
             "--prompt", str(EXPERIMENT / "prompts" / f"{template}.md"),
         ]
@@ -90,6 +99,8 @@ def run_job(args, job, env):
             argv.extend(("--codex", str(args.codex)))
         if note:
             argv.extend(("--note", str(note)))
+        for status in args.retry_http:
+            argv.extend(("--retry-http", str(status)))
         child = subprocess.run(argv, env=env, check=False)
         if child.returncode:
             raise RuntimeError(f"{identifier} {tag} {filename}: runner exit {child.returncode}")
@@ -120,7 +131,7 @@ def main():
     if args.codex:
         args.codex = args.codex.resolve(strict=True)
     plan = json.loads(args.plan.read_text(encoding="utf-8"))
-    jobs = plan_jobs(plan, args.packets.resolve(strict=True), args.phase, args.only)
+    jobs = plan_jobs(plan, args.packets.resolve(strict=True), args.phase, args.only, args.reviewer)
     key = os.environ.get(KEY_ENV) or getpass.getpass("Experiment API key (hidden): ").strip()
     if not key:
         raise SystemExit("Experiment API key is empty")

@@ -9,4 +9,6 @@ python experiments/02-semantic-defects/scripts/run_batch.py --plan experiments/0
 python experiments/02-semantic-defects/scripts/run_batch.py --plan experiments/02-semantic-defects/pilot_cases.json --packets $env:PACKETS --output $env:OUT --phase audit --parallel 4
 ```
 
-阶段输出按匿名案例、组别和会话保存。可以通过 `--only CASE_ID` 复查指定案例，使用 `--codex PATH` 明确 CLI 版本。材料、提示或配置改变时使用新的输出目录。参数一致的成功收据可复用，失败尝试另外留存。JSON 记录中包含实际可见文件、模型配置、执行用时、结构化结果及可用的 Token 用量。审计不运行 Solver 或 Verifier，已有的官方重评和另行执行的局部功能测试在参考裁决中登记。
+阶段输出按匿名案例、组别和会话保存。可以通过 `--only CASE_ID` 复查指定案例，使用 `--codex PATH` 明确 CLI 版本。材料、提示或配置改变时使用新的输出目录。参数一致的成功收据可复用。已诊断的瞬时网关错误可用 `--retry-http STATUS` 按原参数重试一次，原收据另存为 `*.attempt-*.json`。JSON 记录中包含实际可见文件、模型配置、执行用时、结构化结果及可用的 Token 用量。审计不运行 Solver 或 Verifier，已有的官方重评和另行执行的局部功能测试在参考裁决中登记。
+
+参考阶段可用 `--reviewer sol` 或 `--reviewer terra` 只运行一位 Reviewer。另一位的记录单独保留，双审阅均完成并独立裁决后，再使用正式参考标签发布配对结果。

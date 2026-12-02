@@ -46,6 +46,8 @@ def arguments():
     parser.add_argument("--note", type=Path, help="JSON note from the preceding review")
     parser.add_argument("--codex", type=Path, help="Native Codex executable (optional on PATH)")
     parser.add_argument("--timeout", type=int, default=600, help="Model call limit in seconds")
+    parser.add_argument("--retry-http", type=int, action="append", default=[],
+                        help="Retry an existing failed call for this HTTP status and archive the old receipt")
     args = parser.parse_args()
 
     if args.timeout <= 0:
@@ -271,7 +273,10 @@ def transport_error(stderr, event_error):
     status = re.search(r"(?:unexpected status|status code|http(?:/\S+)?)\s+([45]\d\d)\b", diagnostic, re.I)
     if status:
         code = int(status.group(1))
-        return {"kind": "clicall", "message": f"Provider returned HTTP {code}", "http_status": code}
+        result = {"kind": "clicall", "message": f"Provider returned HTTP {code}", "http_status": code}
+        if code == 404 and "not supported by any configured account in this group" in diagnostic:
+            result["provider_reason"] = "model_unavailable_in_account_group"
+        return result
     if "sandbox" in diagnostic.lower():
         return {"kind": "clicall", "message": "Codex reported a sandbox error"}
     return {"kind": "clicall", "message": "Codex did not complete the turn"}
@@ -435,7 +440,11 @@ def main():
                 if saved.get("status") == "ok":
                     validate_output(saved.get("output"), schema, schema)
                     return 0
-                return 1
+                if (saved.get("error") or {}).get("http_status") not in args.retry_http:
+                    return 1
+                timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+                archive = result_path.with_name(f"{result_path.stem}.attempt-{timestamp}.json")
+                save_result(archive, saved)
             result = invoke(args, argv, evidence, schema_bytes, prompt, schema)
             save_result(result_path, {**run_identity, "invocation": invocation, **result})
             return 0 if result["status"] == "ok" else 1

@@ -1,0 +1,25 @@
+{
+  "final_outputs": {
+    "reference/sol": 5
+  },
+  "sessions": {
+    "reference/sol": {
+      "attempts": {
+        "ok": 10
+      },
+      "failures": {},
+      "initial": {
+        "ok": 10
+      },
+      "latest": {
+        "ok": 10
+      },
+      "usage": {
+        "cached_input_tokens": 4736,
+        "input_tokens": 282638,
+        "output_tokens": 14263,
+        "reasoning_output_tokens": 1746
+      }
+    }
+  }
+}
