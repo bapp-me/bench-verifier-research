@@ -1,0 +1,4 @@
+blind_id,trial_id,panel,archive_sha256,source_url
+H-8dc62da55378,8237d7fe-4a66-42aa-b998-4e91db6b1e07,ordinary_sample,748ad92dc27c7ee0ed798179a2894f134dbf0dae98db985f179422bd06b1b196,https://hub.harborframework.com/jobs/da64e1b8-5de1-4246-814d-234f9a6ec09a/trials/8237d7fe-4a66-42aa-b998-4e91db6b1e07
+H-a1ec39abe943,ef62d053-2322-43b7-ad48-97549191d566,ordinary_sample,86f4fc2c6b895661f176d07d47845f2af9a64f53814b50944f922dd8c3e8698b,https://hub.harborframework.com/jobs/10722b22-0bbd-4c93-8d27-611fb8dd02a6/trials/ef62d053-2322-43b7-ad48-97549191d566
+H-ce4fb09bcb78,8f0c064a-412b-42da-a701-6ced04d1bd70,published_calibration,5a7fa12edff22558d8d8d33e89f2ac00dcd2e186f2f6f4dc322e70333e561a83,https://hub.harborframework.com/jobs/30225ce2-25f4-44c4-9fc5-67bf80dd4d17/trials/8f0c064a-412b-42da-a701-6ced04d1bd70

@@ -1,0 +1,5 @@
+# The draw and evidence digests use the same bytes on Linux and Windows.
+*.csv text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.cpp text eol=lf

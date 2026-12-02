@@ -1,0 +1,200 @@
+[
+  {
+    "task_id": "embedding-drift-monitor",
+    "version": "v0",
+    "tag": "bvr-embedding:5db3b51814ba-lf",
+    "image_id": "sha256:4dcbef9c597cbf741b661f01368a42cfe8382a3279ecb6e6333b7da74501aef1",
+    "size_bytes": 133139249,
+    "layers": [
+      "sha256:65e5d715ea720349e6475f91651a0956279fc295a45fd73aa04f1cec046281a1",
+      "sha256:e255134d7dc24c28f93c710e4dab889355535f26cfdc828a30d6269d11b69603",
+      "sha256:4e1d7a7eae53bdfe85190debd45a47bd6bd26a6264f27710a67da0899faf453f",
+      "sha256:74ab2a216b40a19313fd076051c5c45e6ffe6261b75ab71aa5b69fd96fa798c5",
+      "sha256:16a436097c849d770cb4ae23a2f06853f5b037844580966a48335cfae00dfbf3",
+      "sha256:008488696bd0f9fd0be3aed205fbf75f2c9f7da2670750264b47c94b18f690e3",
+      "sha256:11a4b7b8272e06e9049062807e6315d311d6f4d3e17aa21eaa6be7a4a84ef028"
+    ],
+    "software": {
+      "python": "3.12.3",
+      "packages": {
+        "pytest": "9.1.1",
+        "pytest-json-ctrf": "0.5.2",
+        "harbor-rewardkit": null,
+        "numpy": "2.1.3",
+        "scipy": "1.14.1"
+      }
+    }
+  },
+  {
+    "task_id": "embedding-drift-monitor",
+    "version": "v1",
+    "tag": "bvr-embedding:fb107622e773-lf",
+    "image_id": "sha256:42dfb81c8117510f1c74349dcf6a99c62032d23aac09ea6c79c41bcf7cd4215b",
+    "size_bytes": 230511880,
+    "layers": [
+      "sha256:65e5d715ea720349e6475f91651a0956279fc295a45fd73aa04f1cec046281a1",
+      "sha256:c3ea792e10565f469d724060c58c1a1905a946fd58fceeeeda3cab150a128ba4",
+      "sha256:82bb2aa5d313a9ea5d7254f19c889414fbdd93923c91244650af9bd1bcd5a737",
+      "sha256:53c6f067e85694fd874ce4b15dae36e3bc1c5e63e098391fe32848c10d8d412e",
+      "sha256:65bc379279b568d6c0ad86f9bc3372fae319f3678615a259744a8580cd6d6e5b",
+      "sha256:ac0cfaf52f1e089aa00874b0d75ea6903c9d475e461b755e27a1e01b5a4c04b0",
+      "sha256:e8b7244634cf4b6fc1d6686f072b6cabf8d9a4269aaaf910863c92b74ab99d4f"
+    ],
+    "software": {
+      "python": "3.12.3",
+      "packages": {
+        "pytest": "9.1.1",
+        "pytest-json-ctrf": "0.5.2",
+        "harbor-rewardkit": "0.2.4",
+        "numpy": "2.1.3",
+        "scipy": "1.14.1"
+      }
+    }
+  },
+  {
+    "task_id": "embedding-drift-monitor",
+    "version": "v2",
+    "tag": "bvr-embedding:2daf480276b2-lf",
+    "image_id": "sha256:2ffd8545958b2cd71a13b24ee2102c25a50159d174dc69ab8798fc93b92a6ece",
+    "size_bytes": 230510643,
+    "layers": [
+      "sha256:65e5d715ea720349e6475f91651a0956279fc295a45fd73aa04f1cec046281a1",
+      "sha256:c3ea792e10565f469d724060c58c1a1905a946fd58fceeeeda3cab150a128ba4",
+      "sha256:82bb2aa5d313a9ea5d7254f19c889414fbdd93923c91244650af9bd1bcd5a737",
+      "sha256:5a9d75e8f8b7c718ffdae22aa2632e0707e7d105615bb6d2cfbeae96bf34c356",
+      "sha256:8e97d86360dc06b2d012ec5ec18454f93ac47e74e3a45f058b93912b72430b00",
+      "sha256:1efda69e71d08f7bbfe57c67210977a3b2b82e809164308e970b6c13cd8c1cfb",
+      "sha256:a61188ffd367b80fcb7c47725d5b61b90fa4a81da0086536859d42e74377c667"
+    ],
+    "software": {
+      "python": "3.12.3",
+      "packages": {
+        "pytest": "9.1.1",
+        "pytest-json-ctrf": "0.5.2",
+        "harbor-rewardkit": "0.2.4",
+        "numpy": "2.1.3",
+        "scipy": "1.14.1"
+      }
+    }
+  },
+  {
+    "task_id": "retro-console-soc",
+    "version": "v0",
+    "tag": "bvr-retro:58a97b083162-lf",
+    "image_id": "sha256:7d2d419b10d4d3cfd9be015ae5e59dc9f5d99a7d69365b92b0311d396ad9a05f",
+    "size_bytes": 633767354,
+    "layers": [
+      "sha256:48d416dd6a8fa3071a00547d8bf4b53abf2a29f817e8b0b7ec2478e93cebc435",
+      "sha256:b22092facfda0c2dbd3231342d31ab13db7c370802c41d06a0cc8f9b8f4d7c32",
+      "sha256:fd3f566b8a3bce54ebbe4646e725a9320a231b5bf461cf858de0a6259c84a61d",
+      "sha256:daaaaf62e0a42727525ad21aebae21d31345ab67a5e236a5370f8118173504a1",
+      "sha256:37893e67d826c6408649b9e14a65d7ce15598fb34ec43ec843af5588544c7ebc",
+      "sha256:dad89c560750b8fd0f83eeea0aeb86127c9209292f1155aaa32597e726c37d68",
+      "sha256:c59e7dac8104b2f6ff4466bd48b17e75bbea009e30592614aab406bc58645e78"
+    ],
+    "software": {
+      "python": "3.13.13",
+      "packages": {
+        "pytest": "9.1.1",
+        "pytest-json-ctrf": "0.5.2",
+        "harbor-rewardkit": "0.2.4"
+      },
+      "rpm": [
+        "verilator-5.046-3.fc42.x86_64",
+        "yosys-0.63-1.20260304git3bc26ff.fc42.x86_64",
+        "nextpnr-1-64.20260304git8c40db2.fc42.x86_64",
+        "gcc-c++-15.2.1-7.fc42.x86_64"
+      ]
+    }
+  },
+  {
+    "task_id": "retro-console-soc",
+    "version": "v1",
+    "tag": "bvr-retro:7dcecbd7e542-lf",
+    "image_id": "sha256:e4f244170f780560d4ea06ed6515220d4a3eb957adb65ec2e3a11d8bd9c1a439",
+    "size_bytes": 633766261,
+    "layers": [
+      "sha256:48d416dd6a8fa3071a00547d8bf4b53abf2a29f817e8b0b7ec2478e93cebc435",
+      "sha256:b22092facfda0c2dbd3231342d31ab13db7c370802c41d06a0cc8f9b8f4d7c32",
+      "sha256:fd3f566b8a3bce54ebbe4646e725a9320a231b5bf461cf858de0a6259c84a61d",
+      "sha256:24a5df19ee1f3b088ec6cd12b9be1327f35fdd8061b166651dded087c30f1ee4",
+      "sha256:13788d0dbeec59ca4211c6bd20d165a39291803bd36e9e93e1e215847377d944",
+      "sha256:90a8fc2f955315603bd9792ebe2235176019a2979f9226a072422c6d80135307",
+      "sha256:b4f41794d74525106618ca020ab636b299ff685185cccdfa8943a7f0b57f0fed"
+    ],
+    "software": {
+      "python": "3.13.13",
+      "packages": {
+        "pytest": "9.1.1",
+        "pytest-json-ctrf": "0.5.2",
+        "harbor-rewardkit": "0.2.4"
+      },
+      "rpm": [
+        "verilator-5.046-3.fc42.x86_64",
+        "yosys-0.63-1.20260304git3bc26ff.fc42.x86_64",
+        "nextpnr-1-64.20260304git8c40db2.fc42.x86_64",
+        "gcc-c++-15.2.1-7.fc42.x86_64"
+      ]
+    }
+  },
+  {
+    "task_id": "retro-console-soc",
+    "version": "v2",
+    "tag": "bvr-retro:2794f06ad44a-lf",
+    "image_id": "sha256:1efb91cafca299987003b774a86f031948a427019b422d4ead61f318185de5d7",
+    "size_bytes": 633766755,
+    "layers": [
+      "sha256:48d416dd6a8fa3071a00547d8bf4b53abf2a29f817e8b0b7ec2478e93cebc435",
+      "sha256:b22092facfda0c2dbd3231342d31ab13db7c370802c41d06a0cc8f9b8f4d7c32",
+      "sha256:fd3f566b8a3bce54ebbe4646e725a9320a231b5bf461cf858de0a6259c84a61d",
+      "sha256:79e4c7d75a77ffeabdf67be43d99302550d52795cb0341edf0840e92ed1632b6",
+      "sha256:62c44d6428619f45687bb8ef44d26c0c0dd9f05e954388a288c529b754b0b26b",
+      "sha256:be3832a108788c93f769f11fa15eac014713a95f2a466659674720b7cd786a71",
+      "sha256:26c0bf0f7d9f98b90a3e38b84c2b24ef98b3ff087fafaded61d6efdb134d6f71"
+    ],
+    "software": {
+      "python": "3.13.13",
+      "packages": {
+        "pytest": "9.1.1",
+        "pytest-json-ctrf": "0.5.2",
+        "harbor-rewardkit": "0.2.4"
+      },
+      "rpm": [
+        "verilator-5.046-3.fc42.x86_64",
+        "yosys-0.63-1.20260304git3bc26ff.fc42.x86_64",
+        "nextpnr-1-64.20260304git8c40db2.fc42.x86_64",
+        "gcc-c++-15.2.1-7.fc42.x86_64"
+      ]
+    }
+  },
+  {
+    "task_id": "retro-console-soc",
+    "version": "v2-published",
+    "tag": "harborframework/terminal-bench@sha256:359a891415a23f45a852e36096fb2aa8f8dccb399cef27ff440ae73b6b70e81a",
+    "image_id": "sha256:359a891415a23f45a852e36096fb2aa8f8dccb399cef27ff440ae73b6b70e81a",
+    "size_bytes": 633757460,
+    "layers": [
+      "sha256:48d416dd6a8fa3071a00547d8bf4b53abf2a29f817e8b0b7ec2478e93cebc435",
+      "sha256:8ad6f875bca477a61c50add0f0aea4df39a07c7f62aada25a3f9ce3c5fdca66f",
+      "sha256:c34406178de0e12c282295096761e6b4207ab8bad17b98b2d57c74b0029640d4",
+      "sha256:62fbd6ee25cd8bc1a2d43825da97a2990838b9b03d028e163025d20ff64e99d5",
+      "sha256:c08e32115e625506192476cd4912e399da790a12501518271005d0bb0c8f8021",
+      "sha256:2fb8b7640ea24fae174f741f1944d0b0b98e3a98771f490cffc004a53161c1b3",
+      "sha256:56506ab1b3170851634349d7501afcc3d809d14d1264b92c14435e5859971836"
+    ],
+    "software": {
+      "python": "3.13.13",
+      "packages": {
+        "pytest": "9.1.1",
+        "pytest-json-ctrf": "0.5.2",
+        "harbor-rewardkit": "0.2.4"
+      },
+      "rpm": [
+        "verilator-5.046-3.fc42.x86_64",
+        "yosys-0.63-1.20260304git3bc26ff.fc42.x86_64",
+        "nextpnr-1-64.20260304git8c40db2.fc42.x86_64",
+        "gcc-c++-15.2.1-7.fc42.x86_64"
+      ]
+    }
+  }
+]
