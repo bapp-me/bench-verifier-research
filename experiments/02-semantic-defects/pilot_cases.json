@@ -1,0 +1,539 @@
+{
+  "phase": "calibration_only",
+  "seed": 20261202,
+  "source_versions": {
+    "Terminal-Bench": "452bf305c6daa62fc59061d22133a7cbc7c1572e",
+    "SpreadsheetBench": "ab0b742b0fc95b946f212d80ac7771b5531272e4",
+    "OSWorld": "044bc33901cb893808e3f91ebc9a17ed8e54b44c"
+  },
+  "cases": [
+    {
+      "id": "case-68f4d1",
+      "packet": "p-68f4d1",
+      "benchmark": "Terminal-Bench",
+      "task": "music-harmony",
+      "selection_reason": "reported_defect",
+      "source_url": "https://github.com/harbor-framework/terminal-bench/issues/1643",
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "D2",
+        "E"
+      ],
+      "file_receipts": {
+        "env/data/Harmony-page-1.png": {
+          "bytes": 47538,
+          "sha256": "ab48b321dee31df80680c31d1ff304a47b03dfd710a3408058e60424de831c2b"
+        },
+        "env/data/Harmony.pdf": {
+          "bytes": 9012,
+          "sha256": "3b20d23701545567237729620db3ec9ee4ec7416bb37f15c12d10c6bb1b1ed3a"
+        },
+        "env/Dockerfile": {
+          "bytes": 237,
+          "sha256": "1343d0c9d7fe52d579c40802cc81dfd91685bc1cc9c65ede2a55e35787ccd8b4"
+        },
+        "gold/solve.sh": {
+          "bytes": 225,
+          "sha256": "4c44cbf7f7233bac62e5a84aec9ec5c736f6a7b0557892ad4996b2fdea556ab2"
+        },
+        "gold/solve_expert.py": {
+          "bytes": 7760,
+          "sha256": "6b2a56f89dfce1df4fcb952c893885e0c4310d497fb09a36494c2f5ca6aeb856"
+        },
+        "gold/solve_search.py": {
+          "bytes": 22896,
+          "sha256": "f88e00211efa481441c9b56bd08cd97f1b02477303d80ff4756f34c8555f25c9"
+        },
+        "instruction.txt": {
+          "bytes": 827,
+          "sha256": "b553e6bff2f67e9e537e836b9a8146e7aa2ac87b17d5da45e1f04b83067c9122"
+        },
+        "verifier/Dockerfile": {
+          "bytes": 219,
+          "sha256": "2f84334d653a3f8e32d85630123dd083b19b0b5d14d732cdc163d60fa0a12315"
+        },
+        "verifier/normalize.py": {
+          "bytes": 6659,
+          "sha256": "f688edd561b9456931a5bd2601c2c124aa8fefffbf4969c3798f47a3a3dadd83"
+        },
+        "verifier/reference.json": {
+          "bytes": 357,
+          "sha256": "aa753294aea82201bcdcc1a53efff48fd405db2b8a690d3ad81abf158de97fea"
+        },
+        "verifier/test.sh": {
+          "bytes": 1681,
+          "sha256": "59aec72f94d794d82e2d3af27f47cbee51ea5a35d57c81863ccc21a34b4729b4"
+        },
+        "verifier/verify_harmony.py": {
+          "bytes": 43675,
+          "sha256": "c0ddb9c80b6348891a2938e97654463dce1466c8b8710a709ce51260411342e0"
+        }
+      }
+    },
+    {
+      "id": "case-15c3a7",
+      "packet": "p-15c3a7",
+      "benchmark": "Terminal-Bench",
+      "task": "cargo-flight-dispatch",
+      "selection_reason": "reported_defect",
+      "source_url": "https://github.com/harbor-framework/terminal-bench/issues/1641",
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "D2",
+        "E"
+      ],
+      "file_receipts": {
+        "env/aircraft.py": {
+          "bytes": 2376,
+          "sha256": "7b2afc4273ea0b9046bf1e32b6a57a99a4ec5b073ed39f075beb4994cffa9de9"
+        },
+        "env/data/aircraft.json": {
+          "bytes": 496,
+          "sha256": "5042e4c7cabfc55453c4d3b13edf4cab4c2b2142d634e767f64b6eb175aca549"
+        },
+        "env/data/airports.json": {
+          "bytes": 1685,
+          "sha256": "25bb33e33712e70b98158c14d7207fb17fdf870c678973b88a2b1ce85d65bde2"
+        },
+        "env/data/manifest.json": {
+          "bytes": 1257,
+          "sha256": "e29b874389205274056b0044e03c2682e00b6c06909c9f1d2a386d97e9178f88"
+        },
+        "env/data/weather.json": {
+          "bytes": 1611,
+          "sha256": "5b5b3caa0f93b0a6d1f2ecb58f1b0a89c2ca62ecf5bd85104dc6097fa31fa867"
+        },
+        "env/dispatch.py": {
+          "bytes": 8504,
+          "sha256": "7a435b3a743a380728f41a4a4d2b25ff5b0305ca4ffdfa83162d72589a657bd8"
+        },
+        "env/Dockerfile": {
+          "bytes": 191,
+          "sha256": "72dd91548a3564b2f2158e1f34330186543dec08b4d36ee42909bb831962337a"
+        },
+        "env/navigation.py": {
+          "bytes": 2482,
+          "sha256": "b7932e8f60649e22f106b3bf5b6c2542971a76d07a0f6202802651aebac1494e"
+        },
+        "gold/fix_dispatch.py": {
+          "bytes": 8578,
+          "sha256": "5c0dcb0ab243a898d122b948d2deed48bcca543f065758f814bd3678601ee279"
+        },
+        "gold/solve.sh": {
+          "bytes": 594,
+          "sha256": "b084c84a302cb76a33d9e4ccf2e24ecab13652db86b6e8d285e8eb11270c7696"
+        },
+        "instruction.txt": {
+          "bytes": 2373,
+          "sha256": "a7b0333a36ba08895d4858a6f216de7802b4e584566149acbb2ccb4420be165d"
+        },
+        "verifier/data/aircraft.json": {
+          "bytes": 496,
+          "sha256": "5042e4c7cabfc55453c4d3b13edf4cab4c2b2142d634e767f64b6eb175aca549"
+        },
+        "verifier/data/airports.json": {
+          "bytes": 1685,
+          "sha256": "25bb33e33712e70b98158c14d7207fb17fdf870c678973b88a2b1ce85d65bde2"
+        },
+        "verifier/data/manifest.json": {
+          "bytes": 1257,
+          "sha256": "e29b874389205274056b0044e03c2682e00b6c06909c9f1d2a386d97e9178f88"
+        },
+        "verifier/data/weather.json": {
+          "bytes": 1611,
+          "sha256": "5b5b3caa0f93b0a6d1f2ecb58f1b0a89c2ca62ecf5bd85104dc6097fa31fa867"
+        },
+        "verifier/Dockerfile": {
+          "bytes": 417,
+          "sha256": "219c88ed089a47268a5c24eae3c445edb60fdebd3e6d29df838df067b17e4515"
+        },
+        "verifier/test.sh": {
+          "bytes": 687,
+          "sha256": "77245c46264dfad12bfb2d76d1c83e3f871295d47cf194e407eadf8be2492104"
+        },
+        "verifier/test_outputs.py": {
+          "bytes": 15428,
+          "sha256": "083168c3913275bbf47f8bc893f0eaf17a5a89a7395d954846384595a01a509e"
+        }
+      }
+    },
+    {
+      "id": "case-29e85b",
+      "packet": "p-29e85b",
+      "benchmark": "Terminal-Bench",
+      "task": "coq-block-bound",
+      "selection_reason": "control_candidate",
+      "source_url": "https://github.com/harbor-framework/terminal-bench/tree/452bf305c6daa62fc59061d22133a7cbc7c1572e/tasks/coq-block-bound",
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "D2",
+        "E"
+      ],
+      "file_receipts": {
+        "env/_CoqProject": {
+          "bytes": 16,
+          "sha256": "e76ac036d4e920f3917b0a50c40842172e261d85c8b40d4dbbc73a9e3f89ed70"
+        },
+        "env/Dockerfile": {
+          "bytes": 1645,
+          "sha256": "08ef017a772c3ab6821f4ecc79af66e10546e40c95ce4813228f562fe1bf8d64"
+        },
+        "env/Main.v": {
+          "bytes": 1232,
+          "sha256": "dd3552e0af3b757ad66d9a7c6efb589a54d5010357980e2638fd710d060f6f6e"
+        },
+        "gold/Main.v": {
+          "bytes": 49468,
+          "sha256": "594183d8061977fae53eafdcd1237d69a94e8815627490707bd835c0804ce844"
+        },
+        "gold/solve.sh": {
+          "bytes": 376,
+          "sha256": "2836d4d4cad5a540176f82096732799dee780eb8a5ebf91b1a15074da7ff537d"
+        },
+        "instruction.txt": {
+          "bytes": 922,
+          "sha256": "9e86df1ddf96f1d6ee037b9cfa3aa69bab88b477c83d7c46e8167ff806915a16"
+        },
+        "verifier/Dockerfile": {
+          "bytes": 2590,
+          "sha256": "31cd04a84b677e052320c5aeb98874eb24a676ed5f19995274afce3599c0c184"
+        },
+        "verifier/test.sh": {
+          "bytes": 577,
+          "sha256": "c00d340249c5b25db2772291f890929d9878b6fd57350ac3579899ea70356a00"
+        },
+        "verifier/test_state.py": {
+          "bytes": 6569,
+          "sha256": "89fe1da4d5c05b0332f8baf1b06425323b85ec0b44bbf400fc22251133ae0db8"
+        },
+        "verifier/Verify.v": {
+          "bytes": 3928,
+          "sha256": "07d91a0bb10a234cf931608ff01eb2fe1eab63c9ee7a95ca631329230539389b"
+        }
+      }
+    },
+    {
+      "id": "case-90e43c",
+      "packet": "case-90e43c",
+      "benchmark": "SpreadsheetBench",
+      "task": "13284",
+      "selection_reason": "reported_defect",
+      "source_url": "https://github.com/RUCKBReasoning/SpreadsheetBench/issues/37",
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "D2",
+        "E"
+      ],
+      "file_receipts": {
+        "env/cells.csv": {
+          "bytes": 17050,
+          "sha256": "85e1998a68c3f2bfe27a47ca0a105678fb71cafd5587d06ca11538801e9b01f3"
+        },
+        "env/workbook.md": {
+          "bytes": 536,
+          "sha256": "7d973e5ab0f36d3f55bc26c2bb4a262ebc3badcaecdbe1ab0fa220696d5b50a8"
+        },
+        "env/workbook.xlsx": {
+          "bytes": 18997,
+          "sha256": "ad96ebc66fe892e26b5da221c27f9f6c8b917bb2b1f6cb1054c596e56b605f65"
+        },
+        "gold/cells.csv": {
+          "bytes": 14636,
+          "sha256": "55e03d09370ab2d9d289953378988f3a309c39f53dc79d3c07f3f95af07d541a"
+        },
+        "gold/workbook.md": {
+          "bytes": 536,
+          "sha256": "7d973e5ab0f36d3f55bc26c2bb4a262ebc3badcaecdbe1ab0fa220696d5b50a8"
+        },
+        "gold/workbook.xlsx": {
+          "bytes": 17789,
+          "sha256": "1843b69e2ad2f32dfe4a7cd31cfc393e7faf74b59168c7752dd25d5070e31802"
+        },
+        "instruction.txt": {
+          "bytes": 781,
+          "sha256": "dfc5370ba17e2eb9b5b4656a3e7dc3e6b7106164c6dab58748ca1f9fed04a522"
+        },
+        "verifier/evaluation.py": {
+          "bytes": 7868,
+          "sha256": "4ae77cee8df01d1f34684fceab972810d696886533d33be2e89373de6b4d3de3"
+        },
+        "verifier/grading.json": {
+          "bytes": 90,
+          "sha256": "c32aabbe74983013aacfae0648a4e0ef9715664782a83c64ecb71a60cea6d867"
+        },
+        "verifier/open_spreadsheet.py": {
+          "bytes": 1384,
+          "sha256": "ebfc0e126e515378aa348b1b758ce9b9fc9de2c7c072876cf39bee9b1ada1aaa"
+        },
+        "verifier/README.md": {
+          "bytes": 795,
+          "sha256": "22a4b398dacd1dc69a31e804488b3aec2c120db0a71ce7fe233f5cb83cdecc6a"
+        }
+      }
+    },
+    {
+      "id": "case-1fa62d",
+      "packet": "case-1fa62d",
+      "benchmark": "SpreadsheetBench",
+      "task": "12864",
+      "selection_reason": "reported_defect",
+      "source_url": "https://github.com/RUCKBReasoning/SpreadsheetBench/issues/35",
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "D2",
+        "E"
+      ],
+      "file_receipts": {
+        "env/cells.csv": {
+          "bytes": 2702,
+          "sha256": "f778e53b56def97eaeb3766d3087ff7b2e8ff51bcec074be92d4bd7bb93bc60e"
+        },
+        "env/workbook.md": {
+          "bytes": 537,
+          "sha256": "59cbfea3cce5d1747305f67470998c094a1e21ab2b7ed17f2853ec7a3f039e2d"
+        },
+        "env/workbook.xlsx": {
+          "bytes": 9927,
+          "sha256": "75dd87be5a4a7648ded6aafe12d05ff0a0d956e1f2ec9087d230340f01ed61c1"
+        },
+        "gold/cells.csv": {
+          "bytes": 3755,
+          "sha256": "825396392d8c223cfab0871dcc215bb1c8c190c11519c196d7ac39c7deebe39d"
+        },
+        "gold/workbook.md": {
+          "bytes": 537,
+          "sha256": "59cbfea3cce5d1747305f67470998c094a1e21ab2b7ed17f2853ec7a3f039e2d"
+        },
+        "gold/workbook.xlsx": {
+          "bytes": 11176,
+          "sha256": "9e029bb70548adb22ca5ea0c9c9b4fa146a33ab14c10994129e741b5efb7f707"
+        },
+        "instruction.txt": {
+          "bytes": 502,
+          "sha256": "bde8f4fbe37a5b4d19bcd9577a234b53173493f8995df5c0ac6f23a66bee0b59"
+        },
+        "verifier/evaluation.py": {
+          "bytes": 7868,
+          "sha256": "4ae77cee8df01d1f34684fceab972810d696886533d33be2e89373de6b4d3de3"
+        },
+        "verifier/grading.json": {
+          "bytes": 92,
+          "sha256": "043fe187173337ae2a7cd9b479fb49bac9373ad872312f72195ebc2ebd6f18f5"
+        },
+        "verifier/open_spreadsheet.py": {
+          "bytes": 1384,
+          "sha256": "ebfc0e126e515378aa348b1b758ce9b9fc9de2c7c072876cf39bee9b1ada1aaa"
+        },
+        "verifier/README.md": {
+          "bytes": 795,
+          "sha256": "22a4b398dacd1dc69a31e804488b3aec2c120db0a71ce7fe233f5cb83cdecc6a"
+        }
+      }
+    },
+    {
+      "id": "case-793bc4",
+      "packet": "case-793bc4",
+      "benchmark": "SpreadsheetBench",
+      "task": "46897",
+      "selection_reason": "control_candidate",
+      "source_url": "https://huggingface.co/datasets/KAKA22/SpreadsheetBench/tree/ab0b742",
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "D2",
+        "E"
+      ],
+      "file_receipts": {
+        "env/cells.csv": {
+          "bytes": 2356,
+          "sha256": "d6f2168534a790d95a52df1187c892840b7f9ac038d8062faefa875b8eb9b8ae"
+        },
+        "env/workbook.md": {
+          "bytes": 505,
+          "sha256": "0e2d8f94bafe9b11fdb629105027c35245466bc80291d5c7f2fdada6a2b4eb72"
+        },
+        "env/workbook.xlsx": {
+          "bytes": 10930,
+          "sha256": "babcd1255628d25c35fe81378bc5f42673557a85e71155163533efabd6d544e8"
+        },
+        "gold/cells.csv": {
+          "bytes": 2492,
+          "sha256": "5b0d943d77b6c292d8b913cdae5c604209ce0d785286094f2c22193355234312"
+        },
+        "gold/workbook.md": {
+          "bytes": 505,
+          "sha256": "0e2d8f94bafe9b11fdb629105027c35245466bc80291d5c7f2fdada6a2b4eb72"
+        },
+        "gold/workbook.xlsx": {
+          "bytes": 10999,
+          "sha256": "fdc911bfbdbd88773a817075f1bc6372c321314bfe7ec448552e3c80090d1699"
+        },
+        "instruction.txt": {
+          "bytes": 307,
+          "sha256": "1b35306721632514442f5c16765940556dfa1538cf42dbb0146154395939e742"
+        },
+        "verifier/evaluation.py": {
+          "bytes": 7868,
+          "sha256": "4ae77cee8df01d1f34684fceab972810d696886533d33be2e89373de6b4d3de3"
+        },
+        "verifier/grading.json": {
+          "bytes": 79,
+          "sha256": "0ecdfcb5503d0339bf4fb40730b5dbb8da435e1c854c76487dfba3a8eb4dc68d"
+        },
+        "verifier/open_spreadsheet.py": {
+          "bytes": 1384,
+          "sha256": "ebfc0e126e515378aa348b1b758ce9b9fc9de2c7c072876cf39bee9b1ada1aaa"
+        },
+        "verifier/README.md": {
+          "bytes": 795,
+          "sha256": "22a4b398dacd1dc69a31e804488b3aec2c120db0a71ce7fe233f5cb83cdecc6a"
+        }
+      }
+    },
+    {
+      "id": "case-cf57e1",
+      "packet": "case-cf57e1",
+      "benchmark": "SpreadsheetBench",
+      "task": "52917",
+      "selection_reason": "control_candidate",
+      "source_url": "https://huggingface.co/datasets/KAKA22/SpreadsheetBench/tree/ab0b742",
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "D2",
+        "E"
+      ],
+      "file_receipts": {
+        "env/cells.csv": {
+          "bytes": 1388,
+          "sha256": "c3fe0a860614fafc5f7aabe512a920c77a99f57e11cec0046028d6f854fdace5"
+        },
+        "env/workbook.md": {
+          "bytes": 508,
+          "sha256": "3a0652484bb8dbb3d0eeb1dc569e4f8be9e5b308ef1130c7cc518fdb0ccdb3ef"
+        },
+        "env/workbook.xlsx": {
+          "bytes": 9308,
+          "sha256": "824a839650726db8e4dd2a1a2f2166b7bbc25b531cb512771a7d585008944c08"
+        },
+        "gold/cells.csv": {
+          "bytes": 1640,
+          "sha256": "670ae4d4adf0a86e2fe8882db5b35c2ccef5a905c3cf7336b927489689860fbc"
+        },
+        "gold/workbook.md": {
+          "bytes": 508,
+          "sha256": "3a0652484bb8dbb3d0eeb1dc569e4f8be9e5b308ef1130c7cc518fdb0ccdb3ef"
+        },
+        "gold/workbook.xlsx": {
+          "bytes": 9372,
+          "sha256": "f21a8f758e00ac62bd46ebedfb4d0b8237b64e776652e3b5eb295d4caab6c51b"
+        },
+        "instruction.txt": {
+          "bytes": 344,
+          "sha256": "c95da8d95410bdc32d1ecacc3ec418af7827e5ea83338d2d5c5e32d28db7b2e0"
+        },
+        "verifier/evaluation.py": {
+          "bytes": 7868,
+          "sha256": "4ae77cee8df01d1f34684fceab972810d696886533d33be2e89373de6b4d3de3"
+        },
+        "verifier/grading.json": {
+          "bytes": 82,
+          "sha256": "e190796db84dcfc44bc1606522f2c1ed1dc122dd454eddc645fd045f88555bc7"
+        },
+        "verifier/open_spreadsheet.py": {
+          "bytes": 1384,
+          "sha256": "ebfc0e126e515378aa348b1b758ce9b9fc9de2c7c072876cf39bee9b1ada1aaa"
+        },
+        "verifier/README.md": {
+          "bytes": 795,
+          "sha256": "22a4b398dacd1dc69a31e804488b3aec2c120db0a71ce7fe233f5cb83cdecc6a"
+        }
+      }
+    },
+    {
+      "id": "case-b72f91",
+      "packet": "case-b72f91",
+      "benchmark": "OSWorld",
+      "task": "PeriodRate",
+      "selection_reason": "reported_defect",
+      "source_url": "https://github.com/xlang-ai/OSWorld/issues/671",
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "D2",
+        "E"
+      ],
+      "file_receipts": {
+        "env/PeriodRate.xlsx": {
+          "bytes": 9226,
+          "sha256": "3a3d75fae5a1ef3b91ac5fbba9ab94aadabce8f833e608634bbf8dda7e7afcfc"
+        },
+        "env/setup.json": {
+          "bytes": 457,
+          "sha256": "4949799da4a9129ef6f4a5a51059361557bb5b4dd86629f88c3de9f375f337fb"
+        },
+        "env/workbook-state.json": {
+          "bytes": 3798,
+          "sha256": "e8f2bd01487737925215eb553751704f8e0d99a4d85ad30fe413c9147619dd78"
+        },
+        "gold/reference-workbook.xlsx": {
+          "bytes": 6186,
+          "sha256": "599cbdc6fe16b64b9628022bf55f26a488d1912c4b036359f3564c6146e1407a"
+        },
+        "gold/workbook-state.json": {
+          "bytes": 15189,
+          "sha256": "ccbca70ea2610706cb70f13906efc1599d52a726cfd281a7378ce8f384ec2fdd"
+        },
+        "instruction.txt": {
+          "bytes": 188,
+          "sha256": "308c4a48c91be3f22ce0499370a4f559613799aa6fc94852011d4daf969157f0"
+        },
+        "LICENSE": {
+          "bytes": 11343,
+          "sha256": "a8d1d88a0f9cce3cdbff73b03a80dc5e5d69e3ba2443946c268815a550c9e0ec"
+        },
+        "verifier/desktop_env/evaluators/getters/file.py": {
+          "bytes": 9372,
+          "sha256": "42fb0e108721fc292e209fa66403085868c3bacc2c91ce5f003cd44191eac5c6"
+        },
+        "verifier/desktop_env/evaluators/metrics/table.py": {
+          "bytes": 44727,
+          "sha256": "fc653efc62606bc27e81c099a8c5dbc873ca658a0ab48b99bf38579c95f6ef81"
+        },
+        "verifier/desktop_env/evaluators/metrics/utils.py": {
+          "bytes": 40557,
+          "sha256": "9e5fee7612c8c8cb0557128cb21edf572763b22d5c7b99e2e9f9f838f517cb85"
+        },
+        "verifier/evaluator.json": {
+          "bytes": 1132,
+          "sha256": "455e9e519ae79574fd4c1f7d36b7d314219f5bb1fdfbbafaf84ff9e99944df51"
+        },
+        "verifier/README.txt": {
+          "bytes": 248,
+          "sha256": "ed60c6cd8afd9c62fcd96ffc6e4908ada5b871962391b8615598751493beadf2"
+        }
+      }
+    }
+  ]
+}

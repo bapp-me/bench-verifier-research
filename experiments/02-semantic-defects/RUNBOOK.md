@@ -1,0 +1,12 @@
+# 实验 02 运行说明
+
+`pilot_cases.json` 固定八个校准任务及其材料哈希，来源信息保存在实验侧。每个条件包以 `instruction.txt`、`env/`、`verifier/`、`gold/` 分目录组织。原题材料优先使用固定版本的公开原件。表格另带可审阅的单元格和公式投影，乐谱 PDF 另带完整页面图片。原件和投影分别记录哈希。校准使用准备好的静态材料，Environment 的效果限于这些可复查的输入投影和设置。任务来源、历史修订、官方分数和参考裁决都存放在条件包之外。
+
+从研究仓库根目录调用。将 `PACKETS` 指向哈希一致的条件包根目录，将 `OUT` 指向本次实验输出目录。进程可从 `SEMANTIC_EVAL_API_KEY` 读取凭据，交互运行时会以隐藏输入读取。对外提交记录前检查原始任务材料和模型输出中可再分发的范围。
+
+```powershell
+python experiments/02-semantic-defects/scripts/run_batch.py --plan experiments/02-semantic-defects/pilot_cases.json --packets $env:PACKETS --output $env:OUT --phase reference --parallel 4
+python experiments/02-semantic-defects/scripts/run_batch.py --plan experiments/02-semantic-defects/pilot_cases.json --packets $env:PACKETS --output $env:OUT --phase audit --parallel 4
+```
+
+阶段输出按匿名案例、组别和会话保存。可以通过 `--only CASE_ID` 复查指定案例，使用 `--codex PATH` 明确 CLI 版本。材料、提示或配置改变时使用新的输出目录。参数一致的成功收据可复用，失败尝试另外留存。JSON 记录中包含实际可见文件、模型配置、执行用时、结构化结果及可用的 Token 用量。审计不运行 Solver 或 Verifier，已有的官方重评和另行执行的局部功能测试在参考裁决中登记。

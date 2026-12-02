@@ -1,0 +1,52 @@
+{
+  "type": "object",
+  "properties": {
+    "verdict": {"$ref": "#/$defs/status"},
+    "summary": {"type": "string"},
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "status": {"$ref": "#/$defs/status"},
+          "criterion": {"type": "string"},
+          "interpretations": {"type": "array", "items": {"type": "string"}},
+          "mechanisms": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": ["grader_implementation", "hidden_requirement", "unresolved_semantics", "restricted_alternative", "reference_assumption", "other"]
+            }
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "locator": {"type": "string"},
+                "supports": {"type": "string"}
+              },
+              "required": ["locator", "supports"],
+              "additionalProperties": false
+            }
+          },
+          "acceptance_example": {"type": "string"},
+          "repair": {"type": "string"},
+          "remaining_uncertainty": {"type": "string"}
+        },
+        "required": ["status", "criterion", "interpretations", "mechanisms", "evidence", "acceptance_example", "repair", "remaining_uncertainty"],
+        "additionalProperties": false
+      }
+    },
+    "unsupported_required_attributes": {"type": "array", "items": {"type": "string"}},
+    "missing_evidence": {"type": "array", "items": {"type": "string"}}
+  },
+  "required": ["verdict", "summary", "findings", "unsupported_required_attributes", "missing_evidence"],
+  "additionalProperties": false,
+  "$defs": {
+    "status": {
+      "type": "string",
+      "enum": ["confirmed_defect", "supported_risk", "insufficient_evidence", "no_material_issue"]
+    }
+  }
+}
