@@ -88,8 +88,11 @@ def audit_evidence(packet, supplement, group):
 
 
 def prepare_call(evidence, template, condition, timeout):
-    prompt_bytes = (PREVIOUS / "prompts" / f"{template}.md").read_bytes()
-    schema_bytes = (PREVIOUS / "prompts" / f"{template}.schema.json").read_bytes()
+    if isinstance(template, tuple):
+        prompt_bytes, schema_bytes = template
+    else:
+        prompt_bytes = (PREVIOUS / "prompts" / f"{template}.md").read_bytes()
+        schema_bytes = (PREVIOUS / "prompts" / f"{template}.schema.json").read_bytes()
     inventory, texts, images = runner.prepare_material(evidence)
     record = {"inventory": inventory, "text_by_path": texts, "attached_images_in_order": images}
     prompt = prompt_bytes.decode("utf-8-sig") + MATERIAL_INTRO + json.dumps(record, ensure_ascii=False)
@@ -97,14 +100,17 @@ def prepare_call(evidence, template, condition, timeout):
     argv = runner.codex_arguments("sol", images)
     invocation = {
         "model": model, "reasoning_effort": effort, "provider_base_url": runner.BASE_URL,
-        "argv": argv, "timeout_seconds": timeout, "visible_slices": list(runner.SLICES[:runner.AUDIT_SLICES[condition]]),
+        "argv": argv, "timeout_seconds": timeout,
+        "visible_slices": (list(runner.SLICES[:runner.AUDIT_SLICES[condition]]) if condition in runner.AUDIT_SLICES
+                           else list(dict.fromkeys(name.split("/", 1)[0] for name in evidence))),
         "evidence": inventory, "prompt_file_sha256": runner.digest(prompt_bytes),
         "submitted_prompt_sha256": runner.digest(prompt.encode("utf-8")),
         "output_schema_sha256": runner.digest(schema_bytes),
     }
-    if SUPPLEMENT in evidence:
+    if SUPPLEMENT in evidence and SUPPLEMENT not in invocation["visible_slices"]:
         invocation["visible_slices"].append(SUPPLEMENT)
-    identity = {"schema_version": runner.RESULT_VERSION, "role": "audit", "condition": condition,
+    role = "material_request" if condition == "material_request" else "audit"
+    identity = {"schema_version": runner.RESULT_VERSION, "role": role, "condition": condition,
                 "reviewer": "sol", "invocation": invocation}
     return identity, schema_bytes, prompt
 

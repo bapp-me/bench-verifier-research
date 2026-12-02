@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "properties": {
+    "rows": {
+      "type": "array", "items": {
+        "type": "object", "properties": {
+          "report": {"type": "string"},
+          "index": {"type": "integer", "minimum": 0},
+          "scope": {"type": "string", "enum": ["focal", "other", "mixed"]},
+          "items": {"type": "array", "items": {
+            "type": "object", "properties": {
+              "key": {"type": "string"},
+              "status": {"type": "string", "enum": ["confirmed","risk","unsupported","unresolved"]},
+              "reason": {"type": "string", "minLength": 1},
+              "sources": {"type": "array", "items": {
+                "type": "object", "properties": {
+                  "path": {"type": "string"},
+                  "locator": {"type": "string"},
+                  "quote": {"type": "string"}
+                },
+                "required": ["path","locator","quote"], "additionalProperties": false
+              }}
+            },
+            "required": ["key","status","reason","sources"], "additionalProperties": false
+          }}
+        },
+        "required": ["report","index","scope","items"], "additionalProperties": false
+      }
+    }
+  },
+  "required": ["rows"], "additionalProperties": false
+}

@@ -1,0 +1,3 @@
+# Material source hashes record the exact independently checked file bytes.
+appendix_*.jsonl -text
+evidence_*.jsonl -text

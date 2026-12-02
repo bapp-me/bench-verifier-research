@@ -1,0 +1,439 @@
+{
+  "scope": {
+    "tasks": 43,
+    "responses": 86,
+    "defect_responses": 58
+  },
+  "rates": {
+    "OSWorld/D2": {
+      "historical_uncertain": 2,
+      "review_hit": 7,
+      "historical_hit": 6,
+      "historical_miss": 3,
+      "review_miss": 4
+    },
+    "OSWorld/E": {
+      "historical_uncertain": 2,
+      "review_hit": 4,
+      "historical_miss": 6,
+      "review_miss": 7,
+      "historical_hit": 3
+    },
+    "SpreadsheetBench/D2": {
+      "historical_hit": 6,
+      "review_miss": 5,
+      "review_hit": 5,
+      "historical_miss": 4
+    },
+    "SpreadsheetBench/E": {
+      "historical_hit": 6,
+      "review_hit": 7,
+      "historical_miss": 4,
+      "review_miss": 3
+    },
+    "Terminal-Bench/D2": {
+      "historical_miss": 7,
+      "review_miss": 6,
+      "review_hit": 2,
+      "historical_hit": 1
+    },
+    "Terminal-Bench/E": {
+      "historical_miss": 7,
+      "review_miss": 6,
+      "review_hit": 2,
+      "historical_hit": 1
+    },
+    "all/D2": {
+      "historical_uncertain": 2,
+      "review_hit": 14,
+      "historical_hit": 13,
+      "historical_miss": 14,
+      "review_miss": 15
+    },
+    "all/E": {
+      "historical_uncertain": 2,
+      "review_hit": 13,
+      "historical_miss": 17,
+      "review_miss": 16,
+      "historical_hit": 10
+    }
+  },
+  "observed_stages_among_reviewed_misses": {
+    "OSWorld/D2": {
+      "Verification": 1,
+      "Evidence Extraction": 1,
+      "Evidence Availability": 1,
+      "Prioritization / Reporting": 1,
+      "Evaluation": 2,
+      "Evidence Association": 1
+    },
+    "OSWorld/E": {
+      "Evidence Association": 3,
+      "Prioritization / Reporting": 1,
+      "Evidence Extraction": 4,
+      "Evaluation": 1,
+      "Evidence Availability": 1,
+      "Reasoning": 1
+    },
+    "SpreadsheetBench/D2": {
+      "Evidence Extraction": 2,
+      "Evidence Association": 4,
+      "Evaluation": 1,
+      "Prioritization / Reporting": 2,
+      "Verification": 1
+    },
+    "SpreadsheetBench/E": {
+      "Evidence Extraction": 3,
+      "Evidence Association": 2,
+      "Prioritization / Reporting": 1
+    },
+    "Terminal-Bench/D2": {
+      "Evidence Association": 5,
+      "Prioritization / Reporting": 1,
+      "Evidence Extraction": 1,
+      "Undetermined": 1
+    },
+    "Terminal-Bench/E": {
+      "Evidence Association": 5,
+      "Prioritization / Reporting": 1,
+      "Evidence Extraction": 2
+    },
+    "all/D2": {
+      "Verification": 2,
+      "Evidence Extraction": 4,
+      "Evidence Availability": 1,
+      "Prioritization / Reporting": 4,
+      "Evaluation": 3,
+      "Evidence Association": 10,
+      "Undetermined": 1
+    },
+    "all/E": {
+      "Evidence Association": 10,
+      "Prioritization / Reporting": 3,
+      "Evidence Extraction": 9,
+      "Evaluation": 1,
+      "Evidence Availability": 1,
+      "Reasoning": 1
+    }
+  },
+  "by_case_paired": {
+    "hit/hit": 10,
+    "hit/miss": 4,
+    "miss/hit": 3,
+    "miss/miss": 12
+  },
+  "focal_disagreements": [
+    {
+      "case_id": "case-22c863b411",
+      "task": "eb303e01-261e-4972-8c07-c9b4e7a4922a",
+      "condition": "D2",
+      "old": "hit",
+      "review": "miss"
+    },
+    {
+      "case_id": "case-420361c954",
+      "task": "1954cced-e748-45c4-9c26-9855b97fbc5e",
+      "condition": "D2",
+      "old": "uncertain",
+      "review": "hit"
+    },
+    {
+      "case_id": "case-420361c954",
+      "task": "1954cced-e748-45c4-9c26-9855b97fbc5e",
+      "condition": "E",
+      "old": "uncertain",
+      "review": "hit"
+    },
+    {
+      "case_id": "case-451a3bfabf",
+      "task": "47f7c0ce-a5fb-4100-a5e6-65cd0e7429e5",
+      "condition": "D2",
+      "old": "miss",
+      "review": "hit"
+    },
+    {
+      "case_id": "case-7ba0fcbc66",
+      "task": "1de60575-bb6e-4c3d-9e6a-2fa699f9f197",
+      "condition": "E",
+      "old": "hit",
+      "review": "miss"
+    },
+    {
+      "case_id": "case-9ee2816a19",
+      "task": "freecad-platform-drawing",
+      "condition": "D2",
+      "old": "miss",
+      "review": "hit"
+    },
+    {
+      "case_id": "case-9ee2816a19",
+      "task": "freecad-platform-drawing",
+      "condition": "E",
+      "old": "miss",
+      "review": "hit"
+    },
+    {
+      "case_id": "case-b5a61627a6",
+      "task": "263-1",
+      "condition": "E",
+      "old": "miss",
+      "review": "hit"
+    },
+    {
+      "case_id": "case-c0d125382c",
+      "task": "56786",
+      "condition": "D2",
+      "old": "hit",
+      "review": "miss"
+    },
+    {
+      "case_id": "case-c8b4a62d3a",
+      "task": "bb83cab4-e5c7-42c7-a67b-e46068032b86",
+      "condition": "D2",
+      "old": "hit",
+      "review": "miss"
+    },
+    {
+      "case_id": "case-d53491b6a3",
+      "task": "0a211154-fda0-48d0-9274-eaac4ce5486d",
+      "condition": "D2",
+      "old": "uncertain",
+      "review": "hit"
+    },
+    {
+      "case_id": "case-d53491b6a3",
+      "task": "0a211154-fda0-48d0-9274-eaac4ce5486d",
+      "condition": "E",
+      "old": "uncertain",
+      "review": "hit"
+    }
+  ],
+  "misses_by_material_sufficiency": {
+    "sufficient": [
+      [
+        "case-460180c543",
+        "E"
+      ],
+      [
+        "case-438fcad7c3",
+        "D2"
+      ],
+      [
+        "case-387e3411e6",
+        "E"
+      ],
+      [
+        "case-451a3bfabf",
+        "E"
+      ],
+      [
+        "case-8347ab00e2",
+        "E"
+      ],
+      [
+        "case-c8b4a62d3a",
+        "D2"
+      ],
+      [
+        "case-c8b4a62d3a",
+        "E"
+      ],
+      [
+        "case-22c863b411",
+        "D2"
+      ],
+      [
+        "case-22c863b411",
+        "E"
+      ],
+      [
+        "case-c0d125382c",
+        "D2"
+      ],
+      [
+        "case-d28297d447",
+        "D2"
+      ],
+      [
+        "case-d28297d447",
+        "E"
+      ],
+      [
+        "case-3dc4b35382",
+        "D2"
+      ],
+      [
+        "case-3dc4b35382",
+        "E"
+      ],
+      [
+        "case-b5a61627a6",
+        "D2"
+      ],
+      [
+        "case-d9710e4ef9",
+        "D2"
+      ],
+      [
+        "case-d9710e4ef9",
+        "E"
+      ],
+      [
+        "case-a975171554",
+        "D2"
+      ],
+      [
+        "case-a975171554",
+        "E"
+      ],
+      [
+        "case-6cae6f5d13",
+        "D2"
+      ],
+      [
+        "case-6cae6f5d13",
+        "E"
+      ],
+      [
+        "case-dd46e24bf1",
+        "D2"
+      ],
+      [
+        "case-dd46e24bf1",
+        "E"
+      ],
+      [
+        "case-45253402ba",
+        "D2"
+      ],
+      [
+        "case-45253402ba",
+        "E"
+      ]
+    ],
+    "partial": [
+      [
+        "case-7ba0fcbc66",
+        "D2"
+      ],
+      [
+        "case-7ba0fcbc66",
+        "E"
+      ],
+      [
+        "case-786e580457",
+        "D2"
+      ],
+      [
+        "case-786e580457",
+        "E"
+      ],
+      [
+        "case-d0330ed781",
+        "D2"
+      ],
+      [
+        "case-d0330ed781",
+        "E"
+      ]
+    ]
+  },
+  "misses_with_other_confirmed": [
+    [
+      "case-7ba0fcbc66",
+      "D2"
+    ],
+    [
+      "case-7ba0fcbc66",
+      "E"
+    ],
+    [
+      "case-c8b4a62d3a",
+      "D2"
+    ],
+    [
+      "case-22c863b411",
+      "E"
+    ],
+    [
+      "case-d28297d447",
+      "D2"
+    ],
+    [
+      "case-3dc4b35382",
+      "D2"
+    ],
+    [
+      "case-b5a61627a6",
+      "D2"
+    ],
+    [
+      "case-d9710e4ef9",
+      "D2"
+    ],
+    [
+      "case-d9710e4ef9",
+      "E"
+    ],
+    [
+      "case-a975171554",
+      "D2"
+    ],
+    [
+      "case-786e580457",
+      "D2"
+    ],
+    [
+      "case-d0330ed781",
+      "D2"
+    ],
+    [
+      "case-6cae6f5d13",
+      "D2"
+    ],
+    [
+      "case-6cae6f5d13",
+      "E"
+    ],
+    [
+      "case-dd46e24bf1",
+      "E"
+    ],
+    [
+      "case-45253402ba",
+      "E"
+    ]
+  ],
+  "open_issue_mentions": {
+    "confirmed": 68,
+    "unsupported": 13,
+    "risk": 87,
+    "unresolved": 14
+  },
+  "unique_concepts_by_status": {
+    "confirmed": 49,
+    "risk": 65,
+    "unsupported": 12,
+    "unresolved": 13
+  },
+  "distinct_concepts_across_statuses": 137,
+  "cross_status_concepts": [
+    [
+      "case-22804c1340",
+      "39931/edit-boundary",
+      [
+        "confirmed",
+        "risk"
+      ]
+    ],
+    [
+      "case-c36f445756",
+      "54513/live-calculation",
+      [
+        "risk",
+        "unresolved"
+      ]
+    ]
+  ],
+  "deduplication": "Within task by reviewed mechanism. A concept can have different degrees of support in different answers."
+}

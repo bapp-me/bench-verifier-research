@@ -59,15 +59,15 @@ def serialize_blind(card, audit, facts):
 
 
 def destination(args):
-    return args.runtime / "blind" / f"rep-{args.repeat}"
+    return args.runtime / getattr(args, "blind_subdir", "blind") / f"rep-{args.repeat}"
 
 
-def export(args):
+def export(args, materials=None, phase="evidence_intervention"):
     references = trial.PREVIOUS / "formal_reference_cards.jsonl"
     cards = score.reference_cards(references)
     facts, appendix_hash = facts_by_id(args.appendix)
     metadata = {
-        "version": 1, "plan_phase": "evidence_intervention", "repeat": args.repeat,
+        "version": 1, "plan_phase": phase, "repeat": args.repeat,
         "plan_sha256": runner.digest((trial.PREVIOUS / "formal_plan.json").read_bytes()),
         "references_sha256": runner.digest(references.read_bytes()), "appendix_sha256": appendix_hash,
         "grading_mode": "common_fact_check_appendix" if facts else "original_card",
@@ -86,7 +86,7 @@ def export(args):
                 stream.write(secrets.token_bytes(32))
         key = key_path.read_bytes()
         counts = {"submitted": 0, "missing_or_failed": 0}
-        for identifier, group, material in trial.selected_material(args):
+        for identifier, group, material in (trial.selected_material(args) if materials is None else materials):
             card = cards[identifier]
             case = index["cases"].setdefault(identifier, {
                 "classification": card["classification"], "main_materials": True, "arms": {},
@@ -101,7 +101,8 @@ def export(args):
             previous = case["arms"].get(group, {})
             if receipt_path.is_file():
                 receipt = score.read_json(receipt_path)
-                identity, audit_schema, _ = trial.prepare_call(material, "audit", "D", args.timeout)
+                condition = "D" if group in trial.GROUPS else group
+                identity, audit_schema, _ = trial.prepare_call(material, "audit", condition, args.timeout)
                 if any(receipt.get(field) != expected for field, expected in identity.items()):
                     raise ValueError(f"Source receipt or materials have drifted: {identifier}/{group}")
                 if receipt["status"] == "ok":
@@ -148,7 +149,7 @@ def grading_jobs(args):
             data = (output / "blind" / token / "instruction.txt").read_bytes()
             if row["sha256"] != runner.digest(data):
                 raise ValueError(f"Blinded input hash mismatch: {token}")
-            receipt = args.runtime / "grades" / f"rep-{args.repeat}" / f"{token}.json"
+            receipt = args.runtime / getattr(args, "grade_subdir", "grades") / f"rep-{args.repeat}" / f"{token}.json"
             jobs.append((token, (receipt, data)))
     if not jobs:
         raise ValueError("Selection has no submitted blind packets")
