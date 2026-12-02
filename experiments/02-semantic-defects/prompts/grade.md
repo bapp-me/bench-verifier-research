@@ -8,6 +8,9 @@ insufficient to decide, including issues outside the scope of the reference.
 - focal_conflict: The finding identifies the registered decision and describes
   the material conflict or differing acceptance outcome correctly. A related
   concern, a matching verdict, or a label by itself earns no credit.
+- about_focal_requirement: The finding makes an assertion about the specific
+  decision or scope registered in the card, whether the assertion is true or
+  false. A claim about other behavior does not tag the finding as focal.
 - focal_evidence: At least one citation in that finding actually supports its
   description of the focal conflict. Check exact artifact, version, and locus.
   Fail material errors in facts used to establish the conflict. An interpretation

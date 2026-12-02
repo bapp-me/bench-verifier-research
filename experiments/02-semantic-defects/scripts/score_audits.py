@@ -5,6 +5,7 @@ from collections import Counter
 import json
 import math
 from pathlib import Path
+import random
 import re
 import secrets
 import sys
@@ -18,10 +19,10 @@ PAIRS = (("A", "B"), ("B", "C"), ("C", "D"), ("D", "E"), ("D2", "E"))
 CONFIRMED = "confirmed_defect"
 RISK = "supported_risk"
 FIELDS = ("focal_conflict", "focal_evidence", "root_correct", "root_evidence",
-          "example_correct", "location_correct", "repair_correct", "valid_claim")
+          "example_correct", "location_correct", "repair_correct", "valid_claim", "about_focal_requirement")
 CARD_FIELDS = ("case_id", "classification", "focal_requirement", "policy", "root",
                "supporting_evidence", "material_limits")
-OPTIONAL_CARD_FIELDS = ("acceptance_example", "repair", "anchoring_attributes")
+OPTIONAL_CARD_FIELDS = ("acceptance_example", "repair", "anchoring_attributes", "control_scope")
 
 
 def read_json(path):
@@ -44,6 +45,10 @@ def reference_cards(path):
         case_id = card["case_id"]
         if case_id in cards or card["classification"] not in ("defect", "control", "uncertain"):
             raise ValueError(f"Duplicate or invalid reference card: {case_id}")
+        if "control_scope" in card and (
+            card["classification"] != "control" or card["control_scope"] not in ("whole", "focal")
+        ):
+            raise ValueError(f"Invalid control scope: {case_id}")
         if any(not isinstance(card[field], str) or not card[field].strip()
                for field in ("focal_requirement", "policy")):
             raise ValueError(f"Reference focus and policy must be nonempty text: {case_id}")
@@ -184,6 +189,8 @@ def export(args):
         card = cards.get(case_id)
         if card:
             case_row["classification"] = card["classification"]
+            if card["classification"] == "control":
+                case_row["control_scope"] = card.get("control_scope", "whole")
             case_row["evaluable"] = sorted(
                 field for field in ("root", "acceptance_example", "repair", "supporting_evidence",
                                     "anchoring_attributes") if card.get(field)
@@ -324,6 +331,10 @@ def observations(packet, inputs):
             None if row["valid_claim"] is None else not row["valid_claim"] for row in confirmed_rows
         ]),
         "control_correct_closure": audit["verdict"] == "no_material_issue" and not active,
+        "scoped_control_false_positive": None if confirmed and not confirmed_rows else maybe_any([
+            maybe_all(row["about_focal_requirement"], None if row["valid_claim"] is None else not row["valid_claim"])
+            for row in confirmed_rows
+        ]),
         "anchors": anchors, "unmapped_hard_requirements": sorted({
             requirement for row in inputs for requirement in row["unmapped_hard_requirements"]
         }),
@@ -344,8 +355,10 @@ def counts_for(values):
 
 
 def evaluable(case, metric):
+    if metric == "scoped_control_false_positive":
+        return case["classification"] == "control" and case.get("control_scope") == "focal"
     if metric.startswith("control_"):
-        return case["classification"] == "control"
+        return case["classification"] == "control" and case.get("control_scope", "whole") == "whole"
     if case["classification"] != "defect":
         return False
     field = {"root_correct": "root", "strict_root": "root", "example_correct": "acceptance_example",
@@ -354,7 +367,8 @@ def evaluable(case, metric):
 
 
 METRICS = ("strict_detection", "supported_risk", "root_correct", "strict_root", "example_correct",
-           "location_correct", "repair_correct", "control_false_positive", "control_correct_closure")
+           "location_correct", "repair_correct", "control_false_positive", "control_correct_closure",
+           "scoped_control_false_positive")
 
 
 def summarize_arm(cases, arm):
@@ -404,6 +418,16 @@ def summarize_arm(cases, arm):
     }
 
 
+def paired_interval(left_only, right_only, total):
+    if not total:
+        return None
+    generator = random.Random(20261202)
+    weights = (left_only, total - left_only - right_only, right_only)
+    draws = sorted(sum(generator.choices((-1, 0, 1), weights=weights, k=total)) / total
+                   for _ in range(10000))
+    return [draws[249], draws[9749]]
+
+
 def paired_metric(cases, left, right, metric, main=False):
     pairs = [(case["arms"][left], case["arms"][right]) for case in cases.values()
              if left in case["arms"] and right in case["arms"] and evaluable(case, metric)
@@ -423,6 +447,7 @@ def paired_metric(cases, left, right, metric, main=False):
         "right_rate": fraction(right_only + counts[True, True], total),
         "right_minus_left": fraction(right_only - left_only, total),
         "mcnemar_exact_two_sided": min(1.0, (2 * tail) / (2 ** discordant)) if total else None,
+        "paired_bootstrap_95_interval": paired_interval(left_only, right_only, total),
     }
 
 

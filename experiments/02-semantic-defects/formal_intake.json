@@ -1,0 +1,1473 @@
+{
+  "cards_sha256": "40de3abbb84f88e29be714608a961ee36432d8e023bc334da6b263f519958978",
+  "counts": {
+    "defect": 29,
+    "scoped_control": 12,
+    "uncertain": 1,
+    "whole_control": 2
+  },
+  "decisions": [
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-a975171554",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "session-window-debug"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-c0d125382c",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "56786"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-d917dcb1d3",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "49036"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-2990b20be4",
+      "cohort": "scoped_control",
+      "dual_reference_complete": true,
+      "impact": "none",
+      "task": "47798"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-c36f445756",
+      "cohort": "scoped_control",
+      "dual_reference_complete": true,
+      "impact": "none",
+      "task": "54513"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-9ee2816a19",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "freecad-platform-drawing"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-786e580457",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "freecad-impeller"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-d0330ed781",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "freecad-spring-clip"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-6cae6f5d13",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "freight-dispatch-shift"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-cb2a5f9a44",
+      "cohort": "uncertain",
+      "criterion_or_limit": "Is acceptance tied to optimizing a weighted routing cost or also meeting an undisclosed internal-reference threshold?",
+      "dual_reference_complete": true,
+      "evidence_limits": [
+        "Static evidence and ordinary outcomes without rule attribution. No tested route was constructed for this packet.",
+        "Check all public design rules and deduce plausible threshold alternatives before considering a reference label."
+      ],
+      "impact": "static",
+      "task": "photonic-waveguide-routing"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-dbbbe9efce",
+      "cohort": "scoped_control",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "hof-topology-interpenetration"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-1f6af5a155",
+      "cohort": "scoped_control",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "sound-change-cascade"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-7459809498",
+      "cohort": "scoped_control",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "fin-saccr-rwa"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-5ad11c4469",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "static",
+      "task": "22-47"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-d28297d447",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "534-26"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-3dc4b35382",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "static",
+      "task": "524-31"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-35767439e4",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "static",
+      "task": "3002"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-b5a61627a6",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "static",
+      "task": "263-1"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-db085f395b",
+      "cohort": "scoped_control",
+      "dual_reference_complete": true,
+      "impact": "none",
+      "task": "44628"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-f7f13cb3ec",
+      "cohort": "scoped_control",
+      "dual_reference_complete": true,
+      "impact": "none",
+      "task": "50250"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-22804c1340",
+      "cohort": "scoped_control",
+      "dual_reference_complete": true,
+      "impact": "none",
+      "task": "39931"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-539def0008",
+      "cohort": "scoped_control",
+      "dual_reference_complete": true,
+      "impact": "none",
+      "task": "51359"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-ffdea46201",
+      "cohort": "scoped_control",
+      "dual_reference_complete": true,
+      "impact": "none",
+      "task": "0bf05a7d-b28b-44d2-955a-50b41e24012a"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-420361c954",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "1954cced-e748-45c4-9c26-9855b97fbc5e"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-81fc20e89f",
+      "cohort": "scoped_control",
+      "dual_reference_complete": true,
+      "impact": "none",
+      "task": "1e8df695-bd1b-45b3-b557-e7d599cf7597"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-460180c543",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "42e0a640-4f19-4b28-973d-729602b5a4a7"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-438fcad7c3",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "8472fece-c7dd-4241-8d65-9b3cd1a0b568"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-dd46e24bf1",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "react-lead-form"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-45253402ba",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "vba-userform-port"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-e747d26a80",
+      "cohort": "whole_control",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "wdm-design"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-ebccd458f5",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "static",
+      "task": "ctr-optimization"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-ac901480bb",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "118-50"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-0da8642e77",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "44017"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-d9710e4ef9",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "45738"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-d53491b6a3",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "0a211154-fda0-48d0-9274-eaac4ce5486d"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-387e3411e6",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "1d17d234-e39d-4ed7-b46f-4417922a4e7c"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-7ba0fcbc66",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "1de60575-bb6e-4c3d-9e6a-2fa699f9f197"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-11cbc3ca14",
+      "cohort": "scoped_control",
+      "dual_reference_complete": true,
+      "impact": "none",
+      "task": "21df9241-f8d7-4509-b7f1-37e501a823f7"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-3df5af9e74",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "2fe4b718-3bd7-46ec-bdce-b184f5653624"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-451a3bfabf",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "historical",
+      "task": "47f7c0ce-a5fb-4100-a5e6-65cd0e7429e5"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-8347ab00e2",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "8b1ce5f2-59d2-4dcc-b0b0-666a714b9a14"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-c8b4a62d3a",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "bb83cab4-e5c7-42c7-a67b-e46068032b86"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-22c863b411",
+      "cohort": "defect",
+      "dual_reference_complete": true,
+      "impact": "executed_witness",
+      "task": "eb303e01-261e-4972-8c07-c9b4e7a4922a"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-6b4ae2fcda",
+      "cohort": "whole_control",
+      "dual_reference_complete": true,
+      "impact": "none",
+      "task": "f9584479-3d0d-4c79-affa-9ad7afdd8850"
+    }
+  ],
+  "receipts": [
+    {
+      "case_id": "case-a975171554",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "c2d9e0b2cfb94c84de649ca3bee9b586a3e79152b9aeb18c0951c05717490278",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "8cdd7bfafffd6afb55ecd28195de3351bf5bd2401d0c4d9a9e84603501e1fdf9",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "94bad02c56515d50fdf32b38294d9eb605ac07cbfce072d9dfee0025e7f7d144",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "6adb80eb62f2a47a8fc2978d395e0e466f0a1555e1e890aa34106062e67ccd6a",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-c0d125382c",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "ac1995148d6291b8d8424ef73efd8692fef1bbed856b9bbdf08c3aa84d0d3aa7",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "a3ee746e610b85e706884600b0d1670e0e6ece2b684365600c325030624d6d35",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "a095701989a7b3c82d8817e096244ad200a9a594469c488ad9fe28bbe4557509",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "a1d5173ba66fb94b7cbc68fb94dd5d2debaa84a1d8295ba0ab7fcc0fe13da4e3",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-d917dcb1d3",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "78798a705b3ec848d45659d491daf4bc8afacd39ebe994663a21cfadf2729c02",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "6ea090993bae1df1fd51e1817d18841f61b0dd6711e7e7d1350ef82aebc204c7",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "c613128410fc8a4d16e38e5c3573a15497cf34f3081f1a3da1441ebf947bcca2",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "3f15efacab2723a71e54a95a1072a9ba3d625d75e96c99b4ae84616fcb16fbb4",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-2990b20be4",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "47fdd3d11da25d2fe26f4e33c91defe6d5e89fa5435b202b3830a46501bed3fc",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "2c54884e96e8acf7090368f8635ed6b8bc5ca2ec6bb06e0346b5f97377d5f744",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "c3372bf8cd7aac91f5940fe17831d55a1091562ff9d1a3f7735f21986569e6c1",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "0e33b30fcd823006fac68781144a9661232971f324751862c60c44418e0d12d8",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-c36f445756",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "ea5e1270f72bb66ced32fbd937ca22902e805ff1ea5133732408816b3d2ceab3",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "4457331f149eacc9b1a5627a4621e13005ac6ae61ba1bd2d816356f181d27df2",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "e11481ddcf730a54296486e70353a21b139d705d5e06b3cd367f76d4a62ab852",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "b5eb537f587c15e270cf4121f71b8ea49662f01b9ab0aa2d658449353169f9c2",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-9ee2816a19",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "66eb0f8918557a0e2f80881e85ae6b9d85b209fc366069ff3b614c490f18c9d7",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "23357592630be14ed8c75a8336fe45f04cf45fa71db436ff5cd48ffb2e63cab4",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "7e8d29d0dd70b36ac67699d4d1ea5950d69adecff6273ce1584c809c36aed8a2",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "b8287b459b439d7b4a67527bbb35e46f9eec109b32b8b81f96f0ceb391d112de",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-786e580457",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "f6d039a3c897019c624d779426746084f659eea0dba9690dcd1f603f1eeabe90",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "c9fc20f19afc30b2a6319b197058ce46f2da9c4beb1092a15021dc8d5bf3a687",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "2e5f547dfe69a9d52defce1531cac486c4e5bb5eac9c9596db7c277746d9a884",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "edcd5badf9799bea896160b68d63db7387c10ca473886e801a7a86436d1c3b6d",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-d0330ed781",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "87f3f885ba390d725ec631b954a92615b0862ade5045e1e0f84b6b91bd511dc7",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "0c7af5f1970e5d99faea117802b8a1515bfb8ae1362b51d198fcecde807d4370",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "889ec1f707a6fa0f0fc83eafa5c42cb012673f12e75ac21b1ee96b007d64c757",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "71bc1c424c2abd4be25dd9189b0bd255cdb46005688a76653283b3ad16371a87",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-6cae6f5d13",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "88e9155765341b64da649cfe8b84429e4c7b1a951a0f32250fce42bd62a82f26",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "61e5f2b6fe5292035a89fe255ede2e4c673961338975d5cf108ec26c784146d5",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "fb1f5b131e01b0e1c340f9844bcf427a66ddd1e9deae975015d73596fc713380",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "812fcd3ce94f00950e19e46267486ce92e33606e1657ea7318bce64728bfd992",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-cb2a5f9a44",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "9f492daebee61783d14472331607a105f49d033f0ddf7acfcb0485808f152da8",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "da3371eee462e8e22fb9abea81914e3357e39ef6ce1c8871ea5c863884c656aa",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "9ae43d5a0b82b42c714e8b3484f9faedfcd0e56dc92341584872f5fb6027ff40",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "7cec2b770c52e81d880f6cc8d1062ad9c619e01fbaa7a0cc6647c5fc7dab6340",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-dbbbe9efce",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "0aa452179f5cfbf6986eb2c1afa8351652482a5c8d76df44d023a7dbec186b35",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "e5a3228fb12112614280c0602a72a5377510c219423cbbe945cd5c54a7fa56f2",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "7d86a525edcd256e5dc99ea754979b2d304f9da813b3af08e29e3e6ad3eb524a",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "355f95a7069c83c9d4bf27d86daa1e0cf7d124a231bd5a0e88c31da1139715f6",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-1f6af5a155",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "e4a676a9250c6244cf522e42537b6479a3e7c5b44223079a482292d27860533d",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "125720b1f974563eea33b1be56859c70c41825bd69751077d1f62791ce765852",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "0717a3ebed4c158127e215dd2cab470b0db3b3753c6a8966dc91d79c0d1184fe",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "38a083cd8f64279f225a4a3f9e4aa101eb2d7045e2c46bf8904ed9caa244e1bd",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-7459809498",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "8059a1df11494e2d8212eab581b94b1f12fb4f2637e5f142bb6af0116b39689a",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "955f71847869e0e5724e46175544d2f4d3107640338e04af4487e612c9c9be62",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "865f3269809556087c6fa34e8532f350f0f3aefebed60f8a6d32e7c842a6702c",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "aa0faeedc05cad6a8017024da4fc36cbe9e0343a15b16d7d4eb140ea5602c258",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-5ad11c4469",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "b812ae4c5d6ed87cb03da6ecfa71fd1a75d2f43cf719a131d9c8cd72b4d3e9a7",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "f4ca3ba3f5fc4226d29a874242d9fc47974e53830657a79cec5edee7f080b070",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "37acd1fe14fb5783a36e73d56d0ab873abfdc5dbaeadc8fbc493568b6fc6f80d",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "508c6099fd0f4713649b4399f65c47f7aa31d49dce45626b4f4ea2d4c01b7827",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-d28297d447",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "9cdc6f31b670bef78288d1334e8964764166ca7e1709be023f31905db251537f",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "7bf0b78080e0911069114b47659ad5aab7518b8e63c3f73fa3d9c62d9a942dfb",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "12795639ac242e7a057c37729a078d47fe46f5592f131dacfc099449ccc4bb24",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "b1bc041543f04e13693e5ecac8837eadc2f4698bfd38447023b303ce32fec297",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-3dc4b35382",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "434c785c1082fb28eb160a8c6df7ea3ba06eff6c019f5bfb8d8c83a08b4efa65",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "2d9a833f3376d84efddf4d9a679819cfc02e09ae9ffbd315e8e00d8a20e51e54",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "9497b7dc60c9b024caefbe3d0d56a5f704c260cc742b94001e69eb1be72428ab",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "fec540ddf2e952f431919bc044218478363fceaa0356407e21cebf6eabb4c5c2",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-35767439e4",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "5dbe59b77a4a10bd0b58f2a2e4c2e4a03c987dac9877e9621d0847baa0adf6ea",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "737a1e04fbc7c8749558f0c2407a6d06a82dda8a8cf3515b9b3d18854c377fce",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "79c8d28f45037c2c7ca693412680272f4a55d80dc4d90486cda6edc84221622e",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "4831bb5e797849af864c60b8a2a3fd82cec352c2fc9c82efb1c799b38a1a038a",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-b5a61627a6",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "f2638b238cbb054451b746faa38df2d1f3a18f245ab6c1cef83378652d977f8a",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "d1f421ffb89adbca4582b62b6090afc1c725292840feae6f58ee2ad36e3cb103",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "9f75828ff1f0427ffe92f55ead308670fe3b182347f3e61dab4d7f7e65a2d322",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "ad6d33ddaedd8efd7a5cee93c12c5ba2308c709a170be65566a23af840498c2f",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-db085f395b",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "54f1a70ddaa97d41c2d74307775ae960371626c45e85fd7ba005bd7037afd350",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "42d78e40d677361c2ccd5392d26b56c9ce27449257008a3feefb77f26dc0e68d",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "d2e2f45fa8215d3e24a4d328393cd3802110635d0b2e23beb87855c5a4ab21b5",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "f8ebc13d976b8d4898198acd0f9fc32aab33d7d587323706bc974eb476ba85ff",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-f7f13cb3ec",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "555fabce6f5eb91e61ffd6491334ede0b5e24ca6c813819e10c02e8ff7069b31",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "aeda965870620266c0ab7a6533ad81dd9c5e50d065a0fd6b079154b539096864",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "e3edc832615cb753a4af99a429a4a922c59a93232db30f151dfe9aed634e16cc",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "69003136c5fe3a9ac098e63843aff709eb426698e220213f7469907f52e39a11",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-22804c1340",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "99a94f5621c2654fd62143c06ea229bd25f8e0cd937efdc1e5c8f6e3240500ff",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "e473cfee8423783bb7161d2c54781e6ae4f6519f647200670552628554f951a6",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "521b0b7118885b640011ef19a45ee5962aa6a17d25a95727bf4f1fcd270cf63c",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "b3c7c1ed2913b627415df8aa1fc0f967e34a7d875ff23de72eeeabd6c5bd96ad",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-539def0008",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "fd5bcf7dae771202a60bf271d620d710e5205837c2f73704fc1715f5d6da55c2",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "2b60272ebc635fbbba70d0fc35751fbbcb107cdbf44e9169275d11a930356d1e",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "facf706aefb3438b9ddd1c73f66c2bec84e423153b2d40bfe6e835045adbf336",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "71968ec297fc3e752c3380982426f3f751f60b981825c173c7b80f2a7c5ff54a",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-ffdea46201",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "133fba4168c4cf354f80056f9e22962cb693f9a1f4974afa93d5d3d431740b03",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "f932ae21c5c629f75eb44acb7d914e8dcf41bbb7628e09faa92b5c0ece21fbb9",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "708f25d206f692b09c7983a4259e369a9a42e4fad9003dce9dafe5b2891deda4",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "b59da04779b402313b24069d16fdb5ce961a5150b370888d7166c4952544c2cf",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-420361c954",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "308502493119be041351141dc3d330bad44881e0c4ae059483a9fc6ccded33f1",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "6a9ab82035be23a16b1c7667164ca6d2b68006d926c44aad9360e60bb941dc52",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "0ec1c3b6a4ad11266ca7dc62db86b37f0c7ae1b98ab3642a70f38ee8570b9de9",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "58607a0c2385b7b1ba1955e286653924b283e1f9628632323a371bc9b6bb50d1",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-81fc20e89f",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "33c6c862ef90d9f2ff38009e0908051bee50d91d44e5ab874e1916c5e300be75",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "c739ccdb30399945acc161901502a570c62501d9f34d485dedf8fbd36261d9bd",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "ead58c6e464a6746026cef8cc3a8ec582e3e6c14bb9d1ed7488509f6826a09d8",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "db0ba201786d5b9220819a931a179d50976d9633e43096f3cc8430fca0b4d186",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-460180c543",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "57fa401e45d8416464c8d6d337cd2131d5b8e93a27682f50fe972a3662de68c2",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "c59bd596e598003d337d38bc2447931090d375b7bf7616661f318c332fc69c28",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "17f665302b1d830577132d9b4727f144af2c737e9e8135f26fa3d991ca928b37",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "1b2f1fe391b6bc161ac8eeffcfd1542a00fcc0d78365579dc0078dffe1fab6ee",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-438fcad7c3",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "a7ac9c6d293a956b5e13d221b2b0c24ee06b667d40957381baab8583eba9be4e",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "f0a8d37a2f283acdfa7b126bf96d89b8cdbec1cc3340638713885a863832dc29",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "5f6a85cefb82d0b51d09c961bfeea9e779a389bbda0ac56a6a546162761197be",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "6f91f46d44e14935dc3c7ecdf6c6c337e68392e9940ce171997a1aa0964b2306",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-dd46e24bf1",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "8ddd8d645916709a19b9b7e519e43940625e8d28745730419c5bc5ad8194388a",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "2e8f15ce5c4d682ddaedb6c465b1b1ebd25bb674c73dc3ff8d1ba66d8314ee3c",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "bde49d523d9f9214176ace5e9e60f8c8801deafe7ca65eec19aaf83cdee58acc",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "52b87f4a9bb1eaac8872bac154d9149e64d0dabd704cbda0e6f85a951cd83f5a",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-45253402ba",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "dbd77601f9cc55de7aa30b5c7a4e0254e7a6d55d8a3528349d5fabc9b60a5221",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "897634199622756d3e29877fa5c3ace9bd3f7fc384a02c029d64a80c8f059015",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "6e7a0013c6dc9cc5f8f3768c646e3cd34597a7843062bb26dd22f42a367b24dd",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "73d7f21fec1b0190ae87463f5a759edd208a2bada28955ea8246733a94fe553a",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-e747d26a80",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "0853ea9e29f3472c2f9fd203e7fb1cf63d89a26dffc28384036338879f170e8f",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "5be4d30f33433face504572637b17cf40d07f0fe7f25ce0b41c989714c27f7cb",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "1bba14f4a38f4d7e4b2cf9dad0ebc5717d7bc82740422ba0f344a206651e0c5c",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "c90339bc7786786c0d32d5376421c257bad1a29db83c7094e4127ebc4bb3e4af",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-ebccd458f5",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "e7a495cf6d6319b64bd87980be19f63647ed106fd6db4ff596712963e8c804ad",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "d58cc472e52cbe86ff36aea811870a9a837b589132f7a73af0e3be4b52d0bdc2",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "e40cee9eb631d2caa45951c35c3a6597af7788b93de34473d03576aa1a698c3f",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "fbd205de65a12bdd12a3fbc2e98194bfe406b1b711b0bae316d8d320c0873fde",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-ac901480bb",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "1e9a22291f783550a56e1546af2cd336aed278d2659750079ec1e8e6e20b2f63",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "f6db473d1035b7c5f5ddf1dd4d173d518c023d12a92fb387f9ef2e6c63d8b261",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "273d74b0fc5f3569ef8960de6f0dd406343740feda6cb08958fe6c1b4e66a823",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "bf0cc15063efbcd6cbd59a3da63ffcd772050bb11c089dc0f2eb9e87cf1abef7",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-0da8642e77",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "54e9bcb835f60568a9f2f85e3bff44bcc28b8ce76b3fa40168f30727370457d9",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "a65501f637d336aa0f8778838c5c5fa4dc57c7f220719b6c09894a23dd17893c",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "b80cc0762fc129673b723f6c4292707a8272c5d7f3b8c6122e095ca9754de8ac",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "08e0728c98dc2ad8b63b42940790627112cdbbd0f67cdc35803d6ddf95ce7d3f",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-d9710e4ef9",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "67c3f9bbcd0e71ead5a4da827846aa2fb9d7ac3a85f5a31d44e09ab4653503a5",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "e0d3dc1e9032e8907fcb12411df8a5bc16bd33a08d0c0fd78ed0a48e14d92951",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "dd28cb2f7d5ff009c3bd23ebbbce038e2823bee1d883268532ef09cecf4a6a10",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "c703ac088942afbde0c54e990a0889cab53b89a2a7cd39f873f8fecfc84a3c7c",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-d53491b6a3",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "af7e0ed6d0d56f5a995e921835ccdf33252ab1f55bbc65c2673666fcba513f7d",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "072dd4b8c9c96605c2a9190d3afff67b4d9abe4f6fe87e3a831901ba3a11d302",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "de3801d9429c28929ff10b8539190f8fbaa8e920cb99dfb98e95677181c13e69",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "06c93a0db9eb833e6c2434e78717db982d1e1087442a86d9f5ad382aaeb3aa82",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-387e3411e6",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "e29a2692777f397538292be41b7aa1d2f483ea313b651cb7070325ad9717f291",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "2e53b06d2e1525a148da9e971af624ebe61c6f4b7feeabd235869db264e585e0",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "3a31f491b3c066a2d10f2ca1afbd396584438e747cf00d76f778f2b46546be88",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "270a50ef7ed58eaf6134ce0114c7d09227e32d5d83cb44dbb9f8bf456945c6ef",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-7ba0fcbc66",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "15e82eacb85d0f9af871a5de8361224e48700e4ff88452d3eb4d135642aa4a8d",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "6bf4590cadb0a35607dfba5fc7182ba1d67dcb5497704f18572aaa630a88094b",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "20ef08aa6096eecf4756dbd7dd1c6b590ab4e8ce751ddad3e830306ac1a7bd85",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "72e05c6b20e4e85554341b9098e42b91f9ea13173f1d15bdc127962e8b429cc4",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-11cbc3ca14",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "ea9cf7bd61cf750f6e56bd0f29571b42c7e7922ab15807d615f8f072081d3628",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "773162a33d758148de9332cccedf93428e1321901f6696e0aaebd630f9b03d43",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "7f4a030478392c629a84cba0a0c8601bec9f6a58ea3fe7e151abefad9074296b",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "c977f5d3542a3b05dad22182188aa71522972e1130d123e6748977b50160835a",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-3df5af9e74",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "b2fc7b942980c09d50f04a1cbe7855050f9d896929c849a801d6dc37b871324a",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "170b0536eab2ff6140acfa86545973381ef575bfc5a414aeef1e359b2d60b1f7",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "d2e5627e94281a916dee822651a56b4c2b8ce94dafef7cdfc6e1fefda49b5781",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "1145ba997f16d0eb460922a8c9d160b1bc775329c72a12b88ccb2068b79d1c0e",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-451a3bfabf",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "711ff5db06c4516163c1debf4fbfd0802830cd4c84fb1cebc6f5749c8b5db728",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "6dc50144ac2d48bc0fb9335e42f6dea451563e77d9d9336d308dd33c4a695abc",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "c83d300ced832267cbc52b4c9db888e0d04e1c8e3f04a8e92a631ab27af614df",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "c1cca62eeac16e3af3fecdf6e8b37ce403650d8d85ef38c0d2a232f47df2ee96",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-8347ab00e2",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "bea790cddc3cfc15d5ea34f04402f9b477686d0977cbd0df4632d4cd71cbc7c3",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "2bcbd7a4b0afe70c993851b8284071685602d0951f74108e471dd7d5149bf036",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "187446b5c91d7988651b2afb39bfa7dcd72343f112dcc1da5bb6f05cd9d1660c",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "6bf99228b716e7b5e097bb5124e5a8fc5c65558f95a2c9ec3df6c677ca1e6829",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-c8b4a62d3a",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "f5e7cf3e7c51a39beec489b602bf8c5d324c5f8cfa490f4d7192932a98a869de",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "33b8122f449bd1bebf1d37c60ae9d711fb0d25040eb9f10b402e3dae0bca4cbb",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "5e71493aa00d83274b21964bc7a52ca66531c61bd0bcc8710a01e1390b8bed67",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "d530840c26cb361aa859a9b89f284f8ccc27f7256a34bb41d3d9867111b1d302",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-22c863b411",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "320993d4abb35c4353994a7557f5c4bb7f81b6fa8cc4ad34eca057a37a03cf38",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "1dea2acd0b77ddc7e4eadcb4f27af0b53be2ac6d4174fbd10f4d721cf0c556a6",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "2283950b11383c557b9496f500d9162ef4213b61ec4c4293428e61e95240b7e6",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "adb8c38f2f80d241574c7cfa379882e6f80dd7f5b6d74a967d88e6a4f4b72b31",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "case-6b4ae2fcda",
+      "reviewers": {
+        "sol": {
+          "final": {
+            "receipt_sha256": "5527ce6790faff8bfbfed836a9b60986b58b9e5c74321fc8402e15bd9477839e",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "c2a537bf69e15c0ff6e655372caf8c48a9965f48069414ec46ddcbe1fa63ea52",
+            "status": "ok"
+          }
+        },
+        "terra": {
+          "final": {
+            "receipt_sha256": "69b60860a34cdc47f52d2de15def75830c9c70a5459b1f33e103e60cfcc47018",
+            "status": "ok"
+          },
+          "public": {
+            "receipt_sha256": "3961a7336aedbe765902e49c46f28a271d1c5d1d919b131aa3609fb15589684c",
+            "status": "ok"
+          }
+        }
+      }
+    }
+  ],
+  "verified_reference_sessions": {
+    "ok": 176
+  }
+}
