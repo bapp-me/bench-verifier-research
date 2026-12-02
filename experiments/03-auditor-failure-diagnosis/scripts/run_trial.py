@@ -149,7 +149,10 @@ def run_receipt(args, target, evidence, template, condition, check=None):
                     return True
             else:
                 error = saved.get("error") or {}
-                if (error.get("http_status") not in args.retry_http and
+                incomplete = (getattr(args, "retry_incomplete", False) and error.get("kind") == "clicall"
+                              and error.get("message") == "Codex did not complete the turn"
+                              and not error.get("http_status"))
+                if (error.get("http_status") not in args.retry_http and not incomplete and
                         not (args.retry_timeout and error.get("kind") == "timeout")):
                     return False
             stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
@@ -169,6 +172,8 @@ def call_options(parser):
     parser.add_argument("--codex", type=Path)
     parser.add_argument("--retry-http", type=int, action="append", default=[])
     parser.add_argument("--retry-timeout", action="store_true")
+    parser.add_argument("--retry-incomplete", action="store_true",
+                        help="Retry an incomplete CLI turn with no HTTP status, retaining the original receipt")
 
 
 def selection_options(parser):

@@ -14,7 +14,7 @@ python -B "$scripts/run_trial.py" --runtime $run
 python -B "$scripts/run_trial.py" --runtime $run --repeat 2 --only $repeatCases
 ```
 
-每轮重复使用正式输出前，运行器检查提示、材料、配置和结构化结果。已诊断的超时可在同一命令增加 `--retry-timeout`，临时 HTTP 错误可增加相应的 `--retry-http`。盲评索引或开放发现的条目数无效时，可在原命令增加 `--retry-invalid`。每次重试都会保留旧收据以及能读取到的费用计量。统计报告只把实际返回的 token 用量合计，API 未披露的费用另记未知。
+每轮重复使用正式输出前，运行器检查提示、材料、配置和结构化结果。已诊断的超时可在同一命令增加 `--retry-timeout`，临时 HTTP 错误可增加相应的 `--retry-http`。对确已保留失败收据、没有 HTTP 状态且 CLI 未返回完整结果的调用使用 `--retry-incomplete`。盲评索引或开放发现的条目数无效时，可在原命令增加 `--retry-invalid`。每次重试都会保留旧收据以及能读取到的费用计量。统计报告只把实际返回的 token 用量合计，API 未披露的费用另记未知。
 
 ```powershell
 python -B "$scripts/grade_trial.py" export --runtime $run --appendix $facts
