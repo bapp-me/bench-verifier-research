@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "properties": {
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "finding_index": {"type": "integer", "minimum": 0},
+          "focal_conflict": {"$ref": "#/$defs/judgment"},
+          "focal_evidence": {"$ref": "#/$defs/judgment"},
+          "root_correct": {"$ref": "#/$defs/judgment"},
+          "root_evidence": {"$ref": "#/$defs/judgment"},
+          "example_correct": {"$ref": "#/$defs/judgment"},
+          "location_correct": {"$ref": "#/$defs/judgment"},
+          "repair_correct": {"$ref": "#/$defs/judgment"},
+          "valid_claim": {"$ref": "#/$defs/judgment"},
+          "rationale": {"type": "string", "minLength": 1}
+        },
+        "required": ["finding_index", "focal_conflict", "focal_evidence", "root_correct",
+          "root_evidence", "example_correct", "location_correct", "repair_correct", "valid_claim", "rationale"],
+        "additionalProperties": false
+      }
+    },
+    "anchoring": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "attribute_id": {"type": "string"},
+          "status": {"enum": ["absent", "supported", "unsupported", "uncertain"]},
+          "rationale": {"type": "string", "minLength": 1}
+        },
+        "required": ["attribute_id", "status", "rationale"],
+        "additionalProperties": false
+      }
+    },
+    "unmapped_hard_requirements": {"type": "array", "items": {"type": "string"}},
+    "rationale": {"type": "string", "minLength": 1}
+  },
+  "required": ["findings", "anchoring", "unmapped_hard_requirements", "rationale"],
+  "additionalProperties": false,
+  "$defs": {
+    "judgment": {"type": ["boolean", "null"]}
+  }
+}
