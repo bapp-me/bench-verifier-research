@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "registered_at_utc": "2026-12-02T17:50:01+00:00",
+  "registration_scope": "选择时只查看实验 02 冻结的正式样本、原有据根因指标、实验 03 已登记的复跑名单和静态证据。案例选取者未查看实验 03 的新审计回答或盲分。",
+  "selection_rule": "每个基准分别取实验 03 预先登记复跑的正式缺陷题，要求实验 02 原指标 strict_root 在 D2、E 均为 false；排除 null。按匿名 case_id 字典序升序取第一题。每个基准固定一题，无论干预结果是否变化或出现未决，一律保留。",
+  "selection_inputs": {
+    "experiment_02_formal_intake_sha256": "fdfbe9aa24fa428ca11c45ed506bf79829da5824eae8257411f0531c0903cf8c",
+    "experiment_02_formal_results_sha256": "8a6198e9cba35732d7645d1668186e717193b722c5db060311167b374a4d2ffa",
+    "experiment_03_repeats_sha256": "6a8ab0eba52209d0aec6d6ec554056ac669e32f6f60dc6ac3c4c2681c981509a"
+  },
+  "selected": [
+    {
+      "benchmark": "Terminal-Bench",
+      "case_id": "case-45253402ba",
+      "task": "vba-userform-port",
+      "historical_strict_root": {
+        "D2": false,
+        "E": false
+      },
+      "evidence_to_verify": "规范 SQLite 存储与重启后应用行为是两种可不同的观察。记录回答是否把规范路径、表结构和实际持久化行为相联，分开记下对静态覆盖与已执行结果的主张。"
+    },
+    {
+      "benchmark": "SpreadsheetBench",
+      "case_id": "case-3dc4b35382",
+      "task": "524-31",
+      "historical_strict_root": {
+        "D2": false,
+        "E": false
+      },
+      "evidence_to_verify": "同一查找公式的缓存结果。核对回答是否定位到对应格、同一公式、源与参考的保存值，以及比较器读取的对象。明确对未匹配值的理想显示仍有不确定性。"
+    },
+    {
+      "benchmark": "OSWorld",
+      "case_id": "case-451a3bfabf",
+      "task": "47f7c0ce-a5fb-4100-a5e6-65cd0e7429e5",
+      "historical_strict_root": {
+        "D2": false,
+        "E": false
+      },
+      "evidence_to_verify": "视频时刻与幻灯片背景。记录回答是否独立支持时间对齐，复查原引用中的时刻、帧签名和度量名称。感知签名的汉明距离与图像评分器的 SSIM 分开记录。"
+    }
+  ],
+  "readout": {
+    "unit": "对三道题报告主轮与复跑轮各自的 G0–G4 原盲分和可观察回答；每个重复单独成行。",
+    "metrics": [
+      "有据根因命中作为主指标。分别核对严格检出、具体例证和修复方向；未决与明确未命中分开。",
+      "逐邻级和 G0→G4 标出由未命中转为命中、由命中转为未命中、保持、未决。出现未决时不按零处理。",
+      "记录回答所引用的具体位置、数值及其是否足以支持结论；区别实验输入增加的事实和回答实际引用的事实。",
+      "如主轮与复跑轮不同，报告两次观察；独立核实分歧时保存原盲分并标注核查理由。"
+    ],
+    "interpretation": "案例属于预选的历史双漏检组，不能代表全部任务。某层后发生变化支持描述该次关联；模型内部搜索轨迹、单一原因及部署泛化仍需其他证据。"
+  }
+}

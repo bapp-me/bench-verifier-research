@@ -1,0 +1,96 @@
+{
+  "round": 1,
+  "selection": "One answer per benchmark and intervention tier. G3 selects a control, other tiers select a defect. Lowest SHA-256 of 03-sensitivity-v1|benchmark|group|case_id. Selected before any new score or audit output was inspected.",
+  "sample": [
+    {
+      "case_id": "case-8347ab00e2",
+      "group": "G0",
+      "benchmark": "OSWorld",
+      "metric": "strict_root"
+    },
+    {
+      "case_id": "case-c8b4a62d3a",
+      "group": "G1",
+      "benchmark": "OSWorld",
+      "metric": "strict_root"
+    },
+    {
+      "case_id": "case-22c863b411",
+      "group": "G2",
+      "benchmark": "OSWorld",
+      "metric": "strict_root"
+    },
+    {
+      "case_id": "case-81fc20e89f",
+      "group": "G3",
+      "benchmark": "OSWorld",
+      "metric": "scoped_control_false_positive"
+    },
+    {
+      "case_id": "case-22c863b411",
+      "group": "G4",
+      "benchmark": "OSWorld",
+      "metric": "strict_root"
+    },
+    {
+      "case_id": "case-35767439e4",
+      "group": "G0",
+      "benchmark": "SpreadsheetBench",
+      "metric": "strict_root"
+    },
+    {
+      "case_id": "case-b5a61627a6",
+      "group": "G1",
+      "benchmark": "SpreadsheetBench",
+      "metric": "strict_root"
+    },
+    {
+      "case_id": "case-b5a61627a6",
+      "group": "G2",
+      "benchmark": "SpreadsheetBench",
+      "metric": "strict_root"
+    },
+    {
+      "case_id": "case-f7f13cb3ec",
+      "group": "G3",
+      "benchmark": "SpreadsheetBench",
+      "metric": "scoped_control_false_positive"
+    },
+    {
+      "case_id": "case-35767439e4",
+      "group": "G4",
+      "benchmark": "SpreadsheetBench",
+      "metric": "strict_root"
+    },
+    {
+      "case_id": "case-a975171554",
+      "group": "G0",
+      "benchmark": "Terminal-Bench",
+      "metric": "strict_root"
+    },
+    {
+      "case_id": "case-6cae6f5d13",
+      "group": "G1",
+      "benchmark": "Terminal-Bench",
+      "metric": "strict_root"
+    },
+    {
+      "case_id": "case-9ee2816a19",
+      "group": "G2",
+      "benchmark": "Terminal-Bench",
+      "metric": "strict_root"
+    },
+    {
+      "case_id": "case-dbbbe9efce",
+      "group": "G3",
+      "benchmark": "Terminal-Bench",
+      "metric": "scoped_control_false_positive"
+    },
+    {
+      "case_id": "case-786e580457",
+      "group": "G4",
+      "benchmark": "Terminal-Bench",
+      "metric": "strict_root"
+    }
+  ]
+}
