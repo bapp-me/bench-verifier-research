@@ -1,6 +1,6 @@
 # 实验 03：Benchmark Auditor 的失败归因与证据干预
 
-前置实验：[语义缺陷根因分析](../02-semantic-defects/EXPERIMENT1.md) · [审计信息条件实验](../02-semantic-defects/EXPERIMENT2.md)
+前置实验：[语义缺陷根因分析](https://github.com/bapp-me/bench-verifier-research/blob/a57ce8b5fc0d88b63b8afa84c3180641b72c5065/experiments/02-semantic-defects/EXPERIMENT1.md) · [审计信息条件实验](https://github.com/bapp-me/bench-verifier-research/blob/a57ce8b5fc0d88b63b8afa84c3180641b72c5065/experiments/02-semantic-defects/EXPERIMENT2.md)
 
 ## 1. 研究目的
 
@@ -24,10 +24,10 @@
 
 可直接利用：
 
-- [逐题实验结果](../02-semantic-defects/formal_results.json)
-- [逐题证据可见性](../02-semantic-defects/evidence_visibility.csv)
-- [证据可见性说明](../02-semantic-defects/EVIDENCE_VISIBILITY.md)
-- [参考裁决](../02-semantic-defects/formal_reference_cards.jsonl)
+- [逐题实验结果](https://github.com/bapp-me/bench-verifier-research/blob/a57ce8b5fc0d88b63b8afa84c3180641b72c5065/experiments/02-semantic-defects/formal_results.json)
+- [逐题证据可见性](https://github.com/bapp-me/bench-verifier-research/blob/a57ce8b5fc0d88b63b8afa84c3180641b72c5065/experiments/02-semantic-defects/evidence_visibility.csv)
+- [证据可见性说明](https://github.com/bapp-me/bench-verifier-research/blob/a57ce8b5fc0d88b63b8afa84c3180641b72c5065/experiments/02-semantic-defects/EVIDENCE_VISIBILITY.md)
+- [参考裁决](https://github.com/bapp-me/bench-verifier-research/blob/a57ce8b5fc0d88b63b8afa84c3180641b72c5065/experiments/02-semantic-defects/formal_reference_cards.jsonl)
 
 注意区分实验 02 中的严格缺陷检出、有据根因以及更宽松的根因判断等不同指标。原主指标仍采用有据根因命中，保证与前一轮结果可比。
 
@@ -183,3 +183,9 @@
 - [VerifierBench](https://arxiv.org/abs/2610.28679)
 
 这些工作是后续评估方法创新性的参考。本轮先确定值得解决的真实问题，不预设需要设计新的 Evidence Collector、Auditor 或多 Agent 框架。
+
+## 实验报告与结果
+
+本轮覆盖三项实验。[总报告](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/REPORT.md) · [历史审计失败诊断](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/DIAGNOSIS.md) · [逐级证据干预](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/INTERVENTION.md) · [紧凑与按需审计](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/EFFICIENCY.md)
+
+研究决定和复核依据见[决策、理由与影响](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/DECISIONS.md)、[运行及复算说明](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/RUNBOOK.md)以及[预登记案例核查](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/CASE_STUDIES.md)。

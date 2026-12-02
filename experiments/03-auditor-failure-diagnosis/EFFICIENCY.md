@@ -4,6 +4,8 @@
 
 ## 比较条件与取舍
 
+给相同的 172 份回答增加可核对的匿名引文行号后，紧凑组的有据根因由 3/26 变为 12/25，仍低于完整材料加证据组的 20/28；它与普通完整材料组的排序则发生反转。下文保留原口径，后文给出事后复评的共同分母和逐题变化。[逐行登记敏感性结果](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/locator-sensitivity.json)
+
 实验二按照看结果前登记的门槛选出 G4。在 G0 与 G4 均可判的 26 道缺陷上，G4 独占命中 7 题、G0 独占 1 题，三个基准分别净增 1、3、2 题，两道整题对照均可判且没有新增误报。我们直接复用 G0、G4 的审计及焦点盲分，使本轮比较共享原来的随机实现，并避免再付基线成本。G4 来自同一批题，后续比较承受同批择优偏差。所有审计使用 Codex CLI、`gpt-6.2-sol`、`high` 与同一最终审计提示。[预注册规则](https://github.com/bapp-me/bench-verifier-research/blob/9310dd3/experiments/03-auditor-failure-diagnosis/PROTOCOL.md) · [门槛逐项核验](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/gate_decision.json)
 
 | 方法 | 模型拿到的材料及操作 |
@@ -77,3 +79,18 @@
 按需组的首次请求单独用了 378,475 输入 Token、6,491 输出 Token、229.5 秒，最终审计用了 1,932,905 输入 Token、55,406 输出 Token、1,046.3 秒。两组新增焦点盲评各有 44 次尝试。43 题四组共用的开放复核用了 77 次调用，其中原格式 71 次，5 题进入固定键恢复，共 6 次。全部新增审计、焦点盲评和开放复核合计 294 次、9,042,567 输入 Token、274,607 输出 Token，累计调用时间 5,425.8 秒；首个新增调用开始至最后一个完成历时 1,735.0 秒。复用的两组基线以及研究侧编制、执行、查验证据的投入均不在这笔增量中。[逐种调用、重试与用量](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/efficiency-results.json)
 
 本轮选择把“快速给出根因方向”与“给出可独立核验的根因”分开评价。前者在紧凑条件下仍有 20/28 正确，后者仅有 3/26 获原盲分认可。按需访问显著改善了同批题上的凭据完整性，并保留了部分发现其他问题的能力，代价是 43 次额外模型选择调用、更高的累计等待和较小的输入节省。评估自动证据获取的端到端价值还需要在新题上计入选材、提取与执行成本。[研究设计与决策边界](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/DECISIONS.md)
+
+## 事后敏感性　让匿名引文可以逐行核对
+
+三道预登记题的紧凑回答都指出了焦点冲突，但原盲评只认可一份有据根因。两份未命中的判词都提到匿名补充来源难以定位。表格缓存题的例证同时改变了填充值，视频题的签名距离也无法直接证明评分器的像素级 SSIM。为检验评分对引文登记的敏感性，我们让独立的新会话重评全部 172 份既有终稿。每题四组都得到同一份中性逐行表，登记补充材料的原字节哈希、精确行号和原文；原答、原裁决、判分提示及模型配置不变。判分仍要求答案自己引用支持其陈述的事实。[原例核查](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/CASE_STUDIES.md) · [逐回答复评与六组配对](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/locator-sensitivity.json)
+
+| 有据根因／可判缺陷 | 完整材料 | 完整材料＋G4 | 紧凑材料＋G4 | 按需读取 |
+|---|---:|---:|---:|---:|
+| 正式盲分 | 11/29 | 17/26 | 3/26 | 19/27 |
+| 引文逐行登记后的盲分 | 8/27 | 20/28 | 12/25 | 20/29 |
+
+- **与完整材料＋G4 相比**，紧凑组由原来少命中 12/23 变为少命中 7/25（8 失、1 得，−28.0 个百分点，精确 `p=0.0391`）。若严格固定在两种方法、两种评分均可判的 21 题，差距从 11 题缩到 5 题。按需组相对完整材料＋G4 则从打平变为少 1/28（4 得、5 失），区间仍较宽。
+- **与普通完整材料相比**，紧凑组原少 7/26，复评后多 3/23（精确 `p=0.25`）；固定四侧都可判的 22 题，也从少 6 题变为多 3 题。两种评分下，这两个方法没有稳定排序。
+- **有无别名引用的答卷变化不同。** 在原、新均可判且在证据字段引用别名的 71 份缺陷答卷中，命中由 36 份变为 45 份（12 升、3 降）。其余共同可判的 32 份由 13 份变为 11 份（0 升、2 降）。29 份紧凑组缺陷答案均引用别名，29 份普通完整组缺陷答案均未引用。方法与引用习惯高度相关，同模型的新判分也有波动，无法就此估算匿名化的单独因果效应。
+
+凭据能否被盲评员定位实质影响了可见的性能差。仅依据原来的 3/26 会高估紧凑材料相对完整证据的损失；在附有行号的评分下，取回或直接提供原件仍有优势。已登记的审计成本来自相同的原始答卷，不受这次重评分影响。[定位复评、分层与费用](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/03-auditor-failure-diagnosis/locator-sensitivity.json)
