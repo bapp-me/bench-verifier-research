@@ -1,0 +1,20 @@
+{
+  "case_ids": [
+    "case-0da8642e77",
+    "case-3dc4b35382",
+    "case-3df5af9e74",
+    "case-451a3bfabf",
+    "case-45253402ba",
+    "case-6b4ae2fcda",
+    "case-e747d26a80",
+    "case-ebccd458f5"
+  ],
+  "groups": [
+    "G0",
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+  ],
+  "repeat": 2
+}
