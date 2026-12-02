@@ -1,0 +1,66 @@
+{
+  "observed_utc": "2026-12-02T18:38:17.865053+00:00",
+  "plan_sha256": "e242e69ceb62fda108039cc0124e35021d0edc1c0db65fe3fe3f6a131ac4a912",
+  "grading_appendix_sha256": "320b8500c6a346ae8472401fbe8f2bd3899fcf7e960f9038a584d17028de9bba",
+  "primary_only_summary_sha256": "a920f29572c27c94c24cb63abd3434b8af002178592896b47cbd05100bb77ad8",
+  "decision": "run",
+  "selected_group": "G4",
+  "conditions": {
+    "G1": {
+      "root_scored_pairs": 28,
+      "gained": 6,
+      "lost": 4,
+      "net_gain": 2,
+      "net_by_benchmark": {
+        "OSWorld": 1,
+        "SpreadsheetBench": 1,
+        "Terminal-Bench": 0
+      },
+      "whole_controls_scored": 1,
+      "new_whole_control_false_positives": 0,
+      "meets_gate": false
+    },
+    "G2": {
+      "root_scored_pairs": 28,
+      "gained": 6,
+      "lost": 6,
+      "net_gain": 0,
+      "net_by_benchmark": {
+        "OSWorld": 1,
+        "SpreadsheetBench": -3,
+        "Terminal-Bench": 2
+      },
+      "whole_controls_scored": 2,
+      "new_whole_control_false_positives": 0,
+      "meets_gate": false
+    },
+    "G3": {
+      "root_scored_pairs": 29,
+      "gained": 4,
+      "lost": 0,
+      "net_gain": 4,
+      "net_by_benchmark": {
+        "OSWorld": 3,
+        "SpreadsheetBench": 0,
+        "Terminal-Bench": 1
+      },
+      "whole_controls_scored": 1,
+      "new_whole_control_false_positives": 0,
+      "meets_gate": false
+    },
+    "G4": {
+      "root_scored_pairs": 26,
+      "gained": 7,
+      "lost": 1,
+      "net_gain": 6,
+      "net_by_benchmark": {
+        "OSWorld": 2,
+        "SpreadsheetBench": 3,
+        "Terminal-Bench": 1
+      },
+      "whole_controls_scored": 2,
+      "new_whole_control_false_positives": 0,
+      "meets_gate": true
+    }
+  }
+}
