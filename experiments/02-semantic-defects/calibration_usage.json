@@ -7,7 +7,7 @@
     "audit/D2": 8,
     "audit/E": 8,
     "reference/sol": 8,
-    "reference/terra": 3
+    "reference/terra": 8
   },
   "sessions": {
     "audit/sol": {
@@ -49,7 +49,7 @@
     "reference/terra": {
       "attempts": {
         "failed": 11,
-        "ok": 7
+        "ok": 16
       },
       "failures": {
         "http_404": 7,
@@ -57,17 +57,16 @@
       },
       "initial": {
         "failed": 7,
-        "ok": 5
+        "ok": 9
       },
       "latest": {
-        "failed": 5,
-        "ok": 7
+        "ok": 16
       },
       "usage": {
-        "cached_input_tokens": 0,
-        "input_tokens": 113957,
-        "output_tokens": 10707,
-        "reasoning_output_tokens": 1289
+        "cached_input_tokens": 19328,
+        "input_tokens": 288643,
+        "output_tokens": 22571,
+        "reasoning_output_tokens": 3258
       }
     }
   }

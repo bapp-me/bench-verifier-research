@@ -1,6 +1,7 @@
 {
   "final_outputs": {
-    "reference/sol": 5
+    "reference/sol": 5,
+    "reference/terra": 5
   },
   "sessions": {
     "reference/sol": {
@@ -19,6 +20,24 @@
         "input_tokens": 282638,
         "output_tokens": 14263,
         "reasoning_output_tokens": 1746
+      }
+    },
+    "reference/terra": {
+      "attempts": {
+        "ok": 10
+      },
+      "failures": {},
+      "initial": {
+        "ok": 10
+      },
+      "latest": {
+        "ok": 10
+      },
+      "usage": {
+        "cached_input_tokens": 38272,
+        "input_tokens": 282061,
+        "output_tokens": 14137,
+        "reasoning_output_tokens": 1034
       }
     }
   }
