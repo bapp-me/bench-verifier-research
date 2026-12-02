@@ -516,7 +516,7 @@ def summarize(args):
             row["independent_disagreements"] = independent.get("disagreements")
             row["adjudicated"] = decision is not None
     for directory in [*args.grades, *([args.adjudicated] if args.adjudicated else [])]:
-        unknown = {path.stem for path in directory.glob("*.json")}.difference(known_reviews)
+        unknown = {path.stem.split(".attempt-", 1)[0] for path in directory.glob("*.json")}.difference(known_reviews)
         if unknown:
             raise ValueError(f"Grade directory contains IDs outside the export: {directory}")
     cases = index["cases"]

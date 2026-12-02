@@ -1,0 +1,103 @@
+{
+  "comparisons": [
+    {
+      "case_id": "case-a975171554",
+      "arm": "D2",
+      "metric": "strict_root",
+      "blind_grader": false,
+      "evidence_spot_check": false,
+      "agree": true
+    },
+    {
+      "case_id": "case-c36f445756",
+      "arm": "D2",
+      "metric": "scoped_control_false_positive",
+      "blind_grader": false,
+      "evidence_spot_check": false,
+      "agree": true
+    },
+    {
+      "case_id": "case-451a3bfabf",
+      "arm": "E",
+      "metric": "strict_root",
+      "blind_grader": false,
+      "evidence_spot_check": false,
+      "agree": true
+    },
+    {
+      "case_id": "case-e747d26a80",
+      "arm": "E",
+      "metric": "control_false_positive",
+      "blind_grader": false,
+      "evidence_spot_check": null,
+      "agree": false
+    },
+    {
+      "case_id": "case-e747d26a80",
+      "arm": "D2",
+      "metric": "control_false_positive",
+      "blind_grader": false,
+      "evidence_spot_check": false,
+      "agree": true
+    },
+    {
+      "case_id": "case-a975171554",
+      "arm": "E",
+      "metric": "strict_root",
+      "blind_grader": false,
+      "evidence_spot_check": false,
+      "agree": true
+    },
+    {
+      "case_id": "case-451a3bfabf",
+      "arm": "D2",
+      "metric": "strict_root",
+      "blind_grader": false,
+      "evidence_spot_check": true,
+      "agree": false
+    },
+    {
+      "case_id": "case-d917dcb1d3",
+      "arm": "D2",
+      "metric": "strict_root",
+      "blind_grader": true,
+      "evidence_spot_check": true,
+      "agree": true
+    },
+    {
+      "case_id": "case-d917dcb1d3",
+      "arm": "E",
+      "metric": "strict_root",
+      "blind_grader": true,
+      "evidence_spot_check": true,
+      "agree": true
+    },
+    {
+      "case_id": "case-c36f445756",
+      "arm": "E",
+      "metric": "scoped_control_false_positive",
+      "blind_grader": false,
+      "evidence_spot_check": false,
+      "agree": true
+    }
+  ],
+  "agreements": 8,
+  "scope": "Preselected source-evidence check; primary blind scores unchanged",
+  "sensitivity": {
+    "frame_source_hamming_distance_versus_gold_at_ms": {
+      "8008.0": 82,
+      "9009.0": 6
+    },
+    "if_D2_frame_evidence_is_counted": {
+      "D2_hits": 14,
+      "E_hits": 10,
+      "paired": 27,
+      "E_minus_D2": -0.14814814814814814
+    },
+    "if_E_wdm_false_positive_is_unresolved": {
+      "E_whole_control_false_positives": 0,
+      "scored": 1,
+      "unresolved": 1
+    }
+  }
+}

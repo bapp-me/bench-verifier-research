@@ -1,5 +1,7 @@
 # 实验 02：Agent Benchmark 语义缺陷的根因分析与审计能力评估
 
+正式实验已完成。样本、主要结果和证据限制见两份报告。[实验一：根因与证据](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/02-semantic-defects/EXPERIMENT1.md) · [实验二：信息条件比较](https://github.com/bapp-me/bench-verifier-research/blob/main/experiments/02-semantic-defects/EXPERIMENT2.md)
+
 前置实验：[实验 01](../01-hardening-impact/REPORT.md)
 
 ## 1. 研究目的

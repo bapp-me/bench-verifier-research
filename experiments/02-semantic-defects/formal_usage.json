@@ -1,0 +1,235 @@
+{
+  "formal-audit": {
+    "final_outputs": {
+      "audit/A": 43,
+      "audit/B": 43,
+      "audit/C": 43,
+      "audit/D": 43,
+      "audit/D2": 43,
+      "audit/E": 43
+    },
+    "sessions": {
+      "audit/sol": {
+        "attempts": {
+          "failed": 3,
+          "ok": 344
+        },
+        "failures": {
+          "http_503": 1,
+          "timeout": 2
+        },
+        "initial": {
+          "failed": 3,
+          "ok": 341
+        },
+        "latest": {
+          "ok": 344
+        },
+        "usage": {
+          "cached_input_tokens": 817792,
+          "input_tokens": 14417668,
+          "output_tokens": 537095,
+          "reasoning_output_tokens": 93049
+        }
+      }
+    }
+  },
+  "formal-batch-01": {
+    "final_outputs": {
+      "reference/sol": 5,
+      "reference/terra": 5
+    },
+    "sessions": {
+      "reference/sol": {
+        "attempts": {
+          "ok": 10
+        },
+        "failures": {},
+        "initial": {
+          "ok": 10
+        },
+        "latest": {
+          "ok": 10
+        },
+        "usage": {
+          "cached_input_tokens": 4736,
+          "input_tokens": 282638,
+          "output_tokens": 14263,
+          "reasoning_output_tokens": 1746
+        }
+      },
+      "reference/terra": {
+        "attempts": {
+          "ok": 10
+        },
+        "failures": {},
+        "initial": {
+          "ok": 10
+        },
+        "latest": {
+          "ok": 10
+        },
+        "usage": {
+          "cached_input_tokens": 38272,
+          "input_tokens": 282061,
+          "output_tokens": 14137,
+          "reasoning_output_tokens": 1034
+        }
+      }
+    }
+  },
+  "formal-grade": {
+    "attempts": {
+      "failed": 1,
+      "ok": 262
+    },
+    "failures": {
+      "clicall": 1
+    },
+    "model": "gpt-6.2-sol",
+    "original_non_evaluable_attempts": {
+      "http_524": 1,
+      "invalid_index": 4
+    },
+    "reasoning": "high",
+    "usage": {
+      "cached_input_tokens": 533632,
+      "input_tokens": 2384436,
+      "output_tokens": 217448,
+      "reasoning_output_tokens": 95971
+    },
+    "validated_final_grades": 258
+  },
+  "formal-terminal": {
+    "final_outputs": {
+      "reference/sol": 8,
+      "reference/terra": 8
+    },
+    "sessions": {
+      "reference/sol": {
+        "attempts": {
+          "ok": 16
+        },
+        "failures": {},
+        "initial": {
+          "ok": 16
+        },
+        "latest": {
+          "ok": 16
+        },
+        "usage": {
+          "cached_input_tokens": 14464,
+          "input_tokens": 544887,
+          "output_tokens": 38994,
+          "reasoning_output_tokens": 6534
+        }
+      },
+      "reference/terra": {
+        "attempts": {
+          "ok": 16
+        },
+        "failures": {},
+        "initial": {
+          "ok": 16
+        },
+        "latest": {
+          "ok": 16
+        },
+        "usage": {
+          "cached_input_tokens": 23936,
+          "input_tokens": 537811,
+          "output_tokens": 24458,
+          "reasoning_output_tokens": 3054
+        }
+      }
+    }
+  },
+  "formal-wave02": {
+    "final_outputs": {
+      "reference/sol": 14,
+      "reference/terra": 14
+    },
+    "sessions": {
+      "reference/sol": {
+        "attempts": {
+          "ok": 28
+        },
+        "failures": {},
+        "initial": {
+          "ok": 28
+        },
+        "latest": {
+          "ok": 28
+        },
+        "usage": {
+          "cached_input_tokens": 57344,
+          "input_tokens": 598688,
+          "output_tokens": 40598,
+          "reasoning_output_tokens": 4961
+        }
+      },
+      "reference/terra": {
+        "attempts": {
+          "ok": 28
+        },
+        "failures": {},
+        "initial": {
+          "ok": 28
+        },
+        "latest": {
+          "ok": 28
+        },
+        "usage": {
+          "cached_input_tokens": 81408,
+          "input_tokens": 595627,
+          "output_tokens": 32243,
+          "reasoning_output_tokens": 3362
+        }
+      }
+    }
+  },
+  "formal-wave03": {
+    "final_outputs": {
+      "reference/sol": 17,
+      "reference/terra": 17
+    },
+    "sessions": {
+      "reference/sol": {
+        "attempts": {
+          "ok": 34
+        },
+        "failures": {},
+        "initial": {
+          "ok": 34
+        },
+        "latest": {
+          "ok": 34
+        },
+        "usage": {
+          "cached_input_tokens": 226816,
+          "input_tokens": 2360773,
+          "output_tokens": 55431,
+          "reasoning_output_tokens": 7237
+        }
+      },
+      "reference/terra": {
+        "attempts": {
+          "ok": 34
+        },
+        "failures": {},
+        "initial": {
+          "ok": 34
+        },
+        "latest": {
+          "ok": 34
+        },
+        "usage": {
+          "cached_input_tokens": 110336,
+          "input_tokens": 2192224,
+          "output_tokens": 45463,
+          "reasoning_output_tokens": 5222
+        }
+      }
+    }
+  }
+}
