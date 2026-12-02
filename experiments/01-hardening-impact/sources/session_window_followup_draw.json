@@ -1,0 +1,449 @@
+{
+  "task_id": "session-window-debug",
+  "unit_id": "pr2455-integration",
+  "seed": 20261202,
+  "source": "https://www.tbench.ai/_next/static/chunks/1xpds2txly3e1.js?dpl=dpl_GG7VcMAEo8nGnddg14wKoXiY3qJn",
+  "source_sha256": "14f903535ef52d43097317c8b0979bf7babb80e9d0c2f4b4326b3152af3924f7",
+  "original_only_frame_sha256": "566c97770d1d44cf72d3ea6fb33dcf9d564e1fa91308bf648b0a6846bb475cc7",
+  "calibration_source": "https://github.com/harbor-framework/terminal-bench/pull/2455#issuecomment-6596694746",
+  "excluded_hub_and_archive_ids": [
+    "12ddec39-5591-579b-bc6f-1d39e8115c42",
+    "2dfd40bf-f20e-5dcd-aff1-6b6f3bfd77ad",
+    "7aa906e4-f413-4199-80bc-63a20ab3ddb6",
+    "dae7c08f-f46b-45b5-a171-02c9df2d9e7d"
+  ],
+  "excluded_ids_present_in_frame": [],
+  "frame_size": 175,
+  "panel": "ordinary_followup",
+  "selection": "Within each original score sort SHA256(UTF8(session-window-debug/20261202/<score>/<trial_uuid>)). Take the first three distinct (model,harness) pairs. Seed, UUID, score and model identities are the only inputs.",
+  "reserve_order": "All remaining rows in original-score stratum in hash order. No replacements for unfavorable or unchanged scores. Any access failure retains its original slot in the primary panel.",
+  "inclusion_weight": "Inverse row probability for first selection under exchangeable random hash ranks. Each first distinct model/harness group is drawn proportional to its remaining group size, then a row is uniform within the group. Conditional on this original frame, not a claim of population representativeness. Reserve rows' weights describe original three-slot design only.",
+  "repeat_rule": "Repeat flips twice if budget permits. For the unchanged audit, rank stable unchanged trial IDs by SHA256(UTF8(session-window-debug/20261202/unchanged-repeat/<trial_uuid>)) and take the first (one per task).",
+  "known_use": "unknown; not one of the two named calibration submissions; earlier maintainer reuse cannot be ruled out.",
+  "strata": {
+    "1": {
+      "n_before_exclusion": 29,
+      "eligible": 29,
+      "selected_n": 3,
+      "model_harness_cell_sizes": [
+        {
+          "model": "GPT-5.6 Sol",
+          "harness": "Codex",
+          "n": 3
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "harness": "Codex",
+          "n": 1
+        },
+        {
+          "model": "GPT-6 Astra",
+          "harness": "Codex",
+          "n": 12
+        },
+        {
+          "model": "GPT-6 Sol",
+          "harness": "Codex",
+          "n": 4
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "harness": "Codex",
+          "n": 4
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "harness": "mini-SWE-agent",
+          "n": 3
+        },
+        {
+          "model": "Grok 4.7",
+          "harness": "Grok Build",
+          "n": 1
+        },
+        {
+          "model": "Opus 5.5",
+          "harness": "Claude Code",
+          "n": 1
+        }
+      ],
+      "selected": [
+        {
+          "task_id": "session-window-debug",
+          "trial_id": "16684763-ec58-5cb8-9847-2a253d5213c4",
+          "job_id": "df187382-66a6-5084-b1e9-41702d0e26a4",
+          "original_score": 1,
+          "config_index": 15,
+          "model": "GPT-6 Sol",
+          "harness": "Codex",
+          "effort": "max",
+          "draw_sha256": "0ab01194110850f970a324e4bad622ba1cb78c4f42d1fad5d7a8a16139717be5",
+          "inclusion_probability": 0.12057274459183794,
+          "design_weight": 8.293748337447186
+        },
+        {
+          "task_id": "session-window-debug",
+          "trial_id": "e06d4044-711f-464c-819a-167164b8f3a2",
+          "job_id": "a538f69d-7756-444a-9dfe-43a0ab10b3a8",
+          "original_score": 1,
+          "config_index": 13,
+          "model": "GPT-6 Astra",
+          "harness": "Codex",
+          "effort": "low",
+          "draw_sha256": "0c86e90bb11f6c9e8206c718e4953cbbc5e5bc4fe167cbd78ace7365399d2d05",
+          "inclusion_probability": 0.07093831039858021,
+          "design_weight": 14.096755256522354
+        },
+        {
+          "task_id": "session-window-debug",
+          "trial_id": "ec4e0b0c-4296-53bf-b93d-986936644cea",
+          "job_id": "299f37fe-9a7f-51f4-9619-af26e8312fd7",
+          "original_score": 1,
+          "config_index": 2,
+          "model": "GPT-6.1 Sol",
+          "harness": "Codex",
+          "effort": "max",
+          "draw_sha256": "28c691454d2e858612ef84fc4a6e64ab481818a5a0123a11753169a48c31e4d6",
+          "inclusion_probability": 0.12057274459183794,
+          "design_weight": 8.293748337447186
+        }
+      ],
+      "reserve_order": [
+        "ff8bf1b1-d3ed-4c4f-a9fd-f71ec4c58345",
+        "b32fda0d-8bf3-4aeb-9b26-695f1c443638",
+        "8c88e961-199f-4312-a8a8-87480e92a402",
+        "74690cce-5c49-5d74-86cb-24f63f8df1e8",
+        "c34c2e73-eba2-4966-bb8b-9aaa6848782d",
+        "b7f23827-f1ac-405a-80eb-8aee33d38da7",
+        "fd1b6d47-2ea4-54d4-b55c-6a059bb3f674",
+        "1f19e0f2-f39f-54fe-a62d-75abec1243b3",
+        "94c94938-8dd6-48f3-8369-5235f70dd9bc",
+        "9c10db87-1c65-44c1-9706-c537e4c82efd",
+        "569897f9-055f-4e0d-b55f-134179902f12",
+        "88f12979-6b03-451f-a289-991db1532f41",
+        "94443d6e-afbc-4929-a222-c772bd436ef0",
+        "5e462830-3408-4ef5-b3be-5f46c257e92b",
+        "4fdadde8-073a-4489-bc2a-404f86785871",
+        "876ee2d2-4683-4743-99a4-163c2acf899d",
+        "98d06699-1c9f-40fa-909f-1761ac0985e9",
+        "59da088e-f6de-4ac0-9a9f-3b38dbe72ebd",
+        "18793628-eec3-44e3-a6d1-82779b5528de",
+        "6e7b4ec0-a0da-4fc2-a5aa-f771c567dda8",
+        "d1a9bdce-88f4-5b70-8643-fbbd620ce46e",
+        "1c91e1f0-053c-52ad-9761-f83e58981fe8",
+        "7153d56f-6d08-40b4-966c-338a75ed97d6",
+        "fcdc838b-547f-51d2-9ba0-5fb80601cb4e",
+        "524fbff7-08a1-5003-9f33-335374dbd2ae",
+        "92d66817-de88-45b2-8dee-25c5b861acff"
+      ]
+    },
+    "0": {
+      "n_before_exclusion": 146,
+      "eligible": 146,
+      "selected_n": 3,
+      "model_harness_cell_sizes": [
+        {
+          "model": "Fable 5",
+          "harness": "Claude Code",
+          "n": 5
+        },
+        {
+          "model": "Fable 5.1",
+          "harness": "Claude Code",
+          "n": 25
+        },
+        {
+          "model": "GLM-5.3",
+          "harness": "Claude Code",
+          "n": 5
+        },
+        {
+          "model": "GLM-5.3-Flash",
+          "harness": "Claude Code",
+          "n": 5
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "harness": "Codex",
+          "n": 5
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "harness": "Codex",
+          "n": 2
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "harness": "Codex",
+          "n": 4
+        },
+        {
+          "model": "GPT-6 Astra",
+          "harness": "Codex",
+          "n": 13
+        },
+        {
+          "model": "GPT-6 Luna",
+          "harness": "Codex",
+          "n": 5
+        },
+        {
+          "model": "GPT-6 Sol",
+          "harness": "Codex",
+          "n": 1
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "harness": "Codex",
+          "n": 1
+        },
+        {
+          "model": "Gemini 3.7 Flash",
+          "harness": "mini-SWE-agent",
+          "n": 5
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "harness": "mini-SWE-agent",
+          "n": 2
+        },
+        {
+          "model": "Grok 4.5",
+          "harness": "Grok Build",
+          "n": 5
+        },
+        {
+          "model": "Grok 4.6",
+          "harness": "Grok Build",
+          "n": 5
+        },
+        {
+          "model": "Grok 4.7",
+          "harness": "Grok Build",
+          "n": 4
+        },
+        {
+          "model": "Muse Spark 1.3",
+          "harness": "Muse Code",
+          "n": 5
+        },
+        {
+          "model": "Opus 4.8",
+          "harness": "Claude Code",
+          "n": 5
+        },
+        {
+          "model": "Opus 5",
+          "harness": "Claude Code",
+          "n": 25
+        },
+        {
+          "model": "Opus 5.5",
+          "harness": "Claude Code",
+          "n": 4
+        },
+        {
+          "model": "Qwen3.8-Max-0902",
+          "harness": "Claude Code",
+          "n": 5
+        },
+        {
+          "model": "Sonnet 5",
+          "harness": "Claude Code",
+          "n": 5
+        },
+        {
+          "model": "Sonnet 5.5",
+          "harness": "Claude Code",
+          "n": 5
+        }
+      ],
+      "selected": [
+        {
+          "task_id": "session-window-debug",
+          "trial_id": "3b120dc3-541f-5204-bbf3-b6e986f1f5a1",
+          "job_id": "e498ef42-3647-58ea-8790-b18f53c18d89",
+          "original_score": 0,
+          "config_index": 22,
+          "model": "GLM-5.3-Flash",
+          "harness": "Claude Code",
+          "effort": "none",
+          "draw_sha256": "01117b62e1934d3a4613868a14c034228f5a21600137e94d0eabfdd11592f33e",
+          "inclusion_probability": 0.021850539058107295,
+          "design_weight": 45.765461316111825
+        },
+        {
+          "task_id": "session-window-debug",
+          "trial_id": "a80c8207-7610-53fc-bbcb-1bdab019863b",
+          "job_id": "0e520a82-ad44-56be-b1bd-ff351c5bd923",
+          "original_score": 0,
+          "config_index": 1,
+          "model": "Sonnet 5.5",
+          "harness": "Claude Code",
+          "effort": "max",
+          "draw_sha256": "042d80b14783786e9a03d8ab00620fe63885c647fd78b73040e0e7915f152c2c",
+          "inclusion_probability": 0.021850539058107295,
+          "design_weight": 45.765461316111825
+        },
+        {
+          "task_id": "session-window-debug",
+          "trial_id": "2c548556-35ae-4aac-9d02-3edf2a4ed993",
+          "job_id": "caf6e433-9fff-4475-b0bc-977f14ac7052",
+          "original_score": 0,
+          "config_index": 6,
+          "model": "GPT-6 Astra",
+          "harness": "Codex",
+          "effort": "xhigh",
+          "draw_sha256": "047c30e12de7aa8c2ff5c1a30c16dc9049470fc2978b4c760b6e3e951cd4bfef",
+          "inclusion_probability": 0.020488171221801948,
+          "design_weight": 48.80865105890351
+        }
+      ],
+      "reserve_order": [
+        "9421c4f0-4352-5230-aabb-08502e2beccb",
+        "6f661cc3-1a47-4ffd-b495-f0bd03bdf874",
+        "d89cf2a5-441c-4e34-83a5-1cd7278f19c1",
+        "96b35656-d890-40d4-8e9b-00e47ff10701",
+        "f63b3dc7-bde6-4b89-b876-c9592658b409",
+        "1166c803-a5a9-549f-990d-10a9ad3e93c6",
+        "032a9696-c0e4-54c7-9239-7a5b0094b9cb",
+        "6349175a-32c2-4a5e-9e50-3c6df3b80e6e",
+        "2bcab2b1-f270-471a-aa99-9f8ad79f9314",
+        "0009327f-9094-44f2-ab10-35df6e4a583d",
+        "75a70fea-d015-48c3-b800-f6db6f2c8bcf",
+        "5e5dce26-a02b-5c1b-ae13-cbac67a2a786",
+        "e4b2148a-01d8-4ccc-87d2-4b79542adddb",
+        "f7cffb46-5f46-4a2f-bba0-38f8c251c336",
+        "4c2eed62-f28d-40a8-923f-94075d4a9ece",
+        "7bbfc0f9-5bab-4929-9195-f7110b5f58cc",
+        "a52ca074-8c39-43e7-b645-265ec9634c69",
+        "db400480-319c-5852-bba6-18ab08df2c7b",
+        "ed0f7533-2dc2-447f-860b-9dfce2b1f4fc",
+        "0f73269a-b026-4c50-9187-bdd835f42328",
+        "7cec8b7d-6821-4dc7-a947-2c4257c8dc21",
+        "2453f814-e42d-4897-aedb-74aa132d94b5",
+        "e4c8ece9-0073-48ea-b80f-73b1f564244c",
+        "cfed2fff-d6cb-46bd-a91e-9282a13c7371",
+        "71936b9f-38d4-4f09-aea2-e36130a00bcf",
+        "91fb056a-cc76-4059-ac3c-815eb75dd415",
+        "4fb72433-ccb5-426f-8b2c-79f8f70f9d29",
+        "d434f19c-1772-4edb-8b27-f44467f9c81c",
+        "6431081b-3bb0-495e-be16-d09b5f3203fa",
+        "8fc04fbe-6ec6-4ca0-a776-e2604565ee86",
+        "925f2fce-c3f2-4a33-80cb-fb08aa3bb891",
+        "6373d49f-e610-5fda-bf00-8cfedcdb233a",
+        "0d6b6036-af25-44ce-b60d-c71f8121d810",
+        "9e6d901e-2c19-4da9-97c2-d5a3832926c5",
+        "506d2790-b6ed-4e82-96fe-c27657c702c2",
+        "9dfe74d0-14e3-4d04-9a6b-41e8059b0ee1",
+        "94bf209b-1fed-47cf-b495-84aa75c9629f",
+        "67fd9ed2-eb4c-5aa2-8e11-f17a035511d9",
+        "3bae8e00-eabc-445e-9864-e153e0efd389",
+        "20f3a858-0da5-4313-80cc-73843724fa95",
+        "061d2bb8-7b34-4a73-8050-ca695d4c3637",
+        "fb8908bc-a694-4b80-b19e-0ba74258e691",
+        "0816f90c-68af-5e2f-821c-c0c158def0c4",
+        "a7494e29-4b75-5eb0-bd06-5b459162ac67",
+        "16832b38-12eb-410b-b1ac-b03239856b68",
+        "61a80724-2c78-4b95-9179-7835bc2bd9aa",
+        "29b7d1bf-0306-4381-8d17-87e22b3a71fb",
+        "6cd9fecf-87f6-4c6f-99be-e41a60832648",
+        "73e5e5db-bad9-425e-8a85-8489c41127b6",
+        "f484af36-58ed-4e69-ad84-5c2bcda46101",
+        "0723ff9e-e9a1-4f7f-91eb-d0f56345bcb7",
+        "de7de25e-add8-45c2-82c0-e10b094debd0",
+        "86c4accf-70ca-40ef-a38d-431ca7f16640",
+        "ee720d66-565e-4786-be06-e89c160533fe",
+        "c300cc9c-2700-50ce-ba64-cd537c46f91c",
+        "e1090037-d0bc-5cc5-a1c1-ea4917c09266",
+        "04825f60-eda3-5560-b2e7-b9a5402a2ad8",
+        "78711e97-a1fb-47bc-82a0-756dfde3b989",
+        "248720db-4de3-59ff-b061-60ef3fd86039",
+        "904c4acb-c6fc-594d-9480-00b0cbcfe5a1",
+        "a36d3773-6515-470f-afc4-68550bde62ff",
+        "b4368be1-7012-4e1d-8261-a59734821282",
+        "c95cb8e2-2f67-4ff7-b673-44a969f2bfb9",
+        "bf5e9e15-bd0c-5724-adda-ca56a6ad6a69",
+        "a8ffd4e2-eec7-522d-a499-b7d5b8eefc7c",
+        "58384032-33dc-476e-b8a9-774af920c69b",
+        "72e62318-4e63-4759-879d-a3831059206e",
+        "115e09b9-7b61-4801-9be9-d4255431e246",
+        "adb3ca7f-4233-4e1c-b430-de01592dcbef",
+        "41ce8a92-75d4-44b4-b9b5-1a17a438540c",
+        "8cc7f4b9-323f-4872-9919-f0089bb9b1d0",
+        "1fe1a432-2f2d-4669-865b-31eba95b9400",
+        "f581f203-2109-4881-9e6c-c989321f774b",
+        "d95c2d08-4c9b-41b8-ace8-a44855e4fcc0",
+        "965fa329-36b2-47ae-9b30-4c4fed00c795",
+        "63d85856-2f1e-4c58-8e22-83be9efce9db",
+        "9502483b-2a9d-4d21-a4da-6b13d1c72778",
+        "ed8198cb-62b1-540f-a3dc-aff328da317b",
+        "1040ddd3-9a7b-56cc-80e5-4db55b785c9c",
+        "8d5eb79f-3f3a-579c-b015-eaf736bc1478",
+        "3778c4a7-d0ba-4fdc-883e-78d223c11857",
+        "c92f84c5-06a6-408e-935a-e457cf9792fb",
+        "cce8d00a-2502-50a6-bc33-47e6a34cd759",
+        "f08a2216-b0bb-435d-96e2-6a8c77356fc2",
+        "c29abb2b-a7b4-5fba-acbe-f3782a4f4932",
+        "815faaaa-75a6-441c-83fb-e5f838236583",
+        "29b1f373-af0c-4495-b516-bb0726006bc0",
+        "beecac0a-7952-4049-a040-2d9f763fa73d",
+        "662ea50f-7b2d-4ee5-985c-fe8c6245f6a6",
+        "38180663-0d91-44d7-a556-8f81444230ef",
+        "e502352a-1440-4044-870f-4ed417f14c0a",
+        "a08006ec-223e-594d-959d-a9655a1ac96b",
+        "8c294d70-dba6-43c3-b041-409880af6418",
+        "d44055eb-8143-48a1-9d24-1624b577e018",
+        "d2608c29-0e46-4c58-a4a1-83bc4b02a1ee",
+        "ccb34696-3124-42d5-9a1e-964cd4663c74",
+        "3c38c943-6903-4b42-9188-db8bc3483a56",
+        "67051f54-2e47-465e-b9a4-aa4b74387a89",
+        "04b5b651-55a7-42ef-bb85-29f0ff8b762c",
+        "285d4da9-08ad-5a6f-b5ca-39c9a23e598a",
+        "e7f4f053-d47f-430b-8600-7395550d099c",
+        "cef3ea31-c712-5959-b185-17ddf3a02631",
+        "e0f92e65-1a5f-4323-a6fe-5f29574dcb53",
+        "81425af7-55f0-5c06-b755-6d4bd7c465d2",
+        "642bc4a4-06ca-478f-a722-3c7cf2a9985c",
+        "72ba9eb5-074a-48f5-9c44-825613c496ad",
+        "879d10b8-3012-48af-9ffe-7e59ed9c00df",
+        "7bb66704-bb91-48e2-833d-22d22fd88e91",
+        "23676c71-d938-4a00-ac5a-c35b0db4fcd9",
+        "ef81343a-b8db-45f7-a8dd-c7776da6bd43",
+        "b2d3f8fc-ba11-5612-a83c-63fa757c2005",
+        "fbeef3a0-f2b1-47a0-8c37-38e3cb3c4c47",
+        "01cf92f4-ac0e-4245-8311-bc8aea524f9e",
+        "55c43499-8c78-45d5-8b18-9b94ecf65ec2",
+        "05b5ffe5-3b5f-419a-871e-7fa0872f5d8a",
+        "6b5ea915-f211-4057-8375-5c95dc7ca9d7",
+        "b3e4eac9-dec3-54dc-ab99-6127c0265c67",
+        "df870954-638c-5dce-9ae3-bff054e1e873",
+        "e0bb0d8e-e87e-4caf-9300-6dec6c67a1a9",
+        "63ac4a45-c7ad-5868-8752-255a43111bba",
+        "b7196a24-facb-5e7f-837a-a85bb5ca1f39",
+        "ed180a38-819c-43e3-8f66-7e02e6ee96ed",
+        "6c3bd49f-d7cb-459e-9d82-324aae22198f",
+        "76ea8384-ef4f-5486-ac62-2ffb1487a91f",
+        "7479fc24-528f-58a1-9125-409b5af31c68",
+        "104257bb-5f92-45ef-806f-5224ee5f4898",
+        "fd54a41c-79c1-4b8a-91e5-5e8c80c686ea",
+        "0dc594b0-e4b6-477d-9058-3d438d4f3f58",
+        "ea23d7d6-a05b-40f6-8e0a-e194236d3db9",
+        "bd655f62-cf27-4a77-b8fc-eda28bcf7e92",
+        "73e21c9d-3094-4cf6-a3fb-bc2567bfbdc0",
+        "44ce29a9-ff4a-44d3-965c-a445648fff0c",
+        "92056f25-41bb-4501-9ace-eb758a85a04d",
+        "da981b99-1cb7-4c4a-bb8e-5cdcc6416768",
+        "e3fb935b-9fad-488f-9abe-a58ae5186e97",
+        "30bb476b-4214-4199-bffe-61dbe6032b51",
+        "f59cbace-3414-4b27-bae3-6f55bbd708e9",
+        "31e705b4-5405-4735-977a-1d0e30b6d33f",
+        "c54c82c9-da12-498f-8dc0-db05ec0cbc0d",
+        "3b420c1a-b748-412f-a98b-792d5925d77f",
+        "2b0d2cb1-ff14-4084-beb7-0a90cabace62",
+        "06a394fd-ed1c-5d01-bd45-21e69cbaff08",
+        "aedf8cf6-22bf-5927-bb0b-bed9964ea2fb"
+      ]
+    }
+  }
+}
